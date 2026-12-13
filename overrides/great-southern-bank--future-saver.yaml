@@ -1,0 +1,26 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "great-southern-bank/2000-3400"
+product_name: "Great Southern Bank Future Saver"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://www.greatsouthernbank.com.au/banking/savings-accounts/future-saver"
+checked_against: "8557e096b1fa6948"
+# Why it needs checking: CONDITIONS_ONLY_IN_TEXT
+# The bank also says, elsewhere in the same record:
+#   Receive a stepped bonus rate if the balance of the Future Saver account increases by $250 by the end of each calendar month
+bonuses:
+  # Bonus rate today: 3.90%, 5.25%. The bank's own words:
+  #   Rate applies on a stepped basis. Bonus interest is applied on top of the base rate if the balance of the Future Saver account increases by $250 by the end of each calendar month (excluding interest payments, withholding tax and fees).
+  - key: b-f01bbad8
+    conditions:
+      - type: DEPOSIT_BALANCE_INCREASED
+        value: "250"
+        label: "Grow your balance by at least $250 by the end of the month, not counting interest, tax or fees"
+    deadline: month_end
+    bonus_paid: not_stated

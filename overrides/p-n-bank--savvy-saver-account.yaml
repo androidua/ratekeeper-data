@@ -1,0 +1,37 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "p-n-bank/280"
+product_name: "P&N Bank Savvy Saver Account"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://www.pnbank.com.au/bank-and-save/savings-accounts/savvy-saver/"
+checked_against: "f3fbf7b11bbb43b5"
+# Why it needs checking: BALANCE_CAP_ONLY_IN_TEXT, DEPOSIT_SOURCE_IN_TEXT, FREE_TEXT_CONDITION, OTHER_ACCOUNT_INVOLVED, WITHDRAWAL_RULE_ONLY_IN_TEXT
+# The bank also says, elsewhere in the same record:
+#   Want a savings account to deposit and hold or withdraw money for personal use without being penalised? A savings account that earns you additional bonus interest when the monthly bonus interest criteria is met each month.
+#   Earn bonus interest, when you deposit at least $500 into your eligible transaction account from an external source and make 5 eligible Visa Debit card transactions from your linked transaction account each month. For details refer to the website.
+bonuses:
+  # Bonus rate today: 5.55%. The bank's own words:
+  #   Bonus interest is applied on balances upto $100,000. When you deposit at least $500 into your eligible transaction account from an external source and make 5 eligible Visa Debit card transactions from your linked transaction account each month.
+  #   Rate is applied when you deposit at least $500 into your eligible transaction account from an external source.
+  #   Rate is applied when you make 5 eligible Visa Debit card transactions from your linked transaction account.
+  #   Rate available for new accounts.
+  #   Rate available to new customers.
+  #   Rate available to existing customers.
+  #   Bonus interest is paid on balances up to $100,000 with balances in excess of $100,000 receiving the standard rate.
+  - key: b-1791a766
+    conditions:
+      - type: MIN_DEPOSIT_AMOUNT
+        value: "500"
+        label: "Deposit at least $500 from an external source into your eligible transaction account"
+      - type: MIN_PURCHASES
+        value: "5"
+        label: "Make at least 5 eligible Visa Debit card transactions from your linked transaction account"
+    deadline: month_end
+    bonus_paid: not_stated
+    balance_cap: "100000"

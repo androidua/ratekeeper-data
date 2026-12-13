@@ -1,0 +1,43 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "virgin-money/36906e88-5c03-ee11-8f6e-00224814d330"
+product_name: "Virgin Money Virgin Money Boost Saver"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://virginmoney.com.au/bank-and-save/accounts/boost-saver.html"
+checked_against: "3c9f82645b0852d4"
+# Why it needs checking: CONDITIONS_ONLY_IN_TEXT, DEPOSIT_SOURCE_IN_TEXT, DIFFERS_BY_AGE, OPTIONAL_LOCK_FEATURE, OTHER_ACCOUNT_INVOLVED, SEVERAL_BONUSES, WITHDRAWAL_RULE_ONLY_IN_TEXT
+rate_rule:
+  method: add_to_base
+  bonuses: [b-2a95e5a9]
+bonuses:
+  # Bonus rate today: 5.75%. The bank's own words:
+  #   Over 18 years - Deposit $1000 or more from an external account into your Go Account and make at least 5 purchases direct debits or BPAY payments each month. Under 18 years - No minimum deposit or purchases are required.
+  #   Additional variable interest rate earned on a Boost Saver where the optional Lock Saver Feature is enabled. Provide 32 days' advance notice to unlock your account or withdraw your money.
+  - key: b-2a95e5a9
+    conditions:
+      - type: MIN_DEPOSIT_AMOUNT
+        value: "1000"
+        label: "Deposit at least $1,000 from an external account into your Go Account (not needed if you are under 18)"
+      - type: MIN_PURCHASES
+        value: "5"
+        label: "Make at least 5 purchases, direct debits or BPAY payments (not needed if you are under 18)"
+    deadline: month_end
+    bonus_paid: not_stated
+  # Bonus rate today: 0.50%. The bank's own words:
+  #   Additional variable interest rate earned on a Boost Saver where the optional Lock Saver Feature is enabled.
+  #   Additional variable interest rate earned on a Boost Saver where the optional Lock Saver Feature is enabled. Provide 32 days' advance notice to unlock your account or withdraw your money.
+  #   Lock Saver Feature is enabled
+  - key: b-afda4563
+    kind: other
+    conditions:
+      - type: OTHER
+        kind: eligibility
+        label: "Turn on the optional Lock Saver feature, which needs 32 days' notice to withdraw"
+    deadline: month_end
+    bonus_paid: not_stated

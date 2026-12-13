@@ -1,0 +1,31 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "bendigo-bank/cb6f3716-4e76-4e5b-b79d-0720756a21ac"
+product_name: "Bendigo Bank Bendigo Reward Saver"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://www.bendigobank.com.au/personal/savings-accounts/reward-saver/"
+checked_against: "ef4ecf5985ef1e33"
+# Why it needs checking: DIFFERS_BY_AGE
+# The bank also says, elsewhere in the same record:
+#   Bonus interest rate available when you grow your balance each month.
+notes: "The bank publishes the bonus twice, for 30 and under and for 31 and over, with the same rate and rule today."
+bonuses:
+  # Bonus rate today: 5.15%. The bank's own words:
+  #   For customers 31 years old or older Subject to eligibility criteria being met
+  #   Bonus Rate in addition to variable (Base) rate where criteria is met When you grow your balance every month* Watch your savings grow without worrying about monthly service fees
+  #   For customers 30 years old or younger, subject to eligibility criteria being met
+  #   Bonus Rate in addition to variable (Base) rate where criteria is met. When you grow your balance every month* Watch your savings grow without worrying about monthly service fees
+  #   In addition to interest paid by us.
+  - key: b-f31e714a
+    conditions:
+      - type: DEPOSIT_BALANCE_INCREASED
+        value: "0.01"
+        label: "Have a higher balance at the end of the month, not counting interest"
+    deadline: month_end
+    bonus_paid: not_stated

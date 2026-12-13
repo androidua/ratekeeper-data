@@ -1,0 +1,38 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "ing-bank-australia-ltd/b7bb9da4-3913-484c-8d2d-3fc99b9b4a72"
+product_name: "ING BANK (Australia) Ltd Savings Maximiser"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://www.ing.com.au/savings/savings-maximiser.html"
+checked_against: "bcaa3ea64cec01cc"
+# Why it needs checking: BALANCE_CAP_ONLY_IN_TEXT, DEPOSIT_SOURCE_IN_TEXT, OTHER_ACCOUNT_INVOLVED, PAID_NEXT_MONTH_IN_TEXT
+notes: "Closed to new customers on 1 December 2026. Confirm the rules still apply to existing customers."
+bonuses:
+  # Bonus rate today: 5.99%. The bank's own words:
+  #   When the criteria is met in a calendar month, the benefits and additional variable rate will apply in the next calendar month. Available on one account for balances up to $100,000.
+  #   For customers who also have an Orange Everyday bank account and do this each month: Grow their nominated Savings Maximiser balance (excluding interest earned for the current month).
+  #   For customers who also have an Orange Everyday bank account and do this each month: Deposit at least $1,000 from an external source to an Orange Everyday, Savings Maximiser, Savings Accelerator, Personal Term Deposit, ING Personal Loan or ING Home Loan in your name.
+  #   For customers who also have an Orange Everyday bank account and do this each month: Make 5 or more settled (not pending) eligible ING card purchases
+  - key: b-7310a4fd
+    conditions:
+      - type: MIN_DEPOSIT_AMOUNT
+        value: "1000"
+        label: "Deposit at least $1,000 from outside ING into an eligible ING account in your name"
+      - type: MIN_PURCHASES
+        value: "5"
+        label: "Make at least 5 settled, eligible ING card purchases"
+      - type: DEPOSIT_BALANCE_INCREASED
+        value: "0.01"
+        label: "Grow your nominated Savings Maximiser balance, not counting interest"
+      - type: OTHER
+        kind: eligibility
+        label: "Hold an Orange Everyday account"
+    deadline: month_end
+    bonus_paid: next_month
+    balance_cap: "100000"

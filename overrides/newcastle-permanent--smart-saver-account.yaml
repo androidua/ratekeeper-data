@@ -1,0 +1,28 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "newcastle-permanent/AC_smartsaver"
+product_name: "Newcastle Permanent Smart Saver Account"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://www.newcastlepermanent.com.au/personal/saving-accounts/smart-saver-account"
+checked_against: "7df8b56729f8e182"
+# Why it needs checking: CONDITIONS_ONLY_IN_TEXT
+bonuses:
+  # Bonus rate today: 4.95%, 5.55%. The bank's own words:
+  #   Grow balance and 2 or less withdrawals per month
+  #   Bonus interest is paid on each portion of your balance within each strata (tier). This means that different rates of interest apply to different parts of your account balance. To qualify for bonus interest, you must grow your balance by any amount (excluding interest earned) from the first to the last day of the month and make no more than 2 withdrawals within the calendar month. If an account is closed, no bonus interest will be payable for the month of closure.
+  - key: b-ae5e995b
+    conditions:
+      - type: DEPOSIT_BALANCE_INCREASED
+        value: "0.01"
+        label: "Grow your balance by any amount, not counting interest, from the first to the last day of the month"
+      - type: MAX_WITHDRAWALS
+        value: "2"
+        label: "Make no more than 2 withdrawals in the month"
+    deadline: month_end
+    bonus_paid: not_stated

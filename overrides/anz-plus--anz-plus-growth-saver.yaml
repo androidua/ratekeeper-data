@@ -1,0 +1,26 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "anz-plus/SAVING01"
+product_name: "ANZ Plus ANZ Plus Growth Saver"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://anz.com/plus/products"
+checked_against: "a004825b587bf7bc"
+# Why it needs checking: DEADLINE_IN_TEXT
+bonuses:
+  # Bonus rate today: 5.50%. The bank's own words:
+  #   Grow your savings by $100 or more (on top of any interest you receive) each month to earn a bonus rate with ANZ Plus Growth Saver.
+  #   Grow $100 by last business day of month
+  #   Grow your savings by $100 or more (on top of any interest you receive) each month to earn a bonus rate with ANZ Plus Growth Saver
+  - key: b-da15d07c
+    conditions:
+      - type: DEPOSIT_BALANCE_INCREASED
+        value: "100"
+        label: "Grow your savings by at least $100, not counting interest, by the last business day of the month"
+    deadline: last_business_day
+    bonus_paid: not_stated

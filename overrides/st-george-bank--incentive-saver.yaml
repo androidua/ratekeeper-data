@@ -1,0 +1,29 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "st-george-bank/STGSavIncentiveSaver"
+product_name: "St.George Bank Incentive Saver"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://www.stgeorge.com.au/personal/bank-accounts/savings-accounts/incentive-saver"
+checked_against: "e9fd1af00c52fa83"
+# Why it needs checking: DEADLINE_IN_TEXT, DIFFERS_BY_AGE
+notes: "Customers under 21 only need to grow the balance by $0.01. BankSA and Bank of Melbourne publish the same terms."
+bonuses:
+  # Bonus rate today: 5.64%. The bank's own words:
+  #   Add money to your account (interest payments don't count). Grow your balance before the last business day of the month
+  #   To earn Bonus interest rates, grow your account by at least $50 a month for customers 21 or over and keep your balance above $0.
+  #   To earn Bonus interest rates, grow your account by at least $0.01 a month for customers under 21 and keep your balance above $0.
+  - key: b-618f0736
+    conditions:
+      - type: DEPOSIT_BALANCE_INCREASED
+        value: "50"
+        label: "Grow your balance by at least $50, not counting interest (any amount if you are under 21)"
+      - type: OTHER
+        label: "Keep your balance above $0"
+    deadline: last_business_day
+    bonus_paid: not_stated

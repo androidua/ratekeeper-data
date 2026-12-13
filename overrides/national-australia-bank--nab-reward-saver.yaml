@@ -1,0 +1,32 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "national-australia-bank/2d188a0a-4e27-4c0f-9a6c-2eccdf534f91"
+product_name: "NATIONAL AUSTRALIA BANK NAB Reward Saver"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://www.nab.com.au/personal/accounts/savings-accounts/nab-reward-saver"
+checked_against: "0fa57ae86ff1630c"
+# Why it needs checking: CONDITIONS_ONLY_IN_TEXT, DEADLINE_IN_TEXT
+# The bank also says, elsewhere in the same record:
+#   Grow your savings faster with bonus interest for regular deposits and no withdrawals.
+#   Earn the base interest rate even if you withdraw your savings. Earn bonus interest for each month that you make at least one deposit on or before the second last banking day of that month and no withdrawals during that month
+notes: "The CDR record says both \"before\" and \"on or before\" the second last banking day. Confirm which is right."
+bonuses:
+  # Bonus rate today: 5.49%. The bank's own words:
+  #   Earn bonus interest for each month that you make at least one deposit before the second last banking day of that month and no withdrawals during that month
+  #   To receive bonus interest for the month, customer must make at least one deposit on or before the second last banking day and no withdrawals.
+  - key: b-88eb5b20
+    conditions:
+      - type: MIN_DEPOSITS
+        value: "1"
+        label: "Make at least 1 deposit on or before the second last banking day of the month"
+      - type: MAX_WITHDRAWALS
+        value: "0"
+        label: "Make no withdrawals in the month"
+    deadline: second_last_business_day
+    bonus_paid: not_stated

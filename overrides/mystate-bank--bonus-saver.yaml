@@ -1,0 +1,39 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "mystate-bank/f2c94853-abb7-4c8e-ae43-66427d186380"
+product_name: "MyState Bank Bonus Saver"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://mystate.com.au/bank-accounts/saving-accounts/bonus-saver-account/"
+checked_against: "3b0e445fb239a8c5"
+# Why it needs checking: CONDITIONS_ONLY_IN_TEXT, NO_BASE_RATE_PUBLISHED, OTHER_ACCOUNT_INVOLVED, SEVERAL_BONUSES
+# The bank also says, elsewhere in the same record:
+#   Enjoy bonus interest when you deposit $20 or more in to your Bonus Saver Account and make 5 or more eligible VISA Debit card transactions from your linked account each month. Take your money out as often as you need without losing the bonus interest you've already earned.
+notes: "The bank publishes the same bonus twice: 5.50% and 5.45%. The first looks like the total and the second like the part on top of a 0.05% base. The draft keeps the first. Confirm on the bank page."
+rate_rule:
+  method: bonus_is_total
+  bonuses: [b-f4f178a1]
+bonuses:
+  # Bonus rate today: 5.50%. The bank's own words:
+  #   Linked MyState Bank Glide Account or Basic Account
+  #   Enjoy bonus interest when an eligible deposit of $20 or more in to your Bonus Saver Account and make 5 or more eligible VISA Debit card transactions from your linked account each month.
+  - key: b-f4f178a1
+    conditions:
+      - type: MIN_DEPOSIT_AMOUNT
+        value: "20"
+        label: "Deposit at least $20 into your Bonus Saver Account"
+      - type: MIN_PURCHASES
+        value: "5"
+        label: "Make at least 5 eligible Visa Debit card transactions from your linked account"
+    deadline: month_end
+    bonus_paid: not_stated
+  # Bonus rate today: 5.45%. The bank's own words:
+  #   Enjoy bonus interest when an eligible deposit of $20 or more in to your Bonus Saver Account and make 5 or more eligible VISA Debit card transactions from your linked account each month.
+  #   Eligible deposit and Visa transactions are described on our web site.
+  - key: b-f70781b6
+    ignore: "true"

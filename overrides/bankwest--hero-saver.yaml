@@ -1,0 +1,31 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "bankwest/b7c55febbeab43e1b0969f28c617f780"
+product_name: "Bankwest Hero Saver"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://www.bankwest.com.au/savings-accounts/bonus-interest"
+checked_against: "d8606ed8efea211f"
+# Why it needs checking: DEADLINE_IN_TEXT, WITHDRAWAL_RULE_ONLY_IN_TEXT
+# The bank also says, elsewhere in the same record:
+#   To receive bonus interest, make at least one deposit of any amount (excluding interest) on or before the close of business on the last business day of the month, where you make a withdrawal the total deposits exceeds the total withdrawals made during the month.
+notes: "The CDR record describes this rule two ways: deposits higher than withdrawals, and a higher balance on the last business day than on the first. Use whichever the bank page says."
+bonuses:
+  # Bonus rate today: 0.00%, 5.40%. The bank's own words:
+  #   Bonus interest will be paid in respect of each day of a month of the year at Your Bonus Interest Rate on that day if the total amount of deposits (excluding interest) exceeds the total amount of withdrawals in that month.
+  #   Bonus interest will be paid in respect of each day of a month of the year at Your Bonus Interest Rate current on that day if the account balance (excluding interest) at the close of business hours on the last business day of the month is higher than at the first business day of the month. Bonus interest is only applicable for deposit balance up to $250,000.99 and amounts over this amount will not be eligible for the bonus interest.Bonus rates applied may vary. Terms and conditions may apply.
+  - key: b-f31e714a
+    conditions:
+      - type: MIN_DEPOSITS
+        value: "1"
+        label: "Make at least 1 deposit of any amount by the last business day of the month"
+      - type: DEPOSIT_BALANCE_INCREASED
+        value: "0.01"
+        label: "Have deposits that add up to more than your withdrawals for the month"
+    deadline: last_business_day
+    bonus_paid: not_stated

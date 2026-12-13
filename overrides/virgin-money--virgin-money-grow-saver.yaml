@@ -1,0 +1,43 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "virgin-money/d4176288-5c03-ee11-8f6e-00224814dce7"
+product_name: "Virgin Money Virgin Money Grow Saver"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://virginmoney.com.au/bank-and-save/accounts/grow-saver"
+checked_against: "25c78ed49a7e1b10"
+# Why it needs checking: CONDITIONS_ONLY_IN_TEXT, OPTIONAL_LOCK_FEATURE, SEVERAL_BONUSES
+rate_rule:
+  method: add_to_base
+  bonuses: [b-3d8496ca]
+bonuses:
+  # Bonus rate today: 3.50%. The bank's own words:
+  #   make at least 1 deposit and no more than 1 withdrawal in that month. To unlock Bonus Interest Rate on a particular account you must meet these conditions on that account.
+  #   Additional variable interest rate earned on a Grow Saver where the optional Lock Saver Feature is enabled. Provide 32 days' advance notice to unlock your account or withdraw your money.
+  - key: b-3d8496ca
+    conditions:
+      - type: MIN_DEPOSITS
+        value: "1"
+        label: "Make at least 1 deposit into this account in the month"
+      - type: MAX_WITHDRAWALS
+        value: "1"
+        label: "Make no more than 1 withdrawal from this account in the month"
+    deadline: month_end
+    bonus_paid: not_stated
+  # Bonus rate today: 2.20%. The bank's own words:
+  #   Additional variable interest rate earned on a Grow Saver where the optional Lock Saver Feature is enabled
+  #   Additional variable interest rate earned on a Grow Saver where the optional Lock Saver Feature is enabled. Provide 32 days' advance notice to unlock your account or withdraw your money.
+  #   Lock Saver Feature is enabled
+  - key: b-fcfb2321
+    kind: other
+    conditions:
+      - type: OTHER
+        kind: eligibility
+        label: "Turn on the optional Lock Saver feature, which needs 32 days' notice to withdraw"
+    deadline: month_end
+    bonus_paid: not_stated

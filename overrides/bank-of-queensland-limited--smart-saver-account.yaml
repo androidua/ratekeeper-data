@@ -1,0 +1,31 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "bank-of-queensland-limited/19906e88-5c03-ee11-8f6e-00224814d330"
+product_name: "Bank of Queensland Limited Smart Saver Account"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://www.boq.com.au/personal/banking/savings-and-term-deposits/smart-saver"
+checked_against: "3fc4a61a737fad97"
+# Why it needs checking: DEPOSIT_SOURCE_IN_TEXT, OTHER_ACCOUNT_INVOLVED
+# The bank also says, elsewhere in the same record:
+#   Enjoy bonus interest each month when you meet the criteria. Simply deposit a minimum of $1,000 into your linked Everyday Account from an external bank account (cash and cheques excluded) and make 5 eligible transactions to save faster!
+notes: "Cash and cheques don't count as an external deposit, according to the CDR record."
+bonuses:
+  # Bonus rate today: 5.80%. The bank's own words:
+  #   $1000 deposited per month + 5 eligible transactions
+  #   Bonus rate applies if Bonus Criteria is met. Otherwise only base rate (0.05%) will apply
+  - key: b-2a95e5a9
+    conditions:
+      - type: MIN_DEPOSIT_AMOUNT
+        value: "1000"
+        label: "Deposit at least $1,000 from an external bank account into your linked Everyday Account"
+      - type: MIN_PURCHASES
+        value: "5"
+        label: "Make at least 5 eligible transactions"
+    deadline: month_end
+    bonus_paid: not_stated

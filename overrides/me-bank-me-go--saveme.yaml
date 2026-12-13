@@ -1,0 +1,27 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "me-bank-me-go/99f3781e-102c-ee11-9966-002248e1d7d5"
+product_name: "ME Bank - ME Go SaveME"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://www.mebank.com.au/banking/saveme"
+checked_against: "eb1bbf640b399758"
+# Why it needs checking: OTHER_ACCOUNT_INVOLVED
+# The bank also says, elsewhere in the same record:
+#   Enjoy bonus interest each month when you meet the criteria. Simply make 4 eligible card purchases to save faster!
+bonuses:
+  # Bonus rate today: 4.80%. The bank's own words:
+  #   4 or more Visa Debit card purchases per month – which must be settled, not pending – using your linked SpendME account.
+  #   Bonus rate applies if Bonus Criteria is met. Otherwise only base rate will apply
+  - key: b-f4baef9e
+    conditions:
+      - type: MIN_PURCHASES
+        value: "4"
+        label: "Make at least 4 settled Visa Debit purchases using your linked SpendME account"
+    deadline: month_end
+    bonus_paid: not_stated

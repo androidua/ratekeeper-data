@@ -1,0 +1,50 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "westpac/SavLife"
+product_name: "Westpac Westpac Life"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://www.westpac.com.au/bank-accounts/savings-accounts/life"
+checked_against: "e70e8692d33d1799"
+# Why it needs checking: DEADLINE_IN_TEXT, DIFFERS_BY_AGE, FREE_TEXT_CONDITION, GROWTH_RULE_ONLY_IN_TEXT, OTHER_ACCOUNT_INVOLVED, SEVERAL_BONUSES, WITHDRAWAL_RULE_ONLY_IN_TEXT
+# The bank also says, elsewhere in the same record:
+#   Bonus interest - You could boost savings each month you grow your balance.
+notes: "The second bonus (Spend&Save) is an optional extra for ages 18 to 40, so the total uses the main bonus only."
+rate_rule:
+  method: add_to_base
+  bonuses: [b-e0a1fe71]
+bonuses:
+  # Bonus rate today: 5.40%. The bank's own words:
+  #   Interest is calculated daily on your account balance up to the second last business day of the month. Interest is paid into the account on the last business day of the month.
+  #   Account balance must not fall below $0 at any time. Make at least one deposit. Interest paid into the account doesn't count. Account balance on the last business day of the month is higher than the account balance on the last business day of the previous month.
+  - key: b-e0a1fe71
+    conditions:
+      - type: MIN_DEPOSITS
+        value: "1"
+        label: "Make at least 1 deposit in the month"
+      - type: DEPOSIT_BALANCE_INCREASED
+        value: "0.01"
+        label: "Have a higher balance on the last business day than on the last business day of the previous month"
+      - type: OTHER
+        label: "Keep your balance at $0 or above all month"
+    deadline: last_business_day
+    bonus_paid: not_stated
+  # Bonus rate today: 0.70%. The bank's own words:
+  #   Be aged 18-40 with a Westpac Life and Westpac Choice account in your name (Joint accounts are not eligible and only one Spend&Save offer applies per customer). When you turn 41, you'll still be eligible for the Spend&Save bonus during the month you turn 41 but no longer be eligible for the Spend&Save variable bonus rate in the month following your birthday.If you have multiple Westpac Life accounts, only the earliest opened account is eligible for bonus interest. Make at least 20 eligible purchases with the Debit Mastercard linked to your Westpac Choice account. Purchases must be settled (not pending) by 11:59pm Sydney time on the second last business day within a month. Offer may be varied or withdrawn at any time.
+  #   You must make 20 eligible purchases with the debit card linked to your Westpac Choice account
+  #   On up to $150,000 Spend&Save variable bonus rate.
+  - key: b-27321bd7
+    conditions:
+      - type: MIN_PURCHASES
+        value: "20"
+        label: "Make at least 20 eligible purchases with the debit card linked to your Westpac Choice account"
+      - type: OTHER
+        kind: eligibility
+        label: "Be aged 18 to 40 and hold a Westpac Choice account in your own name"
+    deadline: second_last_business_day
+    bonus_paid: not_stated

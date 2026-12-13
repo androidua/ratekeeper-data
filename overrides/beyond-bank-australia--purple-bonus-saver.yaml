@@ -1,0 +1,29 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "beyond-bank-australia/32"
+product_name: "Beyond Bank Australia Purple Bonus Saver"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://www.beyondbank.com.au/bank-and-save/accounts/savings-accounts/purple-bonus-saver-account/"
+checked_against: "4e685785d998b1ac"
+# Why it needs checking: WITHDRAWAL_RULE_ONLY_IN_TEXT
+bonuses:
+  # Bonus rate today: 5.14%. The bank's own words:
+  #   BONUS TIERS
+  #   You will become eligible for bonus interest if you: a) deposit at least $50 during the month; and b) do not make a withdrawal during the same month. Interest is paid monthly.
+  #   Deposit at least $50 into the account each month.
+  - key: b-071c1213
+    conditions:
+      - type: MIN_DEPOSIT_AMOUNT
+        value: "50"
+        label: "Deposit at least $50 in the month"
+      - type: MAX_WITHDRAWALS
+        value: "0"
+        label: "Make no withdrawals in the month"
+    deadline: month_end
+    bonus_paid: not_stated

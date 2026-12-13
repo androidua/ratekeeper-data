@@ -1,0 +1,43 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "up/up-saver"
+product_name: "Up Up Saver"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://up.com.au/saving"
+checked_against: "c3b79082430a5e76"
+# Why it needs checking: DEPOSIT_RULE_ONLY_IN_TEXT, OTHER_ACCOUNT_INVOLVED, RATE_MAY_BE_A_TOTAL, SEVERAL_BONUSES, WITHDRAWAL_RULE_ONLY_IN_TEXT
+notes: "The bank says the total is 5.85%, which is both published bonuses added together. Confirm on the bank page."
+rate_rule:
+  method: add_to_base
+  bonuses: [b-e605b9e4, b-5275b7db]
+bonuses:
+  # Bonus rate today: 2.00%, 3.85%. The bank's own words:
+  #   Earn a total 5.85% on any eligible Saver when you make 5 or more eligible card purchases from your Everyday Account and no withdrawals are made from that Saver during the month. No monthly deposit required.
+  #   Available on multiple Savers, up to a combined balance of $250,000.
+  #   This rate applies to the portion of your combined Saver balances above $250,000, when no withdrawals are made during the month and you make 5 or more eligible card purchases from your Everyday Account.
+  #   Available on multiple Savers, exceeding a combined balance of $250,000.
+  - key: b-e605b9e4
+    conditions:
+      - type: MIN_PURCHASES
+        value: "5"
+        label: "Make at least 5 eligible card purchases from your Everyday Account"
+      - type: MAX_WITHDRAWALS
+        value: "0"
+        label: "Make no withdrawals from that Saver in the month"
+    deadline: month_end
+    bonus_paid: not_stated
+  # Bonus rate today: 2.00%. The bank's own words:
+  #   Earn a total 2.00% on any eligible Saver you withdraw from during the month, when you make 5 or more eligible card purchases from your Everyday Account.
+  - key: b-5275b7db
+    conditions:
+      - type: MIN_PURCHASES
+        value: "5"
+        label: "Make at least 5 eligible card purchases from your Everyday Account"
+    deadline: month_end
+    bonus_paid: not_stated

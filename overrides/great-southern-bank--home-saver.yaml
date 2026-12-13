@@ -1,0 +1,29 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "great-southern-bank/2000-3100"
+product_name: "Great Southern Bank Home Saver"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://www.greatsouthernbank.com.au/bank-and-save/savings-accounts/home-saver"
+checked_against: "bc6d9d3aa6b4f480"
+# Why it needs checking: CONDITIONS_ONLY_IN_TEXT, DEPOSIT_SOURCE_IN_TEXT, OTHER_ACCOUNT_INVOLVED
+# The bank also says, elsewhere in the same record:
+#   Receive bonus interest on balances up to $100,000 when you deposit $2,000 or more each month into your Everyday Edge Account from a non-Great Southern Bank account and make five or more Visa Debit Card purchases.
+bonuses:
+  # Bonus rate today: 5.25%. The bank's own words:
+  #   Receive bonus interest on balances up to $100,000 when you deposit $2,000 or more each month into your Everyday Edge Account from a non-Great Southern Bank account and make five or more Visa Debit Card purchases.
+  - key: b-bc44789d
+    conditions:
+      - type: MIN_DEPOSIT_AMOUNT
+        value: "2000"
+        label: "Deposit at least $2,000 from a non-Great Southern Bank account into your Everyday Edge Account"
+      - type: MIN_PURCHASES
+        value: "5"
+        label: "Make at least 5 Visa Debit Card purchases"
+    deadline: month_end
+    bonus_paid: not_stated
