@@ -1,0 +1,542 @@
+{
+ "bank_name": "Australian Military Bank",
+ "normaliser_version": 1,
+ "products": {
+  "0e430bc8-9f14-42f2-b27e-a2a85dc11cb2": {
+   "bank_id": "australian-military-bank",
+   "bank_name": "Australian Military Bank",
+   "bank_page": "https://www.australianmilitarybank.com.au/everyday-accounts/military-rewards",
+   "bank_terms_page": "https://www.australianmilitarybank.com.au/disclosuredocuments",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "AMB Bank Product",
+   "cdr_product_id": "0e430bc8-9f14-42f2-b27e-a2a85dc11cb2",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "61b4994995b9694f",
+   "customer_type": "personal",
+   "effective_from": "2024-02-21T13:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "australian-military-bank/0e430bc8-9f14-42f2-b27e-a2a85dc11cb2",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Military Rewards Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.open.australianmilitarybank.com.au/cds-au/v1/banking/products/0e430bc8-9f14-42f2-b27e-a2a85dc11cb2",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "326776d2-ae4e-445b-bb8a-eca7cfed1ec5": {
+   "bank_id": "australian-military-bank",
+   "bank_name": "Australian Military Bank",
+   "bank_page": "https://www.australianmilitarybank.com.au/savings-accounts/christmas-club-account",
+   "bank_terms_page": "https://www.australianmilitarybank.com.au/disclosuredocuments",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "AMB Bank Product",
+   "cdr_product_id": "326776d2-ae4e-445b-bb8a-eca7cfed1ec5",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d1781a39e8b27700",
+   "customer_type": "personal",
+   "effective_from": "2021-12-31T13:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.02",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "australian-military-bank/326776d2-ae4e-445b-bb8a-eca7cfed1ec5",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Christmas Club",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.open.australianmilitarybank.com.au/cds-au/v1/banking/products/326776d2-ae4e-445b-bb8a-eca7cfed1ec5",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "3c42c73d-8632-4304-9f0e-132ad5f1ab42": {
+   "bank_id": "australian-military-bank",
+   "bank_name": "Australian Military Bank",
+   "bank_page": "https://www.australianmilitarybank.com.au//superannuation/diy-super-saver-account",
+   "bank_terms_page": "https://www.australianmilitarybank.com.au/disclosuredocuments",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.046",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "AMB Bank Product",
+   "cdr_product_id": "3c42c73d-8632-4304-9f0e-132ad5f1ab42",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "20f95b272ca5bd8f",
+   "customer_type": "personal",
+   "effective_from": "2023-11-16T13:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.046",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "australian-military-bank/3c42c73d-8632-4304-9f0e-132ad5f1ab42",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "DIY Super Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.open.australianmilitarybank.com.au/cds-au/v1/banking/products/3c42c73d-8632-4304-9f0e-132ad5f1ab42",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "73be3d87-1bcb-408b-88d1-795fb816f9d9": {
+   "bank_id": "australian-military-bank",
+   "bank_name": "Australian Military Bank",
+   "bank_page": "https://www.australianmilitarybank.com.au/everyday-accounts/access",
+   "bank_terms_page": "https://www.australianmilitarybank.com.au/disclosuredocuments",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "AMB Bank Product",
+   "cdr_product_id": "73be3d87-1bcb-408b-88d1-795fb816f9d9",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "edb5d08e58a01745",
+   "customer_type": "personal",
+   "effective_from": "2024-02-21T13:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "australian-military-bank/73be3d87-1bcb-408b-88d1-795fb816f9d9",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Access Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.open.australianmilitarybank.com.au/cds-au/v1/banking/products/73be3d87-1bcb-408b-88d1-795fb816f9d9",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "9d1888b8-097d-4c21-849f-730bfaace6c3": {
+   "bank_id": "australian-military-bank",
+   "bank_name": "Australian Military Bank",
+   "bank_page": "https://www.australianmilitarybank.com.au/savings-account/online-saver",
+   "bank_terms_page": "https://www.australianmilitarybank.com.au/disclosuredocuments",
+   "base_rates": [
+    {
+     "bank_wording": "Base Rate",
+     "max": "500000",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "A bonus interest rate for balances between $5,000 - $500,000 when no withdrawals are made during the calendar month"
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-5dd72072",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "500000",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.0525",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "The bonus interest rate is applicable to the full account balance when you maintain a balance between $0 and $500,000 and don’t make any withdrawals during the month."
+     ]
+    }
+   ],
+   "brand_label": "AMB Bank Product",
+   "cdr_product_id": "9d1888b8-097d-4c21-849f-730bfaace6c3",
+   "checklist_status": "needs_override",
+   "content_hash": "44d2d9c5addd2833",
+   "customer_type": "personal",
+   "effective_from": "2023-11-30T13:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.0525",
+    "total_rate": "0.0535",
+    "total_withheld_reason": null
+   },
+   "id": "australian-military-bank/9d1888b8-097d-4c21-849f-730bfaace6c3",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 11,
+   "name": "Online Saver",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://public.open.australianmilitarybank.com.au/cds-au/v1/banking/products/9d1888b8-097d-4c21-849f-730bfaace6c3",
+   "terms_hash": "6f1d69333fa3cfe4"
+  },
+  "a1a3eba2-34ff-45f2-b097-905a0f845834": {
+   "bank_id": "australian-military-bank",
+   "bank_name": "Australian Military Bank",
+   "bank_page": "https://www.australianmilitarybank.com.au/everyday-accounts/recruit-salary-saver",
+   "bank_terms_page": "https://www.australianmilitarybank.com.au/disclosuredocuments",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "AMB Bank Product",
+   "cdr_product_id": "a1a3eba2-34ff-45f2-b097-905a0f845834",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "3c600493e0220991",
+   "customer_type": "personal",
+   "effective_from": "2024-02-21T13:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.02",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "australian-military-bank/a1a3eba2-34ff-45f2-b097-905a0f845834",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 30,
+   "min_age": 12,
+   "name": "Recruit Salary Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.open.australianmilitarybank.com.au/cds-au/v1/banking/products/a1a3eba2-34ff-45f2-b097-905a0f845834",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "a7d9a6dc-8261-4252-978b-66bb95bec20c": {
+   "bank_id": "australian-military-bank",
+   "bank_name": "Australian Military Bank",
+   "bank_page": "https://www.australianmilitarybank.com.au/superannuation/capital-guaranteed-super-account",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": "Base rate",
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "10K plus",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "AMB Bank Product",
+   "cdr_product_id": "a7d9a6dc-8261-4252-978b-66bb95bec20c",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "89d36b1cfeb7b883",
+   "customer_type": "personal",
+   "effective_from": "2025-03-17T13:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0025",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "australian-military-bank/a7d9a6dc-8261-4252-978b-66bb95bec20c",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Capital Guaranteed Super",
+   "other_rates": [
+    {
+     "bank_wording": null,
+     "cdr_rate_type": "FIXED",
+     "rate": "0.04"
+    },
+    {
+     "bank_wording": null,
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0345"
+    },
+    {
+     "bank_wording": "Maximum rate",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.054"
+    }
+   ],
+   "review_flags": [],
+   "source_url": "https://public.open.australianmilitarybank.com.au/cds-au/v1/banking/products/a7d9a6dc-8261-4252-978b-66bb95bec20c",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "cc36cf83-266d-4537-8c71-325313bf07c4": {
+   "bank_id": "australian-military-bank",
+   "bank_name": "Australian Military Bank",
+   "bank_page": "https://www.australianmilitarybank.com.au/superannuation/capital-guaranteed-pension-account",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": "Base rate",
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "10K plus",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "AMB Bank Product",
+   "cdr_product_id": "cc36cf83-266d-4537-8c71-325313bf07c4",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "4f6a8f427297db5c",
+   "customer_type": "personal",
+   "effective_from": "2025-03-17T13:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0025",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "australian-military-bank/cc36cf83-266d-4537-8c71-325313bf07c4",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Capital Guaranteed Pension Account",
+   "other_rates": [
+    {
+     "bank_wording": null,
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0345"
+    },
+    {
+     "bank_wording": null,
+     "cdr_rate_type": "FIXED",
+     "rate": "0.04"
+    },
+    {
+     "bank_wording": "Maximum rate",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.054"
+    }
+   ],
+   "review_flags": [],
+   "source_url": "https://public.open.australianmilitarybank.com.au/cds-au/v1/banking/products/cc36cf83-266d-4537-8c71-325313bf07c4",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "d397f2bc-69e8-4bbc-b5ec-b990ba568d9c": {
+   "bank_id": "australian-military-bank",
+   "bank_name": "Australian Military Bank",
+   "bank_page": "https://www.australianmilitarybank.com.au/everyday-accounts/pension-access-account",
+   "bank_terms_page": "https://www.australianmilitarybank.com.au/disclosuredocuments",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "AMB Bank Product",
+   "cdr_product_id": "d397f2bc-69e8-4bbc-b5ec-b990ba568d9c",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "bb1b6ea3d3b404a3",
+   "customer_type": "personal",
+   "effective_from": "2024-02-21T13:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.02",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "australian-military-bank/d397f2bc-69e8-4bbc-b5ec-b990ba568d9c",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 55,
+   "name": "Pension Access Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.open.australianmilitarybank.com.au/cds-au/v1/banking/products/d397f2bc-69e8-4bbc-b5ec-b990ba568d9c",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "e85fb967-c363-445c-b811-014eb864f3b7": {
+   "bank_id": "australian-military-bank",
+   "bank_name": "Australian Military Bank",
+   "bank_page": "https://www.australianmilitarybank.com.au/everyday-accounts/military-clubs-account?action",
+   "bank_terms_page": "https://www.australianmilitarybank.com.au/disclosuredocuments",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "AMB Bank Product",
+   "cdr_product_id": "e85fb967-c363-445c-b811-014eb864f3b7",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "cc2de78727f51a13",
+   "customer_type": "business",
+   "effective_from": "2024-02-21T13:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "australian-military-bank/e85fb967-c363-445c-b811-014eb864f3b7",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Military Clubs Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.open.australianmilitarybank.com.au/cds-au/v1/banking/products/e85fb967-c363-445c-b811-014eb864f3b7",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "f541d5ed-51df-4c4d-8e8c-2d2e70f18e4e": {
+   "bank_id": "australian-military-bank",
+   "bank_name": "Australian Military Bank",
+   "bank_page": "https://www.australianmilitarybank.com.au/everyday-accounts/military-kids-account",
+   "bank_terms_page": "https://www.australianmilitarybank.com.au/disclosuredocuments",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "AMB Bank Product",
+   "cdr_product_id": "f541d5ed-51df-4c4d-8e8c-2d2e70f18e4e",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "48ba81808093629c",
+   "customer_type": "personal",
+   "effective_from": "2024-12-12T13:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "australian-military-bank/f541d5ed-51df-4c4d-8e8c-2d2e70f18e4e",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 18,
+   "min_age": null,
+   "name": "Military Kids Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.open.australianmilitarybank.com.au/cds-au/v1/banking/products/f541d5ed-51df-4c4d-8e8c-2d2e70f18e4e",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

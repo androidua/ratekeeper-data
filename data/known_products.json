@@ -1,0 +1,4815 @@
+{
+ "afg-home-loans-alpha": {
+  "brand_id": "31433b9c-5ec0-f011-aa43-00224814aa8a",
+  "name": "AFG Home Loans Alpha",
+  "products": {
+   "bbc91f98-05e3-4711-ab53-a984c66398a4": {
+    "first_seen": "2026-12-13",
+    "name": "AFG Alpha Offset Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "alex-bank": {
+  "brand_id": "ceca4dce-3f8f-ef11-95f6-000d3a79c46e",
+  "name": "Alex.Bank",
+  "products": {
+   "086e30f2-dbbb-4252-a3a6-73848456b2cb": {
+    "first_seen": "2026-12-13",
+    "name": "Savings",
+    "unlisted_since": null
+   }
+  }
+ },
+ "amp-bank-go": {
+  "brand_id": "cb31cdc7-ec9c-ef11-95f6-000d3a79c46e",
+  "name": "AMP Bank GO",
+  "products": {
+   "3886c579-2875-4c1d-99ae-03ab10b2d4ae": {
+    "first_seen": "2026-12-13",
+    "name": " AMP Bank GO Save",
+    "unlisted_since": null
+   },
+   "3886fd0f-7d10-4e6c-b550-2faab05e4e50": {
+    "first_seen": "2026-12-13",
+    "name": "AMP Bank GO Business Save",
+    "unlisted_since": null
+   },
+   "742ac387-bd04-489d-a60b-6af630eee3ff": {
+    "first_seen": "2026-12-13",
+    "name": "AMP Bank GO Joint Everyday Account",
+    "unlisted_since": null
+   },
+   "90821a8d-3356-4e9a-bc23-13f16e03d413": {
+    "first_seen": "2026-12-13",
+    "name": "AMP Bank GO Everyday Account",
+    "unlisted_since": null
+   },
+   "908e6787-1a71-4f7f-a982-6f93a557020e": {
+    "first_seen": "2026-12-13",
+    "name": "AMP Bank GO Everyday Business Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "amp-my-amp": {
+  "brand_id": "f9b52d0f-1e2d-eb11-a835-000d3a8842e1",
+  "name": "AMP - My AMP",
+  "products": {
+   "AMP_CASH_MANAGER": {
+    "first_seen": "2026-12-13",
+    "name": "AMP Cash Manager",
+    "unlisted_since": null
+   },
+   "AMP_OFFSET_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "AMP Offset Deposit Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "anz": {
+  "brand_id": "f4562bb8-e394-ea11-a831-000d3a8842e1",
+  "name": "ANZ",
+  "products": {
+   "0ced99b7-dfc1-dc2b-8cad-910424a2d186": {
+    "first_seen": "2026-12-13",
+    "name": "ANZ Business Extra",
+    "unlisted_since": null
+   },
+   "34fde390-c762-4c5b-90f1-f65af6c0aa3b": {
+    "first_seen": "2026-12-13",
+    "name": "Farm Management Deposit Fixed Term",
+    "unlisted_since": null
+   },
+   "3776f456-9612-1354-70db-a165f84ef653": {
+    "first_seen": "2026-12-13",
+    "name": "ANZ Online Saver",
+    "unlisted_since": null
+   },
+   "5eb62ffc-51f0-6ac0-2abf-d81b260ee260": {
+    "first_seen": "2026-12-13",
+    "name": "ANZ Access Advantage",
+    "unlisted_since": null
+   },
+   "78df30d3-62c7-448d-b8ed-5da59894eb79": {
+    "first_seen": "2026-12-13",
+    "name": "ANZ V2 PLUS",
+    "unlisted_since": null
+   },
+   "79c2b4dd-7c4d-4f06-b8b4-874eb2178e31": {
+    "first_seen": "2026-12-13",
+    "name": "Farm Management Deposit At Call",
+    "unlisted_since": null
+   },
+   "7ea773cd-1628-4536-bb7f-849bbb815672": {
+    "first_seen": "2026-12-13",
+    "name": "ANZ One Offset Account",
+    "unlisted_since": null
+   },
+   "966088bd-e7f8-0422-ecb0-3f107f581dac": {
+    "first_seen": "2026-12-13",
+    "name": "ANZ Premium Cash Management Account",
+    "unlisted_since": null
+   },
+   "9ee28889-8f88-4299-358c-c485bbedd6db": {
+    "first_seen": "2026-12-13",
+    "name": "ANZ Business Essentials",
+    "unlisted_since": null
+   },
+   "a8233e0a-9552-1e7e-3847-1bff290266ef": {
+    "first_seen": "2026-12-13",
+    "name": "ANZ Business Online Saver",
+    "unlisted_since": null
+   },
+   "dbc12167-d706-13e3-14bd-190a25356ddb": {
+    "first_seen": "2026-12-13",
+    "name": "ANZ Access Basic",
+    "unlisted_since": null
+   },
+   "e9a3b4fe-240c-388e-2282-42db8f570e63": {
+    "first_seen": "2026-12-13",
+    "name": "ANZ Progress Saver",
+    "unlisted_since": null
+   },
+   "ef5d9d5e-f822-4e9f-8b95-f0683115539f": {
+    "first_seen": "2026-12-13",
+    "name": "ANZ SMSF Cash Hub Account",
+    "unlisted_since": null
+   },
+   "f9ec7ae4-f606-0e91-9403-d6ce664eb765": {
+    "first_seen": "2026-12-13",
+    "name": "ANZ Pensioner Advantage Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "anz-plus": {
+  "brand_id": "e89bd6dc-0515-ec11-a826-000d3a884a20",
+  "name": "ANZ Plus",
+  "products": {
+   "SAVING01": {
+    "first_seen": "2026-12-13",
+    "name": "ANZ Plus Growth Saver",
+    "unlisted_since": null
+   },
+   "SAVING02": {
+    "first_seen": "2026-12-13",
+    "name": "ANZ Plus Flex Saver",
+    "unlisted_since": null
+   },
+   "TRANSACT01": {
+    "first_seen": "2026-12-13",
+    "name": "ANZ Plus Everyday",
+    "unlisted_since": null
+   }
+  }
+ },
+ "arab-bank-australia-limited": {
+  "brand_id": "d77535b2-ad4a-ed11-a833-000d3a8830d6",
+  "name": "Arab Bank Australia Limited",
+  "products": {
+   "BOSA01": {
+    "first_seen": "2026-12-13",
+    "name": "Business Online Savings Account",
+    "unlisted_since": null
+   },
+   "CMA01": {
+    "first_seen": "2026-12-13",
+    "name": "Cash Management Account",
+    "unlisted_since": null
+   },
+   "ESSOFFSET01": {
+    "first_seen": "2026-12-13",
+    "name": "Essentials Offset Account",
+    "unlisted_since": null
+   },
+   "POSA01": {
+    "first_seen": "2026-12-13",
+    "name": "Personal Online Savings Account",
+    "unlisted_since": null
+   },
+   "STACHF01": {
+    "first_seen": "2026-12-13",
+    "name": "Foreign Currency Statement Account (CHF)",
+    "unlisted_since": null
+   },
+   "STAEUR01": {
+    "first_seen": "2026-12-13",
+    "name": "Foreign Currency Statement Account (EUR)",
+    "unlisted_since": null
+   },
+   "STASTUDENT01": {
+    "first_seen": "2026-12-13",
+    "name": "Statement (Student) Account",
+    "unlisted_since": null
+   },
+   "STAUSD01": {
+    "first_seen": "2026-12-13",
+    "name": "Foreign Currency Statement Account (USD)",
+    "unlisted_since": null
+   },
+   "Stmt01": {
+    "first_seen": "2026-12-13",
+    "name": "Statement Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "aussie-elevate": {
+  "brand_id": "fb81a857-36c0-f011-aa43-00224814aa8a",
+  "name": "Aussie Elevate",
+  "products": {
+   "53f14446-652a-47f7-95c9-b303de86c7ac": {
+    "first_seen": "2026-12-13",
+    "name": "Aussie Elevate Offset Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "aussie-home-loans": {
+  "brand_id": "23cf60aa-2fbd-eb11-a823-000d3a884a20",
+  "name": "Aussie Home Loans",
+  "products": {}
+ },
+ "australian-military-bank": {
+  "brand_id": "2ee9e2a8-1c98-eb11-a821-000d3a884a20",
+  "name": "Australian Military Bank",
+  "products": {
+   "0e430bc8-9f14-42f2-b27e-a2a85dc11cb2": {
+    "first_seen": "2026-12-13",
+    "name": "Military Rewards Account",
+    "unlisted_since": null
+   },
+   "326776d2-ae4e-445b-bb8a-eca7cfed1ec5": {
+    "first_seen": "2026-12-13",
+    "name": "Christmas Club",
+    "unlisted_since": null
+   },
+   "3c42c73d-8632-4304-9f0e-132ad5f1ab42": {
+    "first_seen": "2026-12-13",
+    "name": "DIY Super Saver",
+    "unlisted_since": null
+   },
+   "73be3d87-1bcb-408b-88d1-795fb816f9d9": {
+    "first_seen": "2026-12-13",
+    "name": "Access Account",
+    "unlisted_since": null
+   },
+   "9d1888b8-097d-4c21-849f-730bfaace6c3": {
+    "first_seen": "2026-12-13",
+    "name": "Online Saver",
+    "unlisted_since": null
+   },
+   "a1a3eba2-34ff-45f2-b097-905a0f845834": {
+    "first_seen": "2026-12-13",
+    "name": "Recruit Salary Saver",
+    "unlisted_since": null
+   },
+   "a7d9a6dc-8261-4252-978b-66bb95bec20c": {
+    "first_seen": "2026-12-13",
+    "name": " Capital Guaranteed Super",
+    "unlisted_since": null
+   },
+   "cc36cf83-266d-4537-8c71-325313bf07c4": {
+    "first_seen": "2026-12-13",
+    "name": "Capital Guaranteed Pension Account",
+    "unlisted_since": null
+   },
+   "d397f2bc-69e8-4bbc-b5ec-b990ba568d9c": {
+    "first_seen": "2026-12-13",
+    "name": "Pension Access Account",
+    "unlisted_since": null
+   },
+   "e85fb967-c363-445c-b811-014eb864f3b7": {
+    "first_seen": "2026-12-13",
+    "name": "Military Clubs Account",
+    "unlisted_since": null
+   },
+   "f541d5ed-51df-4c4d-8e8c-2d2e70f18e4e": {
+    "first_seen": "2026-12-13",
+    "name": "Military Kids Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "australian-mutual-bank-ltd": {
+  "brand_id": "c289cfa3-b00b-ec11-a826-000d3a884a20",
+  "name": "Australian Mutual Bank LTD",
+  "products": {
+   "15360d80-4521-11f1-bb7b-325096b39f47": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Business Account",
+    "unlisted_since": null
+   },
+   "418314aa-1e84-11f1-9ce5-325096b39f47": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Direct Account",
+    "unlisted_since": null
+   },
+   "4fbd13a4-4521-11f1-96bb-325096b39f47": {
+    "first_seen": "2026-12-13",
+    "name": "Business Saver account",
+    "unlisted_since": null
+   },
+   "56cc9200-1e84-11f1-a63e-325096b39f47": {
+    "first_seen": "2026-12-13",
+    "name": "Momentum Saver account",
+    "unlisted_since": null
+   },
+   "6f62dcb6-4521-11f1-97b8-325096b39f47": {
+    "first_seen": "2026-12-13",
+    "name": "Pension Advantage Account",
+    "unlisted_since": null
+   },
+   "82bd17b8-4521-11f1-b40a-325096b39f47": {
+    "first_seen": "2026-12-13",
+    "name": "Edvest Cash Management account",
+    "unlisted_since": null
+   },
+   "94ca1fdc-4521-11f1-8d4a-325096b39f47": {
+    "first_seen": "2026-12-13",
+    "name": "Starter Saver account",
+    "unlisted_since": null
+   },
+   "a9c7fab2-4521-11f1-a01e-325096b39f47": {
+    "first_seen": "2026-12-13",
+    "name": "Essential Saver account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "auswide-bank-ltd": {
+  "brand_id": "036fc691-efae-eb11-a822-000d3a884a20",
+  "name": "Auswide Bank Ltd",
+  "products": {
+   "0f2f9cef-6eb8-4cd4-8e1f-a029dca347b6": {
+    "first_seen": "2026-12-13",
+    "name": "WEALTH MANAGEMENT ACCOUNT",
+    "unlisted_since": null
+   },
+   "2a8b2cf9-0e9a-49a3-bb3a-aeab5a62042d": {
+    "first_seen": "2026-12-13",
+    "name": "SELF-MANAGED SUPER FUND",
+    "unlisted_since": null
+   },
+   "4a276227-7f7a-4cac-a018-88138b099a8e": {
+    "first_seen": "2026-12-13",
+    "name": "BONUS PLUS SAVER",
+    "unlisted_since": null
+   },
+   "4bc606d6-2ed5-4ff4-8404-5f48609536e8": {
+    "first_seen": "2026-12-13",
+    "name": "ONLINE SAVER",
+    "unlisted_since": null
+   },
+   "50c95686-e192-43d4-9fcb-a058c7b179d6": {
+    "first_seen": "2026-12-13",
+    "name": "EVERYDAY BASIC ACCOUNT",
+    "unlisted_since": null
+   },
+   "516f4dc2-271b-4812-91ce-fdb9a6eb6c04": {
+    "first_seen": "2026-12-13",
+    "name": "ZIGGY KIDS SAVER",
+    "unlisted_since": null
+   },
+   "5dab416d-1eab-4066-8fc8-ef7ca7ecb8fa": {
+    "first_seen": "2026-12-13",
+    "name": "CONTROLLED MONEY",
+    "unlisted_since": null
+   },
+   "60f02256-3125-4a50-964f-bdb862efdd4e": {
+    "first_seen": "2026-12-13",
+    "name": "CASH MANAGEMENT",
+    "unlisted_since": null
+   },
+   "6a57ef7d-c05c-4177-8dbb-9e0ce5f55d5f": {
+    "first_seen": "2026-12-13",
+    "name": "INSTANT ACCESS ACCOUNT",
+    "unlisted_since": null
+   },
+   "73a44d40-679a-44ec-aff1-67a5de45cf69": {
+    "first_seen": "2026-12-13",
+    "name": "NATIONAL SENIORS AUSTRALIA MONEY MANAGER ACCOUNT",
+    "unlisted_since": null
+   },
+   "83899927-ff5a-4ef6-9abe-de02bbfaf8cb": {
+    "first_seen": "2026-12-13",
+    "name": "EVERYDAY CLUB ACCOUNT",
+    "unlisted_since": null
+   },
+   "8f569f3c-c774-4fc5-89e7-c9fcb0a28aa8": {
+    "first_seen": "2026-12-13",
+    "name": "BUSINESS ACCESS ACCOUNT",
+    "unlisted_since": null
+   },
+   "980a2b84-1857-4ee3-b34a-6232d4def985": {
+    "first_seen": "2026-12-13",
+    "name": "MORTGAGE OFFSET ACCOUNT",
+    "unlisted_since": null
+   },
+   "c737c0cd-7416-4aaf-b4e4-56b546089097": {
+    "first_seen": "2026-12-13",
+    "name": "EVERYDAY ACCESS ACCOUNT",
+    "unlisted_since": null
+   },
+   "f2128e71-81e5-4cac-b08d-cfcbf21b113f": {
+    "first_seen": "2026-12-13",
+    "name": "ESTATE MANAGEMENT ACCOUNT",
+    "unlisted_since": null
+   }
+  }
+ },
+ "bank-australia": {
+  "brand_id": "578efc60-4eb1-eb11-a822-000d3a884a20",
+  "name": "Bank Australia",
+  "products": {
+   "2c4feb40-55f1-4b95-bec4-4e78ec0d530f": {
+    "first_seen": "2026-12-13",
+    "name": "Commercial Access",
+    "unlisted_since": null
+   },
+   "3c92e6b4-a875-417d-aae7-4bccfceee2f3": {
+    "first_seen": "2026-12-13",
+    "name": "Commercial Saver",
+    "unlisted_since": null
+   },
+   "49f8431a-85a3-4867-845f-dd620d13fd7b": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver",
+    "unlisted_since": null
+   },
+   "4d9a5a0f-c608-4e31-a9fa-9e7121fbc7a4": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Access",
+    "unlisted_since": null
+   },
+   "74abc113-f4ee-4bac-a973-5a2218f543a1": {
+    "first_seen": "2026-12-13",
+    "name": "Mortgage Offset - Fixed",
+    "unlisted_since": null
+   },
+   "90eba5f9-85d1-444e-9bea-48c262661f2b": {
+    "first_seen": "2026-12-13",
+    "name": "Mortgage Offset",
+    "unlisted_since": null
+   },
+   "a5e38f71-fd3d-4a3a-8c05-7b9d4d6bfcca": {
+    "first_seen": "2026-12-13",
+    "name": "Online Saver",
+    "unlisted_since": null
+   },
+   "a87013b2-5589-4f32-a410-2c3c1d661137": {
+    "first_seen": "2026-12-13",
+    "name": "mySaver",
+    "unlisted_since": null
+   },
+   "ac8412c5-9a3c-4e4b-8063-7c81b8aa4049": {
+    "first_seen": "2026-12-13",
+    "name": "Basic Access",
+    "unlisted_since": null
+   },
+   "bfbb617e-7440-4f9e-b71f-51d1617a1f67": {
+    "first_seen": "2026-12-13",
+    "name": "Community Access",
+    "unlisted_since": null
+   }
+  }
+ },
+ "bank-first": {
+  "brand_id": "6033e46f-ea9c-eb11-a821-000d3a884a20",
+  "name": "Bank First",
+  "products": {
+   "084cf055-883f-4214-8d86-d99811bba357": {
+    "first_seen": "2026-12-13",
+    "name": "Preschool Savings Account",
+    "unlisted_since": null
+   },
+   "2e9788d2-636a-4c59-9f2b-1e23935028ff": {
+    "first_seen": "2026-12-13",
+    "name": "First Saver Account",
+    "unlisted_since": null
+   },
+   "38f046d7-0d28-4d0a-81e5-0e09544de9a0": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Account",
+    "unlisted_since": null
+   },
+   "4bef9078-e3f2-4330-8038-588b7e94ba37": {
+    "first_seen": "2026-12-13",
+    "name": "Preschool Petty Cash Account",
+    "unlisted_since": null
+   },
+   "523398f7-b767-446a-b4f7-ee26025a82ba": {
+    "first_seen": "2026-12-13",
+    "name": "Pension Account",
+    "unlisted_since": null
+   },
+   "5df8fad1-a08c-44bd-9b2f-7e64c32e6c6e": {
+    "first_seen": "2026-12-13",
+    "name": "School Everyday Account",
+    "unlisted_since": null
+   },
+   "6512a9e8-baef-49b8-b8b2-ee2ee97ee50e": {
+    "first_seen": "2026-12-13",
+    "name": "First Home Bonus Saver Account",
+    "unlisted_since": null
+   },
+   "6690c88c-04b8-4c36-8a56-cec0909f8ad4": {
+    "first_seen": "2026-12-13",
+    "name": "Christmas Club Account",
+    "unlisted_since": null
+   },
+   "7001a0c9-b435-4dae-b386-f1cabd79229f": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver Account",
+    "unlisted_since": null
+   },
+   "c4738728-0e16-4957-b37b-5547a99d56c4": {
+    "first_seen": "2026-12-13",
+    "name": "Online Saver Account",
+    "unlisted_since": null
+   },
+   "d5a0e79e-b820-4629-9e63-1fd43725c0ee": {
+    "first_seen": "2026-12-13",
+    "name": "Preschool Fundraising Account",
+    "unlisted_since": null
+   },
+   "d74f2aca-fb7e-4fc9-a044-a842eb1430a8": {
+    "first_seen": "2026-12-13",
+    "name": "Preschool Day to Day Account",
+    "unlisted_since": null
+   },
+   "e0589ed4-b32b-4d7d-9c60-2ad88b038e11": {
+    "first_seen": "2026-12-13",
+    "name": "First Access Account",
+    "unlisted_since": null
+   },
+   "f1d7c8a4-9e63-4b2f-8a71-c5e904d2b6ef": {
+    "first_seen": "2026-12-13",
+    "name": "Strong Start Saver",
+    "unlisted_since": null
+   },
+   "f552452d-7c34-4e49-b18f-85b72bac750f": {
+    "first_seen": "2026-12-13",
+    "name": "Preschool Long Service and Sick Leave Provisions Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "bank-of-china": {
+  "brand_id": "457ab798-5811-ec11-a826-000d3a884a20",
+  "name": "Bank of China",
+  "products": {}
+ },
+ "bank-of-melbourne": {
+  "brand_id": "5570db5a-e5ae-eb11-a822-000d3a884a20",
+  "name": "Bank of Melbourne",
+  "products": {
+   "BOMFarmManagementDeposit": {
+    "first_seen": "2026-12-13",
+    "name": "Farm Management Deposit Account",
+    "unlisted_since": null
+   },
+   "BOMForeignCurrencyAccount": {
+    "first_seen": "2026-12-13",
+    "name": "Foreign Currency Account",
+    "unlisted_since": null
+   },
+   "BOMInvestmentCashAccounts": {
+    "first_seen": "2026-12-13",
+    "name": "Investment Cash Accounts",
+    "unlisted_since": null
+   },
+   "BOMSavBusBusinessAccessSaver": {
+    "first_seen": "2026-12-13",
+    "name": "Business Access Saver",
+    "unlisted_since": null
+   },
+   "BOMSavIncentiveSaver": {
+    "first_seen": "2026-12-13",
+    "name": "Incentive Saver",
+    "unlisted_since": null
+   },
+   "BOMSavMaxiSaver": {
+    "first_seen": "2026-12-13",
+    "name": "Maxi Saver",
+    "unlisted_since": null
+   },
+   "BOMTrBusBusinessChequeAccountPlus": {
+    "first_seen": "2026-12-13",
+    "name": "Business Cheque Account Plus",
+    "unlisted_since": null
+   },
+   "BOMTrBusFreedomBusinessAccount": {
+    "first_seen": "2026-12-13",
+    "name": "Freedom Business Account",
+    "unlisted_since": null
+   },
+   "BOMTrBusSocietyChequeAccount": {
+    "first_seen": "2026-12-13",
+    "name": "Society Cheque Account",
+    "unlisted_since": null
+   },
+   "BOMTrBusStatutoryTrustAccount": {
+    "first_seen": "2026-12-13",
+    "name": "Statutory Trust Account",
+    "unlisted_since": null
+   },
+   "BOMTrCompleteFreedom": {
+    "first_seen": "2026-12-13",
+    "name": "Complete Freedom Account",
+    "unlisted_since": null
+   },
+   "BOMTrConcession": {
+    "first_seen": "2026-12-13",
+    "name": "Concession Account",
+    "unlisted_since": null
+   },
+   "BOMTrRetirementAccess": {
+    "first_seen": "2026-12-13",
+    "name": "Retirement Access Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "bank-of-queensland-limited": {
+  "brand_id": "227cc6c0-350d-ec11-a826-000d3a884a20",
+  "name": "Bank of Queensland Limited",
+  "products": {
+   "18906e88-5c03-ee11-8f6e-00224814d330": {
+    "first_seen": "2026-12-13",
+    "name": "Business WebSavings Account",
+    "unlisted_since": null
+   },
+   "19906e88-5c03-ee11-8f6e-00224814d330": {
+    "first_seen": "2026-12-13",
+    "name": "Smart Saver Account",
+    "unlisted_since": null
+   },
+   "1a906e88-5c03-ee11-8f6e-00224814d330": {
+    "first_seen": "2026-12-13",
+    "name": "Simple Saver Account",
+    "unlisted_since": null
+   },
+   "1c906e88-5c03-ee11-8f6e-00224814d330": {
+    "first_seen": "2026-12-13",
+    "name": "Future Saver Account",
+    "unlisted_since": null
+   },
+   "24906e88-5c03-ee11-8f6e-00224814d330": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Business Account",
+    "unlisted_since": null
+   },
+   "25906e88-5c03-ee11-8f6e-00224814d330": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Account",
+    "unlisted_since": null
+   },
+   "28906e88-5c03-ee11-8f6e-00224814d330": {
+    "first_seen": "2026-12-13",
+    "name": "Day2Day Plus Account",
+    "unlisted_since": null
+   },
+   "32906e88-5c03-ee11-8f6e-00224814d330": {
+    "first_seen": "2026-12-13",
+    "name": "Mortgage Offset Account",
+    "unlisted_since": null
+   },
+   "3e906e88-5c03-ee11-8f6e-00224814d330": {
+    "first_seen": "2026-12-13",
+    "name": "Foreign Currency Account",
+    "unlisted_since": null
+   },
+   "b2176288-5c03-ee11-8f6e-00224814dce7": {
+    "first_seen": "2026-12-13",
+    "name": "Superannuation Savings Account",
+    "unlisted_since": null
+   },
+   "b5176288-5c03-ee11-8f6e-00224814dce7": {
+    "first_seen": "2026-12-13",
+    "name": "Kids Savings Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "bank-of-sydney": {
+  "brand_id": "9bd98cf1-5c97-eb11-a821-000d3a884a20",
+  "name": "Bank of Sydney",
+  "products": {
+   "bos_saver_account": {
+    "first_seen": "2026-12-13",
+    "name": "BOS Saver",
+    "unlisted_since": null
+   },
+   "business_advance": {
+    "first_seen": "2026-12-13",
+    "name": "Business Advance Account",
+    "unlisted_since": null
+   },
+   "business_saver": {
+    "first_seen": "2026-12-13",
+    "name": "Business Saver",
+    "unlisted_since": null
+   },
+   "eur_fccy_account": {
+    "first_seen": "2026-12-13",
+    "name": "EUR Foreign Currency Account",
+    "unlisted_since": null
+   },
+   "everyday_account": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Account",
+    "unlisted_since": null
+   },
+   "gbp_fccy_account": {
+    "first_seen": "2026-12-13",
+    "name": "GBP Foreign Currency Account",
+    "unlisted_since": null
+   },
+   "offset_account": {
+    "first_seen": "2026-12-13",
+    "name": "Offset Account",
+    "unlisted_since": null
+   },
+   "usd_fccy_account": {
+    "first_seen": "2026-12-13",
+    "name": "USD Foreign Currency Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "bank-of-us": {
+  "brand_id": "db914c7a-3d09-ec11-a826-000d3a884a20",
+  "name": "Bank of us",
+  "products": {
+   "BusinessAdvantage": {
+    "first_seen": "2026-12-13",
+    "name": "BUSINESS ADVANTAGE",
+    "unlisted_since": null
+   },
+   "BusinessOneA": {
+    "first_seen": "2026-12-13",
+    "name": "One for All - Business",
+    "unlisted_since": null
+   },
+   "BusinessiCash": {
+    "first_seen": "2026-12-13",
+    "name": "BUSINESS iCASH",
+    "unlisted_since": null
+   },
+   "CommunityAdv": {
+    "first_seen": "2026-12-13",
+    "name": "COMMUNITY ADVANTAGE",
+    "unlisted_since": null
+   },
+   "ConsumerOneA": {
+    "first_seen": "2026-12-13",
+    "name": "One for All",
+    "unlisted_since": null
+   },
+   "GoOffset": {
+    "first_seen": "2026-12-13",
+    "name": "Go to - with offset",
+    "unlisted_since": null
+   },
+   "Go_to": {
+    "first_seen": "2026-12-13",
+    "name": "Go to",
+    "unlisted_since": null
+   },
+   "Pension_Advantage": {
+    "first_seen": "2026-12-13",
+    "name": "Pension Advantage",
+    "unlisted_since": null
+   },
+   "Save_up": {
+    "first_seen": "2026-12-13",
+    "name": "Save up",
+    "unlisted_since": null
+   },
+   "SpringLoad": {
+    "first_seen": "2026-12-13",
+    "name": "Spring Load",
+    "unlisted_since": null
+   },
+   "Stash_n_Splash": {
+    "first_seen": "2026-12-13",
+    "name": "Stash n Splash",
+    "unlisted_since": null
+   },
+   "SuperAdv": {
+    "first_seen": "2026-12-13",
+    "name": "SUPER ADVANTAGE",
+    "unlisted_since": null
+   }
+  }
+ },
+ "banksa": {
+  "brand_id": "01608f70-e4ae-eb11-a822-000d3a884a20",
+  "name": "BankSA",
+  "products": {
+   "BSAFarmManagementDeposit": {
+    "first_seen": "2026-12-13",
+    "name": "Farm Management Deposit Account",
+    "unlisted_since": null
+   },
+   "BSAForeignCurrencyAccount": {
+    "first_seen": "2026-12-13",
+    "name": "Foreign Currency Account",
+    "unlisted_since": null
+   },
+   "BSAInvestmentCashAccounts": {
+    "first_seen": "2026-12-13",
+    "name": "Investment Cash Accounts",
+    "unlisted_since": null
+   },
+   "BSASavBusBusinessAccessSaver": {
+    "first_seen": "2026-12-13",
+    "name": "Business Access Saver",
+    "unlisted_since": null
+   },
+   "BSASavIncentiveSaver": {
+    "first_seen": "2026-12-13",
+    "name": "Incentive Saver",
+    "unlisted_since": null
+   },
+   "BSASavMaxiSaver": {
+    "first_seen": "2026-12-13",
+    "name": "Maxi Saver",
+    "unlisted_since": null
+   },
+   "BSATrBusBusinessChequeAccountPlus": {
+    "first_seen": "2026-12-13",
+    "name": "Business Cheque Account Plus",
+    "unlisted_since": null
+   },
+   "BSATrBusFreedomBusinessAccount": {
+    "first_seen": "2026-12-13",
+    "name": "Freedom Business Account",
+    "unlisted_since": null
+   },
+   "BSATrBusSocietyChequeAccount": {
+    "first_seen": "2026-12-13",
+    "name": "Society Cheque Account",
+    "unlisted_since": null
+   },
+   "BSATrBusStatutoryTrustAccount": {
+    "first_seen": "2026-12-13",
+    "name": "Statutory Trust Account",
+    "unlisted_since": null
+   },
+   "BSATrCompleteFreedom": {
+    "first_seen": "2026-12-13",
+    "name": "Complete Freedom Account",
+    "unlisted_since": null
+   },
+   "BSATrConcession": {
+    "first_seen": "2026-12-13",
+    "name": "Concession Account",
+    "unlisted_since": null
+   },
+   "BSATrRetirementAccess": {
+    "first_seen": "2026-12-13",
+    "name": "Retirement Access Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "bankvic": {
+  "brand_id": "09f9da8a-78bf-eb11-a823-000d3a884a20",
+  "name": "BankVic",
+  "products": {
+   "S10_Savings_Pension": {
+    "first_seen": "2026-12-13",
+    "name": "Pension Plus",
+    "unlisted_since": null
+   },
+   "S1_Txn_Everyday": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Account",
+    "unlisted_since": null
+   },
+   "S3_Savings_Little_Copper_Club": {
+    "first_seen": "2026-12-13",
+    "name": "Little Copper Club",
+    "unlisted_since": null
+   },
+   "S40_Savings_SMSF": {
+    "first_seen": "2026-12-13",
+    "name": "SMSF Saver",
+    "unlisted_since": null
+   },
+   "S7_Savings_Online": {
+    "first_seen": "2026-12-13",
+    "name": "EasyInvest",
+    "unlisted_since": null
+   },
+   "S8_Savings_Bonus": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver",
+    "unlisted_since": null
+   }
+  }
+ },
+ "bankwaw": {
+  "brand_id": "d4ba9bdd-eede-eb11-a824-000d3a884a20",
+  "name": "bankWAW",
+  "products": {
+   "S18_Inactive": {
+    "first_seen": "2026-12-13",
+    "name": "Club and Community Transact",
+    "unlisted_since": null
+   },
+   "S3_Inactive": {
+    "first_seen": "2026-12-13",
+    "name": "Business Transact",
+    "unlisted_since": null
+   },
+   "S55_2": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Transact",
+    "unlisted_since": null
+   },
+   "S9_Inactive": {
+    "first_seen": "2026-12-13",
+    "name": "Money Managers",
+    "unlisted_since": null
+   },
+   "Sub_Account": {
+    "first_seen": "2026-12-13",
+    "name": "Sub Account",
+    "unlisted_since": null
+   },
+   "WAW_Bonus_Saver": {
+    "first_seen": "2026-12-13",
+    "name": "WAW Bonus Saver",
+    "unlisted_since": null
+   },
+   "WAW_Business_Basic": {
+    "first_seen": "2026-12-13",
+    "name": "WAW Business Basic",
+    "unlisted_since": null
+   },
+   "WAW_Business_Saver": {
+    "first_seen": "2026-12-13",
+    "name": "WAW Business Saver",
+    "unlisted_since": null
+   },
+   "WAW_Business_Transact": {
+    "first_seen": "2026-12-13",
+    "name": "Business Transact",
+    "unlisted_since": null
+   },
+   "WAW_Christmas_Saver": {
+    "first_seen": "2026-12-13",
+    "name": "WAW Christmas Saver",
+    "unlisted_since": null
+   },
+   "WAW_Club_Community_Saver": {
+    "first_seen": "2026-12-13",
+    "name": "WAW Club Community Saver",
+    "unlisted_since": null
+   },
+   "WAW_Club_and_Community_Transact": {
+    "first_seen": "2026-12-13",
+    "name": "WAW Club and Community Transact",
+    "unlisted_since": null
+   },
+   "WAW_Disability_Support": {
+    "first_seen": "2026-12-13",
+    "name": "Disability Support",
+    "unlisted_since": null
+   },
+   "WAW_Everyday_Saver": {
+    "first_seen": "2026-12-13",
+    "name": "WAW Everyday Saver",
+    "unlisted_since": null
+   },
+   "WAW_Line_of_Credit": {
+    "first_seen": "2026-12-13",
+    "name": "WAW Line of Credit",
+    "unlisted_since": null
+   },
+   "WAW_Mortgage_Offset": {
+    "first_seen": "2026-12-13",
+    "name": "WAW Mortgage Offset",
+    "unlisted_since": null
+   },
+   "WAW_Pension_Plus": {
+    "first_seen": "2026-12-13",
+    "name": "WAW Pension Plus",
+    "unlisted_since": null
+   },
+   "WAW_SMSF_Saver": {
+    "first_seen": "2026-12-13",
+    "name": "WAW SMSF Saver",
+    "unlisted_since": null
+   },
+   "WAW_Star_Saver": {
+    "first_seen": "2026-12-13",
+    "name": "Star Saver",
+    "unlisted_since": null
+   },
+   "WAW_Youth_Saver": {
+    "first_seen": "2026-12-13",
+    "name": "WAW Youth Saver",
+    "unlisted_since": null
+   },
+   "WAW_Youth_Transact": {
+    "first_seen": "2026-12-13",
+    "name": "Youth Transact",
+    "unlisted_since": null
+   }
+  }
+ },
+ "bankwest": {
+  "brand_id": "ae94b39d-6f30-eb11-a81d-000d3a884a20",
+  "name": "Bankwest",
+  "products": {
+   "31de797c85b94a709de741c8b253dc17": {
+    "first_seen": "2026-12-13",
+    "name": "Bankwest Offset Transaction Account",
+    "unlisted_since": null
+   },
+   "96c746fbac2349d0b4e8e14b89d988ee": {
+    "first_seen": "2026-12-13",
+    "name": "Easy Transaction Account",
+    "unlisted_since": null
+   },
+   "b54379a0c72b4129887a85e7b629b3af": {
+    "first_seen": "2026-12-13",
+    "name": "Retirement Advantage Account",
+    "unlisted_since": null
+   },
+   "b7c55febbeab43e1b0969f28c617f780": {
+    "first_seen": "2026-12-13",
+    "name": "Hero Saver",
+    "unlisted_since": null
+   },
+   "d10438974ab8417bab388149da5053bb": {
+    "first_seen": "2026-12-13",
+    "name": "Bankwest Easy Saver",
+    "unlisted_since": null
+   }
+  }
+ },
+ "bcu-bank": {
+  "brand_id": "902e9d5b-e4ab-eb11-a822-000d3a884a20",
+  "name": "BCU Bank",
+  "products": {
+   "138": {
+    "first_seen": "2026-12-13",
+    "name": "Scoot Super Saver",
+    "unlisted_since": null
+   },
+   "148": {
+    "first_seen": "2026-12-13",
+    "name": "Mortgage Offset Saving",
+    "unlisted_since": null
+   },
+   "150": {
+    "first_seen": "2026-12-13",
+    "name": "Business iSaver",
+    "unlisted_since": null
+   },
+   "169": {
+    "first_seen": "2026-12-13",
+    "name": "Business Access",
+    "unlisted_since": null
+   },
+   "171": {
+    "first_seen": "2026-12-13",
+    "name": "Business Basic Access",
+    "unlisted_since": null
+   },
+   "240": {
+    "first_seen": "2026-12-13",
+    "name": "Concession Account",
+    "unlisted_since": null
+   },
+   "278": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver",
+    "unlisted_since": null
+   },
+   "281": {
+    "first_seen": "2026-12-13",
+    "name": "Boss Saver",
+    "unlisted_since": null
+   },
+   "292": {
+    "first_seen": "2026-12-13",
+    "name": "Power Saver",
+    "unlisted_since": null
+   },
+   "304": {
+    "first_seen": "2026-12-13",
+    "name": "Golden Account",
+    "unlisted_since": null
+   },
+   "96": {
+    "first_seen": "2026-12-13",
+    "name": "Access Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "bendigo-bank": {
+  "brand_id": "459574b5-999d-eb11-a821-000d3a884a20",
+  "name": "Bendigo Bank",
+  "products": {
+   "127b2ef2-a72c-4d51-bb46-cafe5f9bef42": {
+    "first_seen": "2026-12-13",
+    "name": "Bendigo Easy Retirement Account",
+    "unlisted_since": null
+   },
+   "1c7fb67a-446b-4dc5-94e5-9e5f716a87bb": {
+    "first_seen": "2026-12-13",
+    "name": "Bendigo Student Account",
+    "unlisted_since": null
+   },
+   "2ba04e82-9c1b-41d3-8647-cb7d701db022": {
+    "first_seen": "2026-12-13",
+    "name": "Foreign Currency At Call Deposit Account",
+    "unlisted_since": null
+   },
+   "5f279355-c6ae-4717-a28c-3cf4a0df85ee": {
+    "first_seen": "2026-12-13",
+    "name": "Bendigo Business Everyday Account",
+    "unlisted_since": null
+   },
+   "65294c0f-0db3-47b0-b556-e24fd7e83849": {
+    "first_seen": "2026-12-13",
+    "name": "Variable Rate Farm Management Account",
+    "unlisted_since": null
+   },
+   "6d6b4d2d-55b4-48ef-afeb-b5d4a6d0cae4": {
+    "first_seen": "2026-12-13",
+    "name": "Bendigo Business EasySaver",
+    "unlisted_since": null
+   },
+   "9f51088a-d0b5-4e29-9214-f9d262f9569e": {
+    "first_seen": "2026-12-13",
+    "name": "Bendigo Business Basic Account",
+    "unlisted_since": null
+   },
+   "b712bbfe-6bd8-4490-b83c-4c5461ea3b0c": {
+    "first_seen": "2026-12-13",
+    "name": "Bendigo Concession Account",
+    "unlisted_since": null
+   },
+   "bc6fb157-f291-46db-b5b7-846030f66aec": {
+    "first_seen": "2026-12-13",
+    "name": "Bendigo Everyday Account",
+    "unlisted_since": null
+   },
+   "c2044188-1f73-46d9-95e6-5852f3fb4d92": {
+    "first_seen": "2026-12-13",
+    "name": "Bendigo EasySaver",
+    "unlisted_since": null
+   },
+   "cb6f3716-4e76-4e5b-b79d-0720756a21ac": {
+    "first_seen": "2026-12-13",
+    "name": "Bendigo Reward Saver",
+    "unlisted_since": null
+   },
+   "d898056d-054a-4a1b-b78f-54875584191d": {
+    "first_seen": "2026-12-13",
+    "name": "Bendigo Cash Management Account (CMA)",
+    "unlisted_since": null
+   },
+   "e7e9fe9a-f9e9-4316-a78f-8f00a1850daf": {
+    "first_seen": "2026-12-13",
+    "name": "Bendigo PiggySaver",
+    "unlisted_since": null
+   }
+  }
+ },
+ "beyond-bank-australia": {
+  "brand_id": "5aee067e-1664-eb11-a81f-000d3a884a20",
+  "name": "Beyond Bank Australia",
+  "products": {
+   "1": {
+    "first_seen": "2026-12-13",
+    "name": "Purple Transactor Account",
+    "unlisted_since": null
+   },
+   "10": {
+    "first_seen": "2026-12-13",
+    "name": "Community Account",
+    "unlisted_since": null
+   },
+   "2": {
+    "first_seen": "2026-12-13",
+    "name": "Retirement Account",
+    "unlisted_since": null
+   },
+   "28": {
+    "first_seen": "2026-12-13",
+    "name": "CBB SPC",
+    "unlisted_since": null
+   },
+   "29": {
+    "first_seen": "2026-12-13",
+    "name": "CBB MEC",
+    "unlisted_since": null
+   },
+   "3": {
+    "first_seen": "2026-12-13",
+    "name": "monEsaver Internet Account",
+    "unlisted_since": null
+   },
+   "30": {
+    "first_seen": "2026-12-13",
+    "name": "BBA SPC",
+    "unlisted_since": null
+   },
+   "31": {
+    "first_seen": "2026-12-13",
+    "name": "BBA MEC",
+    "unlisted_since": null
+   },
+   "32": {
+    "first_seen": "2026-12-13",
+    "name": "Purple Bonus Saver",
+    "unlisted_since": null
+   },
+   "4": {
+    "first_seen": "2026-12-13",
+    "name": "Community Reward Account",
+    "unlisted_since": null
+   },
+   "40": {
+    "first_seen": "2026-12-13",
+    "name": "Mortgage Offset Account",
+    "unlisted_since": null
+   },
+   "5": {
+    "first_seen": "2026-12-13",
+    "name": "BU Account",
+    "unlisted_since": null
+   },
+   "6": {
+    "first_seen": "2026-12-13",
+    "name": "Access Savings Account",
+    "unlisted_since": null
+   },
+   "8": {
+    "first_seen": "2026-12-13",
+    "name": "Business Transaction Account",
+    "unlisted_since": null
+   },
+   "82": {
+    "first_seen": "2026-12-13",
+    "name": "Bank Guarantee Facility Acct",
+    "unlisted_since": null
+   }
+  }
+ },
+ "bnk-bank-goldfields-money-bchl": {
+  "brand_id": "71f693b4-d62b-f011-9d48-002248148db8",
+  "name": "BNK Bank (Goldfields Money/BCHL)",
+  "products": {
+   "1001": {
+    "first_seen": "2026-12-13",
+    "name": "Goldfields Essential Account",
+    "unlisted_since": null
+   },
+   "1003": {
+    "first_seen": "2026-12-13",
+    "name": "Cash Management Account",
+    "unlisted_since": null
+   },
+   "1008": {
+    "first_seen": "2026-12-13",
+    "name": "Boss Access Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "boq-specialist": {
+  "brand_id": "e7682728-370d-ec11-a826-000d3a884a20",
+  "name": "BOQ Specialist",
+  "products": {
+   "06186288-5c03-ee11-8f6e-00224814dce7": {
+    "first_seen": "2026-12-13",
+    "name": "One Account",
+    "unlisted_since": null
+   },
+   "0c186288-5c03-ee11-8f6e-00224814dce7": {
+    "first_seen": "2026-12-13",
+    "name": "32 Day Notice Account",
+    "unlisted_since": null
+   },
+   "20186288-5c03-ee11-8f6e-00224814dce7": {
+    "first_seen": "2026-12-13",
+    "name": "One Account for Business",
+    "unlisted_since": null
+   },
+   "81906e88-5c03-ee11-8f6e-00224814d330": {
+    "first_seen": "2026-12-13",
+    "name": "Private Access Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "border-bank": {
+  "brand_id": "2ad0bc87-cd30-ee11-a83d-000d3a8830d6",
+  "name": "Border Bank",
+  "products": {
+   "02a50836-f785-420f-8508-1904dc8bbc92": {
+    "first_seen": "2026-12-13",
+    "name": "U30 SUPER CHARGE Account",
+    "unlisted_since": null
+   },
+   "0bbfd4d4-c301-46ce-8248-d5ad19055ef1": {
+    "first_seen": "2026-12-13",
+    "name": "Safeguard Transaction Account",
+    "unlisted_since": null
+   },
+   "2f774fe3-962f-4120-bd75-7f2996e6127f": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver Account",
+    "unlisted_since": null
+   },
+   "4a05a5a8-0612-4d07-bd8d-319abb66b32e": {
+    "first_seen": "2026-12-13",
+    "name": "Easy Access Transaction Account",
+    "unlisted_since": null
+   },
+   "5c91aaf2-d9fa-4d4e-8f86-f7ee573f1900": {
+    "first_seen": "2026-12-13",
+    "name": "Dynamo/Flex Account",
+    "unlisted_since": null
+   },
+   "8bca93cc-9312-4089-9a9c-aa1d70192571": {
+    "first_seen": "2026-12-13",
+    "name": "Retirement Plus Account",
+    "unlisted_since": null
+   },
+   "b45a5f77-b0d0-44fd-98a3-3465013811b4": {
+    "first_seen": "2026-12-13",
+    "name": "Mortgage Offset Account",
+    "unlisted_since": null
+   },
+   "c6d0b470-e4c0-4882-beea-21a7809f291d": {
+    "first_seen": "2026-12-13",
+    "name": "Savings Plus Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "broken-hill-bank": {
+  "brand_id": "5ae6bbec-939d-eb11-a821-000d3a884a20",
+  "name": "Broken Hill Bank",
+  "products": {
+   "17": {
+    "first_seen": "2026-12-13",
+    "name": "Transaction Account",
+    "unlisted_since": null
+   },
+   "20": {
+    "first_seen": "2026-12-13",
+    "name": "eCall Savings Account",
+    "unlisted_since": null
+   },
+   "21": {
+    "first_seen": "2026-12-13",
+    "name": "Santa Saver Account",
+    "unlisted_since": null
+   },
+   "22": {
+    "first_seen": "2026-12-13",
+    "name": "S70 Mortgage Offset Account",
+    "unlisted_since": null
+   },
+   "45": {
+    "first_seen": "2026-12-13",
+    "name": "Busy Bee Account",
+    "unlisted_since": null
+   },
+   "46": {
+    "first_seen": "2026-12-13",
+    "name": "Super Youth Saver",
+    "unlisted_since": null
+   },
+   "50": {
+    "first_seen": "2026-12-13",
+    "name": "OTC Savings Account",
+    "unlisted_since": null
+   },
+   "52": {
+    "first_seen": "2026-12-13",
+    "name": "Choice Offset Savings Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "cairns-bank": {
+  "brand_id": "79c63de1-b77b-eb11-a820-000d3a884a20",
+  "name": "Cairns bank",
+  "products": {
+   "S16": {
+    "first_seen": "2026-12-13",
+    "name": "Childrens saver account",
+    "unlisted_since": null
+   },
+   "S21": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday transaction account",
+    "unlisted_since": null
+   },
+   "S3": {
+    "first_seen": "2026-12-13",
+    "name": "Loan offset account",
+    "unlisted_since": null
+   },
+   "S5": {
+    "first_seen": "2026-12-13",
+    "name": "Pensioner Account",
+    "unlisted_since": null
+   },
+   "S6": {
+    "first_seen": "2026-12-13",
+    "name": "Christmas Saver Account",
+    "unlisted_since": null
+   },
+   "S7": {
+    "first_seen": "2026-12-13",
+    "name": "Online Saver account",
+    "unlisted_since": null
+   },
+   "S8": {
+    "first_seen": "2026-12-13",
+    "name": "Business account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "cba-commbiz": {
+  "brand_id": "de48e3c6-aaff-eb11-a826-000d3a884a20",
+  "name": "CBA - CommBiz",
+  "products": {}
+ },
+ "central-murray-bank": {
+  "brand_id": "f9ccd1f0-04a7-eb11-a822-000d3a884a20",
+  "name": "Central Murray Bank",
+  "products": {}
+ },
+ "central-west-cul": {
+  "brand_id": "a8fcc391-7625-ec11-a827-000d3a884a20",
+  "name": "Central West CUL",
+  "products": {}
+ },
+ "coastline-bank": {
+  "brand_id": "439e1c2a-b0be-eb11-a823-000d3a884a20",
+  "name": "Coastline Bank",
+  "products": {
+   "111": {
+    "first_seen": "2026-12-13",
+    "name": "Coastline Savings Account",
+    "unlisted_since": null
+   },
+   "14": {
+    "first_seen": "2026-12-13",
+    "name": "Christmas Club",
+    "unlisted_since": null
+   },
+   "18": {
+    "first_seen": "2026-12-13",
+    "name": "Business Access",
+    "unlisted_since": null
+   },
+   "2": {
+    "first_seen": "2026-12-13",
+    "name": "Gold Benefits Savings",
+    "unlisted_since": null
+   },
+   "22": {
+    "first_seen": "2026-12-13",
+    "name": "Mortgage Loan Offset",
+    "unlisted_since": null
+   },
+   "27": {
+    "first_seen": "2026-12-13",
+    "name": "Budget Saver",
+    "unlisted_since": null
+   },
+   "28": {
+    "first_seen": "2026-12-13",
+    "name": "Community Support",
+    "unlisted_since": null
+   },
+   "3": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Reward Saver",
+    "unlisted_since": null
+   },
+   "4": {
+    "first_seen": "2026-12-13",
+    "name": "Coastline Access",
+    "unlisted_since": null
+   },
+   "57": {
+    "first_seen": "2026-12-13",
+    "name": "Cubs Access Account",
+    "unlisted_since": null
+   },
+   "59": {
+    "first_seen": "2026-12-13",
+    "name": "Kickstart Access Account",
+    "unlisted_since": null
+   },
+   "60": {
+    "first_seen": "2026-12-13",
+    "name": "Budget Wise Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "coles-credit-cards": {
+  "brand_id": "5c95f4fd-37bc-eb11-a823-000d3a884a20",
+  "name": "Coles Credit Cards",
+  "products": {}
+ },
+ "commbank": {
+  "brand_id": "25233bad-e494-ea11-a831-000d3a8842e1",
+  "name": "CommBank",
+  "products": {
+   "07546f4ac1d4455d8dd2f3954d33ca68": {
+    "first_seen": "2026-12-13",
+    "name": "Standard Business Cheque Account - Interest Bearing Option",
+    "unlisted_since": null
+   },
+   "33557e367d324529b38813adfc655b55": {
+    "first_seen": "2026-12-13",
+    "name": "Smart Access",
+    "unlisted_since": null
+   },
+   "5921439d2525442da3841a25572a740e": {
+    "first_seen": "2026-12-13",
+    "name": "Streamline Basic",
+    "unlisted_since": null
+   },
+   "71865ffd1ab249df9baa4b29c7751824": {
+    "first_seen": "2026-12-13",
+    "name": "CommSec Notice Investor",
+    "unlisted_since": null
+   },
+   "72f214498c7f47a98fe59b794e7c01ab": {
+    "first_seen": "2026-12-13",
+    "name": "GoalSaver",
+    "unlisted_since": null
+   },
+   "7375f63775b4489a890655e25395e12d": {
+    "first_seen": "2026-12-13",
+    "name": "Pensioner Security Account",
+    "unlisted_since": null
+   },
+   "7aff9e0e85e6450eb052d4ff2e953223": {
+    "first_seen": "2026-12-13",
+    "name": "Youthsaver Account",
+    "unlisted_since": null
+   },
+   "8bba7e425a5a4eeb8ecb7eec4daadf0c": {
+    "first_seen": "2026-12-13",
+    "name": "Foreign Currency Account (Retail)",
+    "unlisted_since": null
+   },
+   "9a2b1a1885e749538f08973b6998cf10": {
+    "first_seen": "2026-12-13",
+    "name": "SMSF Saver",
+    "unlisted_since": null
+   },
+   "ad22b1f0967349e8a5d586afe7f0d845": {
+    "first_seen": "2026-12-13",
+    "name": "NetBank Saver",
+    "unlisted_since": null
+   },
+   "b31f8ddfc16b4121a0522fdc4af6cf7e": {
+    "first_seen": "2026-12-13",
+    "name": "Business Online Saver",
+    "unlisted_since": null
+   },
+   "b9e5529bf94f46e5a30b1baea8db0df5": {
+    "first_seen": "2026-12-13",
+    "name": "Foreign Currency Account (Business)",
+    "unlisted_since": null
+   },
+   "bfb76d44264b45b7b8edd61dca13aa94": {
+    "first_seen": "2026-12-13",
+    "name": "Capital Growth Account",
+    "unlisted_since": null
+   },
+   "c46aece72af442a8a7253d61d502f800": {
+    "first_seen": "2026-12-13",
+    "name": "Cash Deposit Account (At Call)",
+    "unlisted_since": null
+   },
+   "c50e04c305df4bc9bb045492e3b12d55": {
+    "first_seen": "2026-12-13",
+    "name": "Cash Deposit Account (Fixed Term)",
+    "unlisted_since": null
+   },
+   "c50f2a2cf77c47248ebbb565d2d6c1cb": {
+    "first_seen": "2026-12-13",
+    "name": "Commonwealth Private Bank Account",
+    "unlisted_since": null
+   },
+   "cea8baa02cca4e0990372984db2b0bf2": {
+    "first_seen": "2026-12-13",
+    "name": "Farm Management Deposit account (At Call)",
+    "unlisted_since": null
+   },
+   "da527ba1942246edac4d5da36dbc1da8": {
+    "first_seen": "2026-12-13",
+    "name": "Commonwealth Direct Investment Account",
+    "unlisted_since": null
+   },
+   "e78c63efd0f64a32a9db0899e2caf301": {
+    "first_seen": "2026-12-13",
+    "name": "Society Cheque Account",
+    "unlisted_since": null
+   },
+   "ed65bdaefe1d4b2d83cdcd384c9d582d": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Offset",
+    "unlisted_since": null
+   },
+   "f70238d4ee324ad99af6ee0f01f7cdde": {
+    "first_seen": "2026-12-13",
+    "name": "Business Transaction Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "commfcu": {
+  "brand_id": "971e8453-8933-eb11-a835-000d3a8842e1",
+  "name": "CommFCU",
+  "products": {
+   "PCKG_OFFSET": {
+    "first_seen": "2026-12-13",
+    "name": "Package Offset Savings",
+    "unlisted_since": null
+   },
+   "S1-CA": {
+    "first_seen": "2026-12-13",
+    "name": "Community account",
+    "unlisted_since": null
+   },
+   "S14-EP": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Plus",
+    "unlisted_since": null
+   },
+   "S16-OS": {
+    "first_seen": "2026-12-13",
+    "name": "Online Saver",
+    "unlisted_since": null
+   },
+   "S18-JS": {
+    "first_seen": "2026-12-13",
+    "name": "Wildlife Saver account",
+    "unlisted_since": null
+   },
+   "S21-PEA": {
+    "first_seen": "2026-12-13",
+    "name": "Pink Everyday Account",
+    "unlisted_since": null
+   },
+   "S22-EA": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Account",
+    "unlisted_since": null
+   },
+   "S25-CS": {
+    "first_seen": "2026-12-13",
+    "name": "Santa Saver",
+    "unlisted_since": null
+   },
+   "S29-GS": {
+    "first_seen": "2026-12-13",
+    "name": "Goal Saver",
+    "unlisted_since": null
+   },
+   "S77-S": {
+    "first_seen": "2026-12-13",
+    "name": "Shares",
+    "unlisted_since": null
+   },
+   "S98-FBAA": {
+    "first_seen": "2026-12-13",
+    "name": "FirstBiz Access",
+    "unlisted_since": null
+   },
+   "S99-FBOS": {
+    "first_seen": "2026-12-13",
+    "name": "FIRSTBIZ ONLINE SAVER",
+    "unlisted_since": null
+   }
+  }
+ },
+ "connective-select": {
+  "brand_id": "e86c1d80-60c0-f011-aa43-00224814aa8a",
+  "name": "Connective Select",
+  "products": {
+   "973525ec-b2c7-494d-babb-67cccb7e5736": {
+    "first_seen": "2026-12-13",
+    "name": "Connective Select Offset Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "credit-union-sa": {
+  "brand_id": "9bf24742-68ac-eb11-a822-000d3a884a20",
+  "name": "Credit Union SA",
+  "products": {
+   "CREDITUNIONSA_SAV_109": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Savings Account",
+    "unlisted_since": null
+   },
+   "CREDITUNIONSA_SAV_112": {
+    "first_seen": "2026-12-13",
+    "name": "55+ Account",
+    "unlisted_since": null
+   },
+   "CREDITUNIONSA_SAV_113": {
+    "first_seen": "2026-12-13",
+    "name": "Educator+ Account",
+    "unlisted_since": null
+   },
+   "CREDITUNIONSA_SAV_122": {
+    "first_seen": "2026-12-13",
+    "name": "Business+ Account",
+    "unlisted_since": null
+   },
+   "CREDITUNIONSA_SAV_124": {
+    "first_seen": "2026-12-13",
+    "name": "Port+ Account",
+    "unlisted_since": null
+   },
+   "CREDITUNIONSA_SAV_134": {
+    "first_seen": "2026-12-13",
+    "name": "Children's Savings Account",
+    "unlisted_since": null
+   },
+   "CREDITUNIONSA_SAV_140": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Account",
+    "unlisted_since": null
+   },
+   "CREDITUNIONSA_SAV_141": {
+    "first_seen": "2026-12-13",
+    "name": "Home Loan Offset Account",
+    "unlisted_since": null
+   },
+   "CREDITUNIONSA_SAV_142": {
+    "first_seen": "2026-12-13",
+    "name": "Netsave Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "darling-downs-bank": {
+  "brand_id": "e22c0f07-21fb-eb11-a825-000d3a884a20",
+  "name": "Darling Downs Bank",
+  "products": {
+   "Mortgage_Offset_Account": {
+    "first_seen": "2026-12-13",
+    "name": "CHOICE ACCOUNT",
+    "unlisted_since": null
+   },
+   "S1": {
+    "first_seen": "2026-12-13",
+    "name": "WORKINGS SAVINGS",
+    "unlisted_since": null
+   },
+   "S10": {
+    "first_seen": "2026-12-13",
+    "name": "PENSIONER CHOICE",
+    "unlisted_since": null
+   },
+   "S21": {
+    "first_seen": "2026-12-13",
+    "name": "GYMPIE SAVINGS",
+    "unlisted_since": null
+   },
+   "S3": {
+    "first_seen": "2026-12-13",
+    "name": "CASH MANAGER PLUS",
+    "unlisted_since": null
+   },
+   "S4": {
+    "first_seen": "2026-12-13",
+    "name": "CASH MANAGER ONLINE",
+    "unlisted_since": null
+   },
+   "S5": {
+    "first_seen": "2026-12-13",
+    "name": "EDUCATION SAVER",
+    "unlisted_since": null
+   },
+   "S6": {
+    "first_seen": "2026-12-13",
+    "name": "CHOICE ACCOUNT",
+    "unlisted_since": null
+   },
+   "S7": {
+    "first_seen": "2026-12-13",
+    "name": "PASSBOOK ACCOUNT",
+    "unlisted_since": null
+   },
+   "S8": {
+    "first_seen": "2026-12-13",
+    "name": "SMART SAVERS",
+    "unlisted_since": null
+   },
+   "S9": {
+    "first_seen": "2026-12-13",
+    "name": "CHRISTMAS CLUB",
+    "unlisted_since": null
+   }
+  }
+ },
+ "ddh-graham": {
+  "brand_id": "bc0774f7-be0e-ec11-a826-000d3a884a20",
+  "name": "DDH Graham",
+  "products": {}
+ },
+ "defence-bank": {
+  "brand_id": "1a74d48b-7e9e-eb11-a821-000d3a884a20",
+  "name": "Defence Bank",
+  "products": {
+   "110": {
+    "first_seen": "2026-12-13",
+    "name": "Max E Saver",
+    "unlisted_since": null
+   },
+   "111": {
+    "first_seen": "2026-12-13",
+    "name": "Kids Club Savings",
+    "unlisted_since": null
+   },
+   "117": {
+    "first_seen": "2026-12-13",
+    "name": "iSaver",
+    "unlisted_since": null
+   },
+   "119": {
+    "first_seen": "2026-12-13",
+    "name": "Salute Account",
+    "unlisted_since": null
+   },
+   "122": {
+    "first_seen": "2026-12-13",
+    "name": "Cadet Saver",
+    "unlisted_since": null
+   },
+   "123": {
+    "first_seen": "2026-12-13",
+    "name": "Teen Saver",
+    "unlisted_since": null
+   },
+   "152": {
+    "first_seen": "2026-12-13",
+    "name": "Home Loan Offset account",
+    "unlisted_since": null
+   },
+   "153": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Access",
+    "unlisted_since": null
+   }
+  }
+ },
+ "dnister": {
+  "brand_id": "3eca8ca0-3da2-eb11-a821-000d3a884a20",
+  "name": "Dnister",
+  "products": {
+   "15": {
+    "first_seen": "2026-12-13",
+    "name": "My Community Saver",
+    "unlisted_since": null
+   },
+   "16": {
+    "first_seen": "2026-12-13",
+    "name": "Community Access",
+    "unlisted_since": null
+   },
+   "17": {
+    "first_seen": "2026-12-13",
+    "name": "iSaver",
+    "unlisted_since": null
+   },
+   "18": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver",
+    "unlisted_since": null
+   },
+   "19": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Access",
+    "unlisted_since": null
+   },
+   "30": {
+    "first_seen": "2026-12-13",
+    "name": "Pensioner Savings",
+    "unlisted_since": null
+   },
+   "31": {
+    "first_seen": "2026-12-13",
+    "name": "Max Saver",
+    "unlisted_since": null
+   },
+   "33": {
+    "first_seen": "2026-12-13",
+    "name": "Offset Account",
+    "unlisted_since": null
+   },
+   "36": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Access.",
+    "unlisted_since": null
+   }
+  }
+ },
+ "easy-street": {
+  "brand_id": "84d1b971-37cf-eb11-a824-000d3a884a20",
+  "name": "Easy Street",
+  "products": {
+   "S11-ES-EA": {
+    "first_seen": "2026-12-13",
+    "name": "Easy Everyday Access account",
+    "unlisted_since": null
+   },
+   "S37-FS": {
+    "first_seen": "2026-12-13",
+    "name": "Flex Saver",
+    "unlisted_since": null
+   }
+  }
+ },
+ "fire-service-credit-union": {
+  "brand_id": "c3ab13c0-5dad-eb11-a822-000d3a884a20",
+  "name": "Fire Service Credit Union",
+  "products": {
+   "1": {
+    "first_seen": "2026-12-13",
+    "name": "S1 On Call Savings",
+    "unlisted_since": null
+   },
+   "2": {
+    "first_seen": "2026-12-13",
+    "name": "S21 Business Account",
+    "unlisted_since": null
+   },
+   "28": {
+    "first_seen": "2026-12-13",
+    "name": "S9 Offset Account",
+    "unlisted_since": null
+   },
+   "3": {
+    "first_seen": "2026-12-13",
+    "name": "S5 High Interest",
+    "unlisted_since": null
+   },
+   "5": {
+    "first_seen": "2026-12-13",
+    "name": "S7 Christmas Savings Account",
+    "unlisted_since": null
+   },
+   "6": {
+    "first_seen": "2026-12-13",
+    "name": "S8 Savings Account",
+    "unlisted_since": null
+   },
+   "7": {
+    "first_seen": "2026-12-13",
+    "name": "S10 Insurance Account",
+    "unlisted_since": null
+   },
+   "8": {
+    "first_seen": "2026-12-13",
+    "name": "S12 Junior Firefighter Account",
+    "unlisted_since": null
+   },
+   "9": {
+    "first_seen": "2026-12-13",
+    "name": "S20 Retiree Access",
+    "unlisted_since": null
+   }
+  }
+ },
+ "firefighters-mutual-bank": {
+  "brand_id": "494c5cad-30b1-eb11-a822-000d3a884a20",
+  "name": "Firefighters Mutual Bank",
+  "products": {
+   "1117eb64-3f4e-415a-8ed5-904d15457a68": {
+    "first_seen": "2026-12-13",
+    "name": "Essential Saver account",
+    "unlisted_since": null
+   },
+   "2b387f74-8a4e-4b01-b1d1-4f9285efa16c": {
+    "first_seen": "2026-12-13",
+    "name": "Pension Advantage account",
+    "unlisted_since": null
+   },
+   "3ee63c64-8000-4297-862a-9bd0b002cf27": {
+    "first_seen": "2026-12-13",
+    "name": "Starter Saver account",
+    "unlisted_since": null
+   },
+   "505df462-6b43-11f0-b446-325096b39f47": {
+    "first_seen": "2026-12-13",
+    "name": "MOMENTUM SAVER",
+    "unlisted_since": null
+   },
+   "cf6eba94-7f0a-4302-9d15-79400f066fa7": {
+    "first_seen": "2026-12-13",
+    "name": "Edvest Cash Management account",
+    "unlisted_since": null
+   },
+   "d891412c-d3d4-4c1c-97ff-80ed739f620c": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Direct account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "first-option-bank": {
+  "brand_id": "19568386-2b43-eb11-a81e-000d3a884a20",
+  "name": "First Option Bank",
+  "products": {
+   "BILLS_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "Bills Account",
+    "unlisted_since": null
+   },
+   "BONUS_SAVER": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver",
+    "unlisted_since": null
+   },
+   "BUSINESS_CASH_HUB": {
+    "first_seen": "2026-12-13",
+    "name": "BUSINESS CASH HUB",
+    "unlisted_since": null
+   },
+   "CASH_MANAGEMENT": {
+    "first_seen": "2026-12-13",
+    "name": "CASH MANAGEMENT",
+    "unlisted_since": null
+   },
+   "CHRISTMAS_SAVER": {
+    "first_seen": "2026-12-13",
+    "name": "CHRISTMAS SAVER",
+    "unlisted_since": null
+   },
+   "GST_TAX_SAVER": {
+    "first_seen": "2026-12-13",
+    "name": "GST/TAX SAVER",
+    "unlisted_since": null
+   },
+   "KIDS_BONUS_SAVER": {
+    "first_seen": "2026-12-13",
+    "name": "KIDS BONUS SAVER",
+    "unlisted_since": null
+   },
+   "MORTGAGE_OFFSET": {
+    "first_seen": "2026-12-13",
+    "name": "MORTGAGE OFFSET",
+    "unlisted_since": null
+   },
+   "PAY_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "Spend Account",
+    "unlisted_since": null
+   },
+   "RETIREMENT_ACCESS": {
+    "first_seen": "2026-12-13",
+    "name": "RETIREMENT ACCESS",
+    "unlisted_since": null
+   },
+   "S11_RETIREMENT_ACCESS": {
+    "first_seen": "2026-12-13",
+    "name": "S11 RETIREMENT ACCESS",
+    "unlisted_since": null
+   },
+   "SAVE_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "Save Account",
+    "unlisted_since": null
+   },
+   "SAVINGSPLUSBONUS": {
+    "first_seen": "2026-12-13",
+    "name": "SAVINGS + BONUS",
+    "unlisted_since": null
+   },
+   "SMART_START_ACCESS_SAVER": {
+    "first_seen": "2026-12-13",
+    "name": "Smart Start Access Saver",
+    "unlisted_since": null
+   },
+   "SPECIAL_PURPOSE": {
+    "first_seen": "2026-12-13",
+    "name": "Special Purpose",
+    "unlisted_since": null
+   },
+   "Super_Cash_Hub": {
+    "first_seen": "2026-12-13",
+    "name": "Super Cash Hub",
+    "unlisted_since": null
+   }
+  }
+ },
+ "gateway-bank": {
+  "brand_id": "298987af-3ead-eb11-a822-000d3a884a20",
+  "name": "Gateway Bank",
+  "products": {
+   "1": {
+    "first_seen": "2026-12-13",
+    "name": "Savings Account",
+    "unlisted_since": null
+   },
+   "199": {
+    "first_seen": "2026-12-13",
+    "name": "Goal Saver",
+    "unlisted_since": null
+   },
+   "2": {
+    "first_seen": "2026-12-13",
+    "name": "eMax Saver Account",
+    "unlisted_since": null
+   },
+   "200": {
+    "first_seen": "2026-12-13",
+    "name": "Offset Account",
+    "unlisted_since": null
+   },
+   "202": {
+    "first_seen": "2026-12-13",
+    "name": "Construction Loan Offset",
+    "unlisted_since": null
+   },
+   "203": {
+    "first_seen": "2026-12-13",
+    "name": "Land Loan Offset",
+    "unlisted_since": null
+   },
+   "206": {
+    "first_seen": "2026-12-13",
+    "name": "Premium Package Offset",
+    "unlisted_since": null
+   },
+   "207": {
+    "first_seen": "2026-12-13",
+    "name": "INV Standard Variable Offset",
+    "unlisted_since": null
+   },
+   "208": {
+    "first_seen": "2026-12-13",
+    "name": "INV Construction Offset",
+    "unlisted_since": null
+   },
+   "209": {
+    "first_seen": "2026-12-13",
+    "name": "INV Land Offset",
+    "unlisted_since": null
+   },
+   "210": {
+    "first_seen": "2026-12-13",
+    "name": "INV Premium Package Offset",
+    "unlisted_since": null
+   },
+   "211": {
+    "first_seen": "2026-12-13",
+    "name": "Green Home Loan Offset",
+    "unlisted_since": null
+   },
+   "212": {
+    "first_seen": "2026-12-13",
+    "name": "Green Plus Home Loan Offset",
+    "unlisted_since": null
+   },
+   "213": {
+    "first_seen": "2026-12-13",
+    "name": "Community Account",
+    "unlisted_since": null
+   },
+   "214": {
+    "first_seen": "2026-12-13",
+    "name": "SMSF Savings Account",
+    "unlisted_since": null
+   },
+   "225": {
+    "first_seen": "2026-12-13",
+    "name": "Allium Money Premium Offset",
+    "unlisted_since": null
+   },
+   "226": {
+    "first_seen": "2026-12-13",
+    "name": "Allium Money Prem Inv Offset",
+    "unlisted_since": null
+   },
+   "227": {
+    "first_seen": "2026-12-13",
+    "name": "Eco Advantage Transaction Acct",
+    "unlisted_since": null
+   },
+   "4": {
+    "first_seen": "2026-12-13",
+    "name": "Christmas Club",
+    "unlisted_since": null
+   },
+   "5": {
+    "first_seen": "2026-12-13",
+    "name": "Dollaroo Junior Savers",
+    "unlisted_since": null
+   }
+  }
+ },
+ "geelong-bank": {
+  "brand_id": "7bae67c0-a280-eb11-a820-000d3a884a20",
+  "name": "Geelong Bank",
+  "products": {
+   "S1": {
+    "first_seen": "2026-12-13",
+    "name": "Total access account",
+    "unlisted_since": null
+   },
+   "S10": {
+    "first_seen": "2026-12-13",
+    "name": "Mortgage Offset Account",
+    "unlisted_since": null
+   },
+   "S13": {
+    "first_seen": "2026-12-13",
+    "name": "Redi-Access account",
+    "unlisted_since": null
+   },
+   "S2": {
+    "first_seen": "2026-12-13",
+    "name": "Christmas Club Account",
+    "unlisted_since": null
+   },
+   "S50": {
+    "first_seen": "2026-12-13",
+    "name": "Young Achiever Savings",
+    "unlisted_since": null
+   },
+   "S55": {
+    "first_seen": "2026-12-13",
+    "name": "Achieve Saver",
+    "unlisted_since": null
+   },
+   "S65": {
+    "first_seen": "2026-12-13",
+    "name": "Senior Savers",
+    "unlisted_since": null
+   },
+   "S70": {
+    "first_seen": "2026-12-13",
+    "name": "Online Saver Account",
+    "unlisted_since": null
+   },
+   "S75": {
+    "first_seen": "2026-12-13",
+    "name": "Superfund Maximiser",
+    "unlisted_since": null
+   },
+   "S8": {
+    "first_seen": "2026-12-13",
+    "name": "Affinity Savers",
+    "unlisted_since": null
+   },
+   "S80": {
+    "first_seen": "2026-12-13",
+    "name": "iSaver",
+    "unlisted_since": null
+   }
+  }
+ },
+ "gmcu": {
+  "brand_id": "4cde889c-9bbe-eb11-a823-000d3a884a20",
+  "name": "gmcu",
+  "products": {
+   "Advantage_Saver": {
+    "first_seen": "2026-12-13",
+    "name": "Advantage Saver",
+    "unlisted_since": null
+   },
+   "Cash_Manger": {
+    "first_seen": "2026-12-13",
+    "name": "Cash Manager",
+    "unlisted_since": null
+   },
+   "Christmas_Saver": {
+    "first_seen": "2026-12-13",
+    "name": "Christmas Saver",
+    "unlisted_since": null
+   },
+   "My_Business": {
+    "first_seen": "2026-12-13",
+    "name": "My Business",
+    "unlisted_since": null
+   },
+   "My_Connect": {
+    "first_seen": "2026-12-13",
+    "name": "My Connect",
+    "unlisted_since": null
+   },
+   "My_Everyday": {
+    "first_seen": "2026-12-13",
+    "name": "My Everyday",
+    "unlisted_since": null
+   },
+   "My_Everyday_Start": {
+    "first_seen": "2026-12-13",
+    "name": "My Everyday Start",
+    "unlisted_since": null
+   },
+   "My_Freedom": {
+    "first_seen": "2026-12-13",
+    "name": "My Freedom",
+    "unlisted_since": null
+   },
+   "My_Offset": {
+    "first_seen": "2026-12-13",
+    "name": "My Offset",
+    "unlisted_since": null
+   },
+   "Online_Saver": {
+    "first_seen": "2026-12-13",
+    "name": "Online Saver",
+    "unlisted_since": null
+   },
+   "Our_Community": {
+    "first_seen": "2026-12-13",
+    "name": "Our Community",
+    "unlisted_since": null
+   }
+  }
+ },
+ "great-southern-bank": {
+  "brand_id": "aff66646-9ad8-eb11-a824-000d3a884a20",
+  "name": "Great Southern Bank",
+  "products": {
+   "2000-0200": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Account",
+    "unlisted_since": null
+   },
+   "2000-0300": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Youth Account",
+    "unlisted_since": null
+   },
+   "2000-2000": {
+    "first_seen": "2026-12-13",
+    "name": "Youth eSaver",
+    "unlisted_since": null
+   },
+   "2000-2600": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday 50+ Account",
+    "unlisted_since": null
+   },
+   "2000-2700": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Saver",
+    "unlisted_since": null
+   },
+   "2000-3000": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Edge Account",
+    "unlisted_since": null
+   },
+   "2000-3100": {
+    "first_seen": "2026-12-13",
+    "name": "Home Saver",
+    "unlisted_since": null
+   },
+   "2000-3200": {
+    "first_seen": "2026-12-13",
+    "name": "Goal Saver",
+    "unlisted_since": null
+   },
+   "2000-3400": {
+    "first_seen": "2026-12-13",
+    "name": "Future Saver",
+    "unlisted_since": null
+   },
+   "2000-4000": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Business Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "great-southern-bank-business": {
+  "brand_id": "7539fe61-f2e3-ed11-a83a-000d3a8830d6",
+  "name": "Great Southern Bank Business+",
+  "products": {
+   "0e2af951-91b5-4e64-8fe4-9bb74499556d": {
+    "first_seen": "2026-12-13",
+    "name": "Term Deposit 3 months",
+    "unlisted_since": null
+   },
+   "2931b193-46a3-4d8a-9a20-d8f69be8dd5e": {
+    "first_seen": "2026-12-13",
+    "name": "Term Deposit 11 months",
+    "unlisted_since": null
+   },
+   "5eff326b-c53a-42f5-8ada-07f894bae613": {
+    "first_seen": "2026-12-13",
+    "name": "Term Deposit 4 months",
+    "unlisted_since": null
+   },
+   "5f2aa472-e607-4151-9de8-4e964c1301c1": {
+    "first_seen": "2026-12-13",
+    "name": "Term Deposit 9 months",
+    "unlisted_since": null
+   },
+   "631e418d-4a09-4ce6-ba79-3053abed72d5": {
+    "first_seen": "2026-12-13",
+    "name": "Term Deposit 10 months",
+    "unlisted_since": null
+   },
+   "69ffa86f-54ef-46d4-8244-57067a461e9e": {
+    "first_seen": "2026-12-13",
+    "name": "Term Deposit 2 months",
+    "unlisted_since": null
+   },
+   "6c46be65-8c6a-4c46-b226-5cd0abff20ee": {
+    "first_seen": "2026-12-13",
+    "name": "Term Deposit 6 months",
+    "unlisted_since": null
+   },
+   "73bdf601-d558-4163-b774-cd449c32001f": {
+    "first_seen": "2026-12-13",
+    "name": "Term Deposit 1 year",
+    "unlisted_since": null
+   },
+   "956c0e95-5302-47cc-a084-d7970eafee85": {
+    "first_seen": "2026-12-13",
+    "name": "Business+ Account",
+    "unlisted_since": null
+   },
+   "ab31d327-63fe-4a34-a6cc-56513d79736d": {
+    "first_seen": "2026-12-13",
+    "name": "Term Deposit 5 months",
+    "unlisted_since": null
+   },
+   "ad14637f-870d-43d2-a1a5-0b010dd1455b": {
+    "first_seen": "2026-12-13",
+    "name": "Term Deposit 1 month",
+    "unlisted_since": null
+   },
+   "b73a74a3-65bd-45fb-b811-ce7a16edf601": {
+    "first_seen": "2026-12-13",
+    "name": "Term Deposit 8 months",
+    "unlisted_since": null
+   },
+   "c6821563-815b-4e53-89cc-6054bf119647": {
+    "first_seen": "2026-12-13",
+    "name": "Business+ Saver",
+    "unlisted_since": null
+   },
+   "cc8df964-5b3e-472e-8409-b637393675d9": {
+    "first_seen": "2026-12-13",
+    "name": "Term Deposit 7 months",
+    "unlisted_since": null
+   }
+  }
+ },
+ "greater-bank": {
+  "brand_id": "fa840998-cd28-ed11-a832-000d3a8830d6",
+  "name": "Greater Bank",
+  "products": {
+   "3015": {
+    "first_seen": "2026-12-13",
+    "name": "Access",
+    "unlisted_since": null
+   },
+   "3020": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver",
+    "unlisted_since": null
+   },
+   "3025": {
+    "first_seen": "2026-12-13",
+    "name": "Business Access",
+    "unlisted_since": null
+   },
+   "3030": {
+    "first_seen": "2026-12-13",
+    "name": "Business Optimiser",
+    "unlisted_since": null
+   },
+   "3045": {
+    "first_seen": "2026-12-13",
+    "name": "Life Saver",
+    "unlisted_since": null
+   },
+   "3060": {
+    "first_seen": "2026-12-13",
+    "name": "Retirement Plus",
+    "unlisted_since": null
+   },
+   "3070": {
+    "first_seen": "2026-12-13",
+    "name": "Ultimate Offset",
+    "unlisted_since": null
+   }
+  }
+ },
+ "health-professionals-bank": {
+  "brand_id": "3445ce0d-31b1-eb11-a822-000d3a884a20",
+  "name": "Health Professionals Bank",
+  "products": {
+   "1e296861-5b3e-4288-a383-ac8723ffdf39": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Direct account",
+    "unlisted_since": null
+   },
+   "1fcd6386-92f5-411a-87b7-2b0d67aab1ba": {
+    "first_seen": "2026-12-13",
+    "name": "Edvest Cash Management account",
+    "unlisted_since": null
+   },
+   "3ea81fb6-ab26-4044-ab83-8de6fe73ab1d": {
+    "first_seen": "2026-12-13",
+    "name": "Pension Advantage account",
+    "unlisted_since": null
+   },
+   "ae92e68a-4104-4894-ba54-408c590a200b": {
+    "first_seen": "2026-12-13",
+    "name": "Starter Saver account",
+    "unlisted_since": null
+   },
+   "ba995be0-6c0c-11f0-91fb-325096b39f47": {
+    "first_seen": "2026-12-13",
+    "name": "MOMENTUM SAVER",
+    "unlisted_since": null
+   },
+   "f79ad2ac-29f3-4580-b847-118566c38adf": {
+    "first_seen": "2026-12-13",
+    "name": "Essential Saver account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "heartland": {
+  "brand_id": "567d75c9-3c35-ec11-a828-000d3a884a20",
+  "name": "Heartland",
+  "products": {
+   "S01.1": {
+    "first_seen": "2026-12-13",
+    "name": "Access Account",
+    "unlisted_since": null
+   },
+   "S02.1": {
+    "first_seen": "2026-12-13",
+    "name": "MySavings account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "horizon-bank": {
+  "brand_id": "5c2e8067-d2de-eb11-a824-000d3a884a20",
+  "name": "Horizon Bank",
+  "products": {
+   "S10_S100001": {
+    "first_seen": "2026-12-13",
+    "name": "HORIZON DIRECT",
+    "unlisted_since": null
+   },
+   "S11_S110001": {
+    "first_seen": "2026-12-13",
+    "name": "BUSINESS SAVINGS",
+    "unlisted_since": null
+   },
+   "S12_S120001": {
+    "first_seen": "2026-12-13",
+    "name": "COMMERCIAL SPECIAL PUR",
+    "unlisted_since": null
+   },
+   "S15_S150001": {
+    "first_seen": "2026-12-13",
+    "name": "SUPER SAVERS",
+    "unlisted_since": null
+   },
+   "S17_S170001": {
+    "first_seen": "2026-12-13",
+    "name": "YOUTH REWARD SAVER",
+    "unlisted_since": null
+   },
+   "S18_S180001": {
+    "first_seen": "2026-12-13",
+    "name": "TEEN ACCOUNT",
+    "unlisted_since": null
+   },
+   "S1_S1001": {
+    "first_seen": "2026-12-13",
+    "name": "REDISAVINGS",
+    "unlisted_since": null
+   },
+   "S2_S2_S20001": {
+    "first_seen": "2026-12-13",
+    "name": "CALL SAVINGS",
+    "unlisted_since": null
+   },
+   "S4_S4_S40001": {
+    "first_seen": "2026-12-13",
+    "name": "CALL SAVINGS",
+    "unlisted_since": null
+   },
+   "S55_S550001": {
+    "first_seen": "2026-12-13",
+    "name": "ADVANTAGE 55",
+    "unlisted_since": null
+   },
+   "S5_S5_S50001": {
+    "first_seen": "2026-12-13",
+    "name": "INSURANCE SAVINGS",
+    "unlisted_since": null
+   },
+   "S6_S60001": {
+    "first_seen": "2026-12-13",
+    "name": "CASH MANAGEMENT",
+    "unlisted_since": null
+   },
+   "S75_S750001": {
+    "first_seen": "2026-12-13",
+    "name": "OFFSET SAVINGS",
+    "unlisted_since": null
+   },
+   "S76_S760001": {
+    "first_seen": "2026-12-13",
+    "name": "OFFSET SAVINGS",
+    "unlisted_since": null
+   },
+   "S77_S770001": {
+    "first_seen": "2026-12-13",
+    "name": "SMSF SAVER",
+    "unlisted_since": null
+   },
+   "S7_S7001": {
+    "first_seen": "2026-12-13",
+    "name": "REWARD SAVER",
+    "unlisted_since": null
+   },
+   "S8_S80001": {
+    "first_seen": "2026-12-13",
+    "name": "CHRISTMAS CLUB",
+    "unlisted_since": null
+   }
+  }
+ },
+ "hsbc": {
+  "brand_id": "ca0ad1c8-c0b3-eb11-a822-000d3a884a20",
+  "name": "HSBC",
+  "products": {}
+ },
+ "hsbc-bank-australia-limited-wholesale-banking": {
+  "brand_id": "94847394-0cfd-ec11-a830-000d3a8830d6",
+  "name": "HSBC Bank Australia Limited – Wholesale Banking",
+  "products": {
+   "CUA": {
+    "first_seen": "2026-12-13",
+    "name": "Current Account",
+    "unlisted_since": null
+   },
+   "CUV": {
+    "first_seen": "2026-12-13",
+    "name": "International Cash Management Account",
+    "unlisted_since": null
+   },
+   "ENA": {
+    "first_seen": "2026-12-13",
+    "name": "Encashment Authority",
+    "unlisted_since": null
+   },
+   "TNA": {
+    "first_seen": "2026-12-13",
+    "name": "Transaction Negotiation Authority",
+    "unlisted_since": null
+   },
+   "VA": {
+    "first_seen": "2026-12-13",
+    "name": "Virtual Accounts",
+    "unlisted_since": null
+   }
+  }
+ },
+ "hume-bank": {
+  "brand_id": "5de290be-a7e2-eb11-a824-000d3a884a20",
+  "name": "Hume Bank",
+  "products": {
+   "S12V1": {
+    "first_seen": "2026-12-13",
+    "name": "Retirement Account",
+    "unlisted_since": null
+   },
+   "S14V1": {
+    "first_seen": "2026-12-13",
+    "name": "Flexible Loan Offset Account",
+    "unlisted_since": null
+   },
+   "S15V1": {
+    "first_seen": "2026-12-13",
+    "name": "Reward Saver",
+    "unlisted_since": null
+   },
+   "S16V1": {
+    "first_seen": "2026-12-13",
+    "name": "Community Link",
+    "unlisted_since": null
+   },
+   "S18V1": {
+    "first_seen": "2026-12-13",
+    "name": "Business iSave",
+    "unlisted_since": null
+   },
+   "S19V1": {
+    "first_seen": "2026-12-13",
+    "name": "iSave",
+    "unlisted_since": null
+   },
+   "S20V1": {
+    "first_seen": "2026-12-13",
+    "name": "Hume Bank SMSF Account",
+    "unlisted_since": null
+   },
+   "S2V1": {
+    "first_seen": "2026-12-13",
+    "name": "Clancy Koala",
+    "unlisted_since": null
+   },
+   "S3V1": {
+    "first_seen": "2026-12-13",
+    "name": "Tax Manager",
+    "unlisted_since": null
+   },
+   "S60V1": {
+    "first_seen": "2026-12-13",
+    "name": "Essential",
+    "unlisted_since": null
+   },
+   "S9V1": {
+    "first_seen": "2026-12-13",
+    "name": "Business Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "imb-bank": {
+  "brand_id": "8d07eed3-588c-eb11-a821-000d3a884a20",
+  "name": "IMB Bank",
+  "products": {
+   "TSA-22-1": {
+    "first_seen": "2026-12-13",
+    "name": "Reward Saver Account",
+    "unlisted_since": null
+   },
+   "TSA-22-2": {
+    "first_seen": "2026-12-13",
+    "name": "Reward Saver Kick Start",
+    "unlisted_since": null
+   },
+   "TSA-23-1": {
+    "first_seen": "2026-12-13",
+    "name": "Cash Management Account",
+    "unlisted_since": null
+   },
+   "TSA-24-1": {
+    "first_seen": "2026-12-13",
+    "name": "Real Estate Business Account",
+    "unlisted_since": null
+   },
+   "TSA-25-1": {
+    "first_seen": "2026-12-13",
+    "name": "Business Transaction Account",
+    "unlisted_since": null
+   },
+   "TSA-28-1": {
+    "first_seen": "2026-12-13",
+    "name": "Business Tax Management Account",
+    "unlisted_since": null
+   },
+   "TSA-29-1": {
+    "first_seen": "2026-12-13",
+    "name": "Zoo Account",
+    "unlisted_since": null
+   },
+   "TSA-33-1": {
+    "first_seen": "2026-12-13",
+    "name": "Business Cash Management Account",
+    "unlisted_since": null
+   },
+   "TSA-34-1": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Unlimited Account",
+    "unlisted_since": null
+   },
+   "TSA-34-2": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Unlimited Kick Start Account",
+    "unlisted_since": null
+   },
+   "TSA-35-1": {
+    "first_seen": "2026-12-13",
+    "name": "DIY Super Account",
+    "unlisted_since": null
+   },
+   "TSA-4-1": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Account",
+    "unlisted_since": null
+   },
+   "TSA-6-1": {
+    "first_seen": "2026-12-13",
+    "name": "Christmas Club Account",
+    "unlisted_since": null
+   },
+   "TSA-8-1": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday 50PLUS Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "ing-bank-australia-ltd": {
+  "brand_id": "fc9352a8-ad27-eb11-a834-000d3a8842e1",
+  "name": "ING BANK (Australia) Ltd",
+  "products": {
+   "2aeb8d10-5633-4c68-a1e5-0cd1e4ed7b1a": {
+    "first_seen": "2026-12-13",
+    "name": "Business Optimiser",
+    "unlisted_since": null
+   },
+   "5dfd508b-e0c5-435c-a332-49d138cfdbaf": {
+    "first_seen": "2026-12-13",
+    "name": "Orange Everyday",
+    "unlisted_since": null
+   },
+   "68a5c23f-36d8-42fe-b55b-a4849b815448": {
+    "first_seen": "2026-12-13",
+    "name": "Savings Booster",
+    "unlisted_since": null
+   },
+   "98290a00-39c5-4157-82ce-e725e305237b": {
+    "first_seen": "2026-12-13",
+    "name": "Savings Accelerator",
+    "unlisted_since": null
+   },
+   "b7bb9da4-3913-484c-8d2d-3fc99b9b4a72": {
+    "first_seen": "2026-12-13",
+    "name": "Savings Maximiser",
+    "unlisted_since": "2026-12-13"
+   }
+  }
+ },
+ "judo-bank": {
+  "brand_id": "dd301af3-93b7-eb11-a822-000d3a884a20",
+  "name": "Judo Bank",
+  "products": {
+   "09e5a9e5-f73c-434a-1021-f6f1574e4554": {
+    "first_seen": "2026-12-13",
+    "name": "Business Savings Account",
+    "unlisted_since": null
+   },
+   "19c28155-27cb-4daf-88f4-067e28d3asav": {
+    "first_seen": "2026-12-13",
+    "name": "Alliance Savings Account",
+    "unlisted_since": null
+   },
+   "63e5a9e5-f73c-434a-1021-f6f1574e4554": {
+    "first_seen": "2026-12-13",
+    "name": "SMSF Savings Account",
+    "unlisted_since": null
+   },
+   "63e5a9e5-f73c-434a-9221-f6f1574e4554": {
+    "first_seen": "2026-12-13",
+    "name": "Personal Savings Account",
+    "unlisted_since": null
+   },
+   "7r1264ed-b44e-4234-b4ff-23f8yydcdy11": {
+    "first_seen": "2026-12-13",
+    "name": "Savings Account as Security",
+    "unlisted_since": null
+   }
+  }
+ },
+ "kogan-money-credit-cards": {
+  "brand_id": "66bb688e-38bc-eb11-a823-000d3a884a20",
+  "name": "Kogan Money Credit Cards",
+  "products": {}
+ },
+ "laboratories-credit-union": {
+  "brand_id": "cdff6335-a5be-eb11-a823-000d3a884a20",
+  "name": "Laboratories Credit Union",
+  "products": {
+   "S1_On_Call_Savings_Account": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Transaction Account",
+    "unlisted_since": null
+   },
+   "S33_YOUNG_AND_FREE_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "Young and Free Student Account",
+    "unlisted_since": null
+   },
+   "S34_SAVVY_SAVER_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "Savvy Saver",
+    "unlisted_since": null
+   },
+   "S40_OFFSET_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "Home Loan Offset Account",
+    "unlisted_since": null
+   },
+   "S50_ESAVER_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "Esaver Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "liberty-financial": {
+  "brand_id": "556fe6e2-d208-ef11-989a-6045bd4001ae",
+  "name": "Liberty Financial",
+  "products": {}
+ },
+ "macquarie-bank-limited": {
+  "brand_id": "d64b7811-21bc-eb11-a823-000d3a884a20",
+  "name": "Macquarie Bank Limited",
+  "products": {
+   "BB001MBLINV001": {
+    "first_seen": "2026-12-13",
+    "name": "Macquarie Business Banking At Call Investment Account",
+    "unlisted_since": null
+   },
+   "BB001MBLTXN001": {
+    "first_seen": "2026-12-13",
+    "name": "Macquarie Business Banking Account",
+    "unlisted_since": null
+   },
+   "BS001MBLBSA001": {
+    "first_seen": "2026-12-13",
+    "name": "Macquarie Business Savings Account",
+    "unlisted_since": null
+   },
+   "CM001MBLCMA001": {
+    "first_seen": "2026-12-13",
+    "name": "Macquarie Cash Management Account",
+    "unlisted_since": null
+   },
+   "CM001MBLXLR001": {
+    "first_seen": "2026-12-13",
+    "name": "Macquarie Cash Management Accelerator Account",
+    "unlisted_since": null
+   },
+   "SV001MBLSAV001": {
+    "first_seen": "2026-12-13",
+    "name": "Macquarie Savings Account",
+    "unlisted_since": null
+   },
+   "TX001MBLPLT001": {
+    "first_seen": "2026-12-13",
+    "name": "Macquarie Transaction Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "maitland-mutual-limited": {
+  "brand_id": "49c500b3-dacf-eb11-a824-000d3a884a20",
+  "name": "Maitland Mutual Limited",
+  "products": {
+   "100_percent_Loan_Offset": {
+    "first_seen": "2026-12-13",
+    "name": "100% Loan Offset",
+    "unlisted_since": null
+   },
+   "Bonus_Saver": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver",
+    "unlisted_since": null
+   },
+   "Cash_Management": {
+    "first_seen": "2026-12-13",
+    "name": "Cash Management",
+    "unlisted_since": null
+   },
+   "Christmas_Club": {
+    "first_seen": "2026-12-13",
+    "name": "Christmas Club",
+    "unlisted_since": null
+   },
+   "Everyday_Account": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Account",
+    "unlisted_since": null
+   },
+   "Everyday_Business": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Business Account",
+    "unlisted_since": null
+   },
+   "Internet_Saver_-_Business": {
+    "first_seen": "2026-12-13",
+    "name": "Internet Saver Business",
+    "unlisted_since": null
+   },
+   "Internet_Saver_S1": {
+    "first_seen": "2026-12-13",
+    "name": "Internet Saver",
+    "unlisted_since": null
+   },
+   "Mighty_Mutual": {
+    "first_seen": "2026-12-13",
+    "name": "Mighty Mutual Account",
+    "unlisted_since": null
+   },
+   "Retirement": {
+    "first_seen": "2026-12-13",
+    "name": "Retirement Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "me-bank-me-go": {
+  "brand_id": "78883a14-67ae-ed11-a838-000d3a8830d6",
+  "name": "ME Bank - ME Go",
+  "products": {
+   "77126e21-102c-ee11-9966-002248e1dc43": {
+    "first_seen": "2026-12-13",
+    "name": "SpendME",
+    "unlisted_since": null
+   },
+   "98f3781e-102c-ee11-9966-002248e1d7d5": {
+    "first_seen": "2026-12-13",
+    "name": "HomeME",
+    "unlisted_since": null
+   },
+   "99f3781e-102c-ee11-9966-002248e1d7d5": {
+    "first_seen": "2026-12-13",
+    "name": "SaveME",
+    "unlisted_since": null
+   }
+  }
+ },
+ "movebank": {
+  "brand_id": "89d458be-14ae-eb11-a822-000d3a884a20",
+  "name": "MoveBank",
+  "products": {
+   "0b61e81c-a7f6-4845-ae64-f9dd29169030": {
+    "first_seen": "2026-12-13",
+    "name": "Term Deposit",
+    "unlisted_since": null
+   },
+   "4bb8798f-6059-4dea-89f9-db5015a30c89": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver",
+    "unlisted_since": null
+   },
+   "72d5ee63-6658-4b29-b399-0a3d55b4d4ca": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Transaction Account",
+    "unlisted_since": null
+   },
+   "de32ed1f-1b03-4344-9eb1-74266f4014dd": {
+    "first_seen": "2026-12-13",
+    "name": "Express Saver",
+    "unlisted_since": null
+   },
+   "f6e39d0c-39bc-48ef-82e0-53bb6d495ea7": {
+    "first_seen": "2026-12-13",
+    "name": "Online Saver",
+    "unlisted_since": null
+   },
+   "ff2bc097-6390-4e1d-b97a-a3ebc42df30c": {
+    "first_seen": "2026-12-13",
+    "name": "Growth Saver",
+    "unlisted_since": null
+   }
+  }
+ },
+ "mycard": {
+  "brand_id": "cae03d79-bdc1-eb11-a823-000d3a884a20",
+  "name": "MyCard",
+  "products": {}
+ },
+ "mystate-bank": {
+  "brand_id": "95aa74c1-9670-ef11-a4e6-000d3a79f8aa",
+  "name": "MyState Bank",
+  "products": {
+   "0f637ec2-5fbf-406c-bf61-0fadc5d3ced3": {
+    "first_seen": "2026-12-13",
+    "name": "Glide Account",
+    "unlisted_since": null
+   },
+   "13002307": {
+    "first_seen": "2026-12-13",
+    "name": "Hello Saver account",
+    "unlisted_since": null
+   },
+   "47e17301-bbc9-436e-a9b0-5c9f10d3fa89": {
+    "first_seen": "2026-12-13",
+    "name": "Offset Account",
+    "unlisted_since": null
+   },
+   "48b31a75-786c-458d-936a-e607490bbf0a": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Business Account",
+    "unlisted_since": null
+   },
+   "51dd511c-abf8-4aaa-941c-631a26848111": {
+    "first_seen": "2026-12-13",
+    "name": "E&P High Yield Account",
+    "unlisted_since": null
+   },
+   "587ef585-7b27-49aa-8ef7-887a96e92005": {
+    "first_seen": "2026-12-13",
+    "name": "Business Online Saver",
+    "unlisted_since": null
+   },
+   "991e0d87-2c2a-445b-83bc-47def5dc236f": {
+    "first_seen": "2026-12-13",
+    "name": "Basic Account",
+    "unlisted_since": null
+   },
+   "f2c94853-abb7-4c8e-ae43-66427d186380": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver",
+    "unlisted_since": null
+   }
+  }
+ },
+ "national-australia-bank": {
+  "brand_id": "25797662-e294-ea11-a831-000d3a8842e1",
+  "name": "NATIONAL AUSTRALIA BANK",
+  "products": {
+   "11662a88-dfad-489a-b1c0-d837ff49ea27": {
+    "first_seen": "2026-12-13",
+    "name": "NAB Retirement Account",
+    "unlisted_since": null
+   },
+   "11c9331a-d769-4554-bebd-75573147dff3": {
+    "first_seen": "2026-12-13",
+    "name": "NAB Business Everyday Account ($10 Monthly Fee Option)",
+    "unlisted_since": null
+   },
+   "24873cd3-7660-42b4-8e05-92b2c846a052": {
+    "first_seen": "2026-12-13",
+    "name": "NAB Business Interest Account",
+    "unlisted_since": null
+   },
+   "2d188a0a-4e27-4c0f-9a6c-2eccdf534f91": {
+    "first_seen": "2026-12-13",
+    "name": "NAB Reward Saver",
+    "unlisted_since": null
+   },
+   "9219179c-e1cd-4de1-b0a9-12e47c16fcff": {
+    "first_seen": "2026-12-13",
+    "name": "NAB Queensland Project Trust Accounts",
+    "unlisted_since": null
+   },
+   "a97fad3e-9d44-4b4e-8279-3722edefae52": {
+    "first_seen": "2026-12-13",
+    "name": "NAB iSaver",
+    "unlisted_since": null
+   },
+   "aac61051-cf63-4499-977a-4c20bbd0040b": {
+    "first_seen": "2026-12-13",
+    "name": "NAB Community Fee Saver",
+    "unlisted_since": null
+   },
+   "afa21411-ef95-470e-9053-83d8cd33ddc6": {
+    "first_seen": "2026-12-13",
+    "name": "NAB Cash Manager",
+    "unlisted_since": null
+   },
+   "b15d3e39-a110-4da6-b2f6-d634bbc99b82": {
+    "first_seen": "2026-12-13",
+    "name": "NAB Business Cash Maximiser",
+    "unlisted_since": null
+   },
+   "d6092182-50de-4d95-bcc1-358412324ee8": {
+    "first_seen": "2026-12-13",
+    "name": "NAB Business Everyday Account ($0 Monthly Fee Option)",
+    "unlisted_since": null
+   },
+   "f5fe3ee4-b6c0-4419-975f-8ce5469f2ba3": {
+    "first_seen": "2026-12-13",
+    "name": "NAB Classic Banking",
+    "unlisted_since": null
+   }
+  }
+ },
+ "newcastle-permanent": {
+  "brand_id": "d5306c4e-ea83-ec11-a82b-000d3a884a20",
+  "name": "Newcastle Permanent",
+  "products": {
+   "AC_everyday": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Account",
+    "unlisted_since": null
+   },
+   "AC_everydayoffset100": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Account with 100pc interest offset",
+    "unlisted_since": null
+   },
+   "AC_everydayoffsetpartial": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Account with partial interest offset",
+    "unlisted_since": null
+   },
+   "AC_onlinesavings": {
+    "first_seen": "2026-12-13",
+    "name": "Online Savings Account (including Intro)",
+    "unlisted_since": null
+   },
+   "AC_smartsaver": {
+    "first_seen": "2026-12-13",
+    "name": "Smart Saver Account",
+    "unlisted_since": null
+   },
+   "AC_smartsaveryouth": {
+    "first_seen": "2026-12-13",
+    "name": "Smart Saver Account (under 25)",
+    "unlisted_since": null
+   },
+   "AC_specialmonthlyinterest": {
+    "first_seen": "2026-12-13",
+    "name": "Special Monthly Interest ",
+    "unlisted_since": null
+   },
+   "BC_buscashmanagement": {
+    "first_seen": "2026-12-13",
+    "name": "Business Cash Management Account",
+    "unlisted_since": null
+   },
+   "BC_buscheque": {
+    "first_seen": "2026-12-13",
+    "name": "Business Cheque Account",
+    "unlisted_since": null
+   },
+   "BC_busclubaccount": {
+    "first_seen": "2026-12-13",
+    "name": "Club Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "northern-inland-credit-union-limited": {
+  "brand_id": "d1aafe41-365b-ed11-a834-000d3a8830d6",
+  "name": "Northern Inland Credit Union Limited",
+  "products": {
+   "NICUS1": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Account",
+    "unlisted_since": null
+   },
+   "NICUS10": {
+    "first_seen": "2026-12-13",
+    "name": "Pension Plus",
+    "unlisted_since": null
+   },
+   "NICUS11": {
+    "first_seen": "2026-12-13",
+    "name": "Ready Saver",
+    "unlisted_since": null
+   },
+   "NICUS12": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver",
+    "unlisted_since": null
+   },
+   "NICUS15": {
+    "first_seen": "2026-12-13",
+    "name": "Smart Start",
+    "unlisted_since": null
+   },
+   "NICUS28": {
+    "first_seen": "2026-12-13",
+    "name": "Smart Offset",
+    "unlisted_since": null
+   },
+   "NICUS33": {
+    "first_seen": "2026-12-13",
+    "name": "Value Package Offset Account",
+    "unlisted_since": null
+   },
+   "NICUS4": {
+    "first_seen": "2026-12-13",
+    "name": "Christmas Club",
+    "unlisted_since": null
+   },
+   "NICUS7": {
+    "first_seen": "2026-12-13",
+    "name": "Super Saver",
+    "unlisted_since": null
+   },
+   "NICUS80": {
+    "first_seen": "2026-12-13",
+    "name": "Future Plus",
+    "unlisted_since": null
+   },
+   "NICUS99": {
+    "first_seen": "2026-12-13",
+    "name": "Internet Saver",
+    "unlisted_since": null
+   }
+  }
+ },
+ "nrma-home-loans": {
+  "brand_id": "80c15b20-61c0-f011-aa43-00224814aa8a",
+  "name": "NRMA Home Loans",
+  "products": {
+   "f6989da3-8f1c-4114-bdf3-1b961a0c086a": {
+    "first_seen": "2026-12-13",
+    "name": "NRMA Offset Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "orange-credit-union-ltd": {
+  "brand_id": "54eff5f1-2ac4-eb11-a823-000d3a884a20",
+  "name": "ORANGE CREDIT UNION LTD",
+  "products": {}
+ },
+ "p-n-bank": {
+  "brand_id": "14037661-e1ab-eb11-a822-000d3a884a20",
+  "name": "P&N Bank",
+  "products": {
+   "139": {
+    "first_seen": "2026-12-13",
+    "name": "Business Account",
+    "unlisted_since": null
+   },
+   "140": {
+    "first_seen": "2026-12-13",
+    "name": "Concession Account",
+    "unlisted_since": null
+   },
+   "145": {
+    "first_seen": "2026-12-13",
+    "name": "Community Account",
+    "unlisted_since": null
+   },
+   "146": {
+    "first_seen": "2026-12-13",
+    "name": "Business Saver",
+    "unlisted_since": null
+   },
+   "280": {
+    "first_seen": "2026-12-13",
+    "name": "Savvy Saver Account",
+    "unlisted_since": null
+   },
+   "293": {
+    "first_seen": "2026-12-13",
+    "name": "Smart Saver Account",
+    "unlisted_since": null
+   },
+   "303": {
+    "first_seen": "2026-12-13",
+    "name": "Momentum Account",
+    "unlisted_since": null
+   },
+   "35": {
+    "first_seen": "2026-12-13",
+    "name": "Way Cool Saver",
+    "unlisted_since": null
+   },
+   "36": {
+    "first_seen": "2026-12-13",
+    "name": "Easypay Access Account",
+    "unlisted_since": null
+   },
+   "37": {
+    "first_seen": "2026-12-13",
+    "name": "Hi Saver Account",
+    "unlisted_since": null
+   },
+   "38": {
+    "first_seen": "2026-12-13",
+    "name": "& Transaction Account",
+    "unlisted_since": null
+   },
+   "42": {
+    "first_seen": "2026-12-13",
+    "name": "Budgeting Account",
+    "unlisted_since": null
+   },
+   "45": {
+    "first_seen": "2026-12-13",
+    "name": "& Access Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "paypal-australia": {
+  "brand_id": "ebcbaeb6-539f-ec11-a82c-000d3a8830d6",
+  "name": "PayPal Australia",
+  "products": {
+   "PayPalBusinessAcct": {
+    "first_seen": "2026-12-13",
+    "name": "PayPal business account",
+    "unlisted_since": null
+   },
+   "PayPalPersonalAcct": {
+    "first_seen": "2026-12-13",
+    "name": "PayPal personal account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "people-first-and-heritage-bank": {
+  "brand_id": "b111c64b-b6c9-eb11-a823-000d3a884a20",
+  "name": "People First and Heritage Bank",
+  "products": {
+   "02901be8-7e53-49c8-ae99-097c55c11074": {
+    "first_seen": "2026-12-13",
+    "name": "Online Saver Account",
+    "unlisted_since": null
+   },
+   "14ec7f30-78ae-47ec-8437-dc615b8fc055": {
+    "first_seen": "2026-12-13",
+    "name": "Offset",
+    "unlisted_since": null
+   },
+   "1e57e54b-8df8-4f03-9f61-20ce1ad5b471": {
+    "first_seen": "2026-12-13",
+    "name": "Youth Target Bonus Account",
+    "unlisted_since": null
+   },
+   "202f348a-4888-43c9-a944-c4f3c653c717": {
+    "first_seen": "2026-12-13",
+    "name": "Youth Simply Access Transaction Account",
+    "unlisted_since": null
+   },
+   "4bf53174-dd79-4241-9ca5-84808771e18e": {
+    "first_seen": "2026-12-13",
+    "name": "Mortgage crusher",
+    "unlisted_since": null
+   },
+   "525d32b2-bade-4a4b-ad84-4dc8353c78a4": {
+    "first_seen": "2026-12-13",
+    "name": "Community and Business Saver",
+    "unlisted_since": null
+   },
+   "54256207-7199-45a9-b711-8f5d5cf6943a": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Account",
+    "unlisted_since": null
+   },
+   "683e6ac4-7cb6-4d1f-a5ae-bddf379a39a5": {
+    "first_seen": "2026-12-13",
+    "name": "Target Bonus Account",
+    "unlisted_since": null
+   },
+   "8e460e86-2487-46fc-bc1b-2c5954fbb71b": {
+    "first_seen": "2026-12-13",
+    "name": "Simply Access Transaction Account ",
+    "unlisted_since": null
+   },
+   "d2849cce-36a7-4489-a93a-06899147fc57": {
+    "first_seen": "2026-12-13",
+    "name": "Community and Business Access",
+    "unlisted_since": null
+   },
+   "d9772ff5-78d8-46c4-b489-caa0f05d4c98": {
+    "first_seen": "2026-12-13",
+    "name": "Dream Fund",
+    "unlisted_since": null
+   },
+   "e12f2793-c7ac-41c9-ad93-065ea3db565c": {
+    "first_seen": "2026-12-13",
+    "name": "Business Access Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "police-bank": {
+  "brand_id": "37a16559-cd30-ee11-a83d-000d3a8830d6",
+  "name": "Police Bank",
+  "products": {
+   "0d555012-2f96-4f16-b5a8-6e12aa15f9fa": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver Account",
+    "unlisted_since": null
+   },
+   "22f34b76-012b-4773-bc7b-d8e1dcffdd00": {
+    "first_seen": "2026-12-13",
+    "name": "Savings Plus Account",
+    "unlisted_since": null
+   },
+   "2d24914e-144d-46be-bb8b-ae9e2c8207e7": {
+    "first_seen": "2026-12-13",
+    "name": "Dynamo/Flex Account",
+    "unlisted_since": null
+   },
+   "4198e705-fe5c-4253-a666-6e19e97ee0da": {
+    "first_seen": "2026-12-13",
+    "name": "Safeguard Transaction Account",
+    "unlisted_since": null
+   },
+   "555646a0-7dcd-43bf-b7a5-63d845ca1da8": {
+    "first_seen": "2026-12-13",
+    "name": "Easy Access Transaction Account",
+    "unlisted_since": null
+   },
+   "a644e75e-c2b7-43f9-a8f5-3417c491314f": {
+    "first_seen": "2026-12-13",
+    "name": "Retirement Plus Account",
+    "unlisted_since": null
+   },
+   "ba32620e-c1d1-4e90-ad0d-ec03d4d06a85": {
+    "first_seen": "2026-12-13",
+    "name": "U30 SUPER CHARGE Account",
+    "unlisted_since": null
+   },
+   "c7b52b14-0eef-490f-a6a7-07b3a4d3eea9": {
+    "first_seen": "2026-12-13",
+    "name": "Mortgage Offset Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "police-credit-union-ltd": {
+  "brand_id": "e9a1ff83-96c2-eb11-a823-000d3a884a20",
+  "name": "Police Credit Union Ltd",
+  "products": {
+   "Beans_Savings_Account": {
+    "first_seen": "2026-12-13",
+    "name": "Beans Savings Account",
+    "unlisted_since": null
+   },
+   "Better_Offset_Account": {
+    "first_seen": "2026-12-13",
+    "name": "Better Offset Account",
+    "unlisted_since": null
+   },
+   "Business_Savings_Account": {
+    "first_seen": "2026-12-13",
+    "name": "Business Savings Account",
+    "unlisted_since": null
+   },
+   "Focus_Saver_Account": {
+    "first_seen": "2026-12-13",
+    "name": "Focus Saver Account",
+    "unlisted_since": null
+   },
+   "Master_Club_Account": {
+    "first_seen": "2026-12-13",
+    "name": "Master Club Account",
+    "unlisted_since": null
+   },
+   "Mortgage_Offset": {
+    "first_seen": "2026-12-13",
+    "name": "Mortgage Offset Account",
+    "unlisted_since": null
+   },
+   "My_Limit_Prepaid_Visa": {
+    "first_seen": "2026-12-13",
+    "name": "My Limit Prepaid Visa Account",
+    "unlisted_since": null
+   },
+   "Rural_On-Call_Savings_Account": {
+    "first_seen": "2026-12-13",
+    "name": "Rural On-Call Savings Account",
+    "unlisted_since": null
+   },
+   "Super_MyWay_Account": {
+    "first_seen": "2026-12-13",
+    "name": "Super MyWay Account",
+    "unlisted_since": null
+   },
+   "iSavings_Account": {
+    "first_seen": "2026-12-13",
+    "name": "iSavings Account",
+    "unlisted_since": null
+   },
+   "redi_Access_Account": {
+    "first_seen": "2026-12-13",
+    "name": "Redi Access Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "qantas-money-basic-offset-home-loans": {
+  "brand_id": "c1d2e9be-61c0-f011-aa43-00224814aa8a",
+  "name": "Qantas Money Basic/Offset Home Loans",
+  "products": {
+   "2ebd955a-4170-4d10-89a3-9467e97457d0": {
+    "first_seen": "2026-12-13",
+    "name": "Qantas Money Offset Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "qantas-money-credit-cards": {
+  "brand_id": "640ec6df-38bc-eb11-a823-000d3a884a20",
+  "name": "Qantas Money Credit Cards",
+  "products": {}
+ },
+ "qbank": {
+  "brand_id": "2830e32a-4edd-eb11-a824-000d3a884a20",
+  "name": "QBANK",
+  "products": {}
+ },
+ "qudos-bank": {
+  "brand_id": "ac4892a0-44ad-eb11-a822-000d3a884a20",
+  "name": "Qudos Bank",
+  "products": {
+   "0163af4a-b66d-4b8f-9742-5c6a8a844f55": {
+    "first_seen": "2026-12-13",
+    "name": "Qsaver",
+    "unlisted_since": null
+   },
+   "3f147739-6090-4a17-9690-05284e62a820": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver",
+    "unlisted_since": null
+   },
+   "9fd443e8-0e52-466c-af81-3cdbe2c6030a": {
+    "first_seen": "2026-12-13",
+    "name": "General Savings Account",
+    "unlisted_since": null
+   },
+   "a2261eee-2403-47b8-ad65-09f6f81d03a0": {
+    "first_seen": "2026-12-13",
+    "name": "DIY Super",
+    "unlisted_since": null
+   },
+   "d1b7df1e-f639-4fbd-872b-6d76ce0b39a9": {
+    "first_seen": "2026-12-13",
+    "name": "Qantas Points Saver",
+    "unlisted_since": null
+   },
+   "d702289f-02a7-4d4a-a781-5bab566c0721": {
+    "first_seen": "2026-12-13",
+    "name": "Cash Management Account",
+    "unlisted_since": null
+   },
+   "e161e7d5-cb52-4481-b4b8-9b31724bfd4c": {
+    "first_seen": "2026-12-13",
+    "name": "Retirement Savings Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "queensland-country-bank": {
+  "brand_id": "7179a2ee-f6a2-eb11-a822-000d3a884a20",
+  "name": "Queensland Country Bank",
+  "products": {
+   "1": {
+    "first_seen": "2026-12-13",
+    "name": "All Access",
+    "unlisted_since": null
+   },
+   "10": {
+    "first_seen": "2026-12-13",
+    "name": "Future Start Savings",
+    "unlisted_since": null
+   },
+   "11": {
+    "first_seen": "2026-12-13",
+    "name": "Star Saver",
+    "unlisted_since": null
+   },
+   "2": {
+    "first_seen": "2026-12-13",
+    "name": "Learners & Earners All Access",
+    "unlisted_since": null
+   },
+   "21": {
+    "first_seen": "2026-12-13",
+    "name": "Business Platinum",
+    "unlisted_since": null
+   },
+   "22": {
+    "first_seen": "2026-12-13",
+    "name": "Business Basic",
+    "unlisted_since": null
+   },
+   "23": {
+    "first_seen": "2026-12-13",
+    "name": "Business Online Saver",
+    "unlisted_since": null
+   },
+   "24": {
+    "first_seen": "2026-12-13",
+    "name": "SmartBudget",
+    "unlisted_since": null
+   },
+   "4": {
+    "first_seen": "2026-12-13",
+    "name": "Pension Plus",
+    "unlisted_since": null
+   },
+   "5": {
+    "first_seen": "2026-12-13",
+    "name": "Mortgage Offset",
+    "unlisted_since": null
+   },
+   "6": {
+    "first_seen": "2026-12-13",
+    "name": "Online Saver",
+    "unlisted_since": null
+   },
+   "7": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver",
+    "unlisted_since": null
+   },
+   "8": {
+    "first_seen": "2026-12-13",
+    "name": "Christmas Club",
+    "unlisted_since": null
+   },
+   "9": {
+    "first_seen": "2026-12-13",
+    "name": "Student Money Saver",
+    "unlisted_since": null
+   }
+  }
+ },
+ "rabobank": {
+  "brand_id": "3312bd10-ba3d-eb11-a835-000d3a8842e1",
+  "name": "Rabobank",
+  "products": {
+   "1959ca34-15f6-4937-996b-3f8434129d04": {
+    "first_seen": "2026-12-13",
+    "name": "Cash Management Account",
+    "unlisted_since": null
+   },
+   "23097124-f4ca-4036-81f3-3f11bd2e29ba": {
+    "first_seen": "2026-12-13",
+    "name": "PremiumSaver (SMSF)",
+    "unlisted_since": null
+   },
+   "3c32089f-10ca-4654-a985-874d12ff1e0d": {
+    "first_seen": "2026-12-13",
+    "name": "PurposeSaver (Business)",
+    "unlisted_since": null
+   },
+   "3d5836c9-9fd8-4489-8c1c-2c64fbd0032b": {
+    "first_seen": "2026-12-13",
+    "name": "PurposeSaver (Trust)",
+    "unlisted_since": null
+   },
+   "4d469d2c-520e-49dd-89bb-0613458c4376": {
+    "first_seen": "2026-12-13",
+    "name": "High Interest Savings Account (Business)",
+    "unlisted_since": null
+   },
+   "5715ac80-c738-4b37-9ad1-3735853107aa": {
+    "first_seen": "2026-12-13",
+    "name": "High Interest Savings Account (Trust)",
+    "unlisted_since": null
+   },
+   "7b954ca5-c93d-448f-82a3-d8f1efb5141a": {
+    "first_seen": "2026-12-13",
+    "name": "PremiumSaver (Business)",
+    "unlisted_since": null
+   },
+   "7d432ded-374d-4c05-98c4-66da8f64aa8c": {
+    "first_seen": "2026-12-13",
+    "name": "High Interest Savings Account (SMSF)",
+    "unlisted_since": null
+   },
+   "87b11783-3b63-4f59-825e-7d0ecf58c763": {
+    "first_seen": "2026-12-13",
+    "name": "PurposeSaver",
+    "unlisted_since": null
+   },
+   "9ea0c26a-dcd4-42f9-9084-013676d8e6c3": {
+    "first_seen": "2026-12-13",
+    "name": "PurposeSaver (SMSF)",
+    "unlisted_since": null
+   },
+   "a023c7eb-54cc-4919-9683-9d478d34ee3e": {
+    "first_seen": "2026-12-13",
+    "name": "Call Deposit Account",
+    "unlisted_since": null
+   },
+   "a11d6810-6fe5-4d71-8014-d93244f78f53": {
+    "first_seen": "2026-12-13",
+    "name": "Rabobank Farm Management Deposit (Variable rate)",
+    "unlisted_since": null
+   },
+   "aa67b2fa-b8fd-4849-9307-f8de38c8ef1a": {
+    "first_seen": "2026-12-13",
+    "name": "PremiumSaver (Trust)",
+    "unlisted_since": null
+   },
+   "c84e2ce6-f927-4783-aa0d-84073bc090f7": {
+    "first_seen": "2026-12-13",
+    "name": "High Interest Savings Account",
+    "unlisted_since": null
+   },
+   "f5079e11-c89f-43bf-bd15-91df6602699d": {
+    "first_seen": "2026-12-13",
+    "name": "PremiumSaver",
+    "unlisted_since": null
+   }
+  }
+ },
+ "regional-australia-bank": {
+  "brand_id": "264db1e2-8e1d-eb11-a834-000d3a8842e1",
+  "name": "Regional Australia Bank",
+  "products": {
+   "0a5b3d7e-dd00-4b7c-b557-91450356730a": {
+    "first_seen": "2026-12-13",
+    "name": "Freedom Retirement Account",
+    "unlisted_since": null
+   },
+   "2093f291-11bf-4890-9d21-463b567dc19e": {
+    "first_seen": "2026-12-13",
+    "name": "Internet Maximiser Account",
+    "unlisted_since": null
+   },
+   "26fbc357-1a90-433a-87ea-f968ec09da06": {
+    "first_seen": "2026-12-13",
+    "name": "Savings Booster Account",
+    "unlisted_since": null
+   },
+   "8fa9fb51-9f4d-4d3f-b586-f9b48c25287d": {
+    "first_seen": "2026-12-13",
+    "name": "Savings Account",
+    "unlisted_since": null
+   },
+   "df4527ec-e2cf-4c39-bf76-d3dc42c9f99e": {
+    "first_seen": "2026-12-13",
+    "name": "Community Partnership Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "revolut": {
+  "brand_id": "a890809f-ee12-ed11-a831-000d3a8830d6",
+  "name": "Revolut",
+  "products": {
+   "1c4b00ef-fc1c-4e72-a85a-3d2c20645492": {
+    "first_seen": "2026-12-13",
+    "name": "Revolut Business Multi-currency Wallet",
+    "unlisted_since": null
+   },
+   "4f5beba9-3e44-497e-b429-58e43b5d7476": {
+    "first_seen": "2026-12-13",
+    "name": "Revolut Kids & Teens Account",
+    "unlisted_since": null
+   },
+   "550e8400-e29b-41d4-a716-446655440000": {
+    "first_seen": "2026-12-13",
+    "name": "Revolut Personal Account",
+    "unlisted_since": null
+   },
+   "550e8400-e29b-41d4-a716-446655440001": {
+    "first_seen": "2026-12-13",
+    "name": "Revolut Personal Multi-Currency Wallet",
+    "unlisted_since": null
+   },
+   "550e8400-e29b-41d4-a716-446655440002": {
+    "first_seen": "2026-12-13",
+    "name": "Revolut Joint Account",
+    "unlisted_since": null
+   },
+   "550e8400-e29b-41d4-a716-446655440003": {
+    "first_seen": "2026-12-13",
+    "name": "Revolut Instant Access Savings",
+    "unlisted_since": null
+   },
+   "a24fca53-2350-4c43-8219-c2478e89201a": {
+    "first_seen": "2026-12-13",
+    "name": "Revolut Business Account",
+    "unlisted_since": null
+   },
+   "b3ad3f63-c3e5-4a92-ad48-e83edf32325e": {
+    "first_seen": "2026-12-13",
+    "name": "Revolut Kids & Teens Instant Access Savings",
+    "unlisted_since": null
+   },
+   "d1849c3e-419a-4251-90d8-c98a6f79e619": {
+    "first_seen": "2026-12-13",
+    "name": "Revolut Business Instant Access Savings",
+    "unlisted_since": null
+   }
+  }
+ },
+ "royal-automobile-club-of-queensland-racq": {
+  "brand_id": "ff5f02ce-3a42-416b-a686-6c2da48d0501",
+  "name": "Royal Automobile Club of Queensland (RACQ)",
+  "products": {}
+ },
+ "rsl-money": {
+  "brand_id": "5d5ecd1d-1d98-eb11-a821-000d3a884a20",
+  "name": "RSL Money",
+  "products": {
+   "4007302f-9762-4f5e-8054-5cb2116e0f37": {
+    "first_seen": "2026-12-13",
+    "name": "Sub Branch Account",
+    "unlisted_since": null
+   },
+   "53173a06-7fd8-4fc3-bdce-871dcd373830": {
+    "first_seen": "2026-12-13",
+    "name": "RSL Everyday Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "solo-by-myob": {
+  "brand_id": "bfd87b4e-cdf8-ef11-a4de-6045bd3f1cfc",
+  "name": "Solo by MYOB",
+  "products": {
+   "2a04147b-ef86-49be-9ba8-11ab6e3b2aa6": {
+    "first_seen": "2026-12-13",
+    "name": "Solo Money Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "southern-cross-credit-union": {
+  "brand_id": "bdb3f8fa-d791-eb11-a821-000d3a884a20",
+  "name": "Southern Cross Credit Union",
+  "products": {
+   "BUSINESS_PLUS": {
+    "first_seen": "2026-12-13",
+    "name": "BUSINESS PLUS",
+    "unlisted_since": null
+   },
+   "BUSINESS_STAR_SAVER": {
+    "first_seen": "2026-12-13",
+    "name": "BUSINESS STAR SAVER",
+    "unlisted_since": null
+   },
+   "EASY_ACCESS": {
+    "first_seen": "2026-12-13",
+    "name": "EASY ACCESS",
+    "unlisted_since": null
+   },
+   "EASY_ACCESS_50_PLUS": {
+    "first_seen": "2026-12-13",
+    "name": "EASY ACCESS 50+",
+    "unlisted_since": null
+   },
+   "LITTLE_STAR_SAVER": {
+    "first_seen": "2026-12-13",
+    "name": "LITTLE STAR SAVER",
+    "unlisted_since": null
+   },
+   "STAR_SAVER": {
+    "first_seen": "2026-12-13",
+    "name": "STAR SAVER",
+    "unlisted_since": null
+   },
+   "STAR_SAVER_CMA": {
+    "first_seen": "2026-12-13",
+    "name": "STAR SAVER CONTROLLED MONEY ACCOUNT (SOLICITORS ONLY)",
+    "unlisted_since": null
+   }
+  }
+ },
+ "st-george-bank": {
+  "brand_id": "31cc0d98-e3ae-eb11-a822-000d3a884a20",
+  "name": "St.George Bank",
+  "products": {
+   "STGFarmManagementDeposit": {
+    "first_seen": "2026-12-13",
+    "name": "Farm Management Deposit Account",
+    "unlisted_since": null
+   },
+   "STGForeignCurrencyAccount": {
+    "first_seen": "2026-12-13",
+    "name": "Foreign Currency Account",
+    "unlisted_since": null
+   },
+   "STGInvestmentCashAccounts": {
+    "first_seen": "2026-12-13",
+    "name": "Investment Cash Accounts",
+    "unlisted_since": null
+   },
+   "STGSavBusBusinessAccessSaver": {
+    "first_seen": "2026-12-13",
+    "name": "Business Access Saver",
+    "unlisted_since": null
+   },
+   "STGSavIncentiveSaver": {
+    "first_seen": "2026-12-13",
+    "name": "Incentive Saver",
+    "unlisted_since": null
+   },
+   "STGSavMaxiSaver": {
+    "first_seen": "2026-12-13",
+    "name": "Maxi Saver",
+    "unlisted_since": null
+   },
+   "STGTrBusBusinessChequeAccountPlus": {
+    "first_seen": "2026-12-13",
+    "name": "Business Cheque Account Plus",
+    "unlisted_since": null
+   },
+   "STGTrBusFreedomBusinessAccount": {
+    "first_seen": "2026-12-13",
+    "name": "Freedom Business Account",
+    "unlisted_since": null
+   },
+   "STGTrBusSocietyChequeAccount": {
+    "first_seen": "2026-12-13",
+    "name": "Society Cheque Account",
+    "unlisted_since": null
+   },
+   "STGTrBusStatutoryTrustAccount": {
+    "first_seen": "2026-12-13",
+    "name": "Statutory Trust Account",
+    "unlisted_since": null
+   },
+   "STGTrCompleteFreedom": {
+    "first_seen": "2026-12-13",
+    "name": "Complete Freedom Account",
+    "unlisted_since": null
+   },
+   "STGTrConcession": {
+    "first_seen": "2026-12-13",
+    "name": "Concession Account",
+    "unlisted_since": null
+   },
+   "STGTrRetirementAccess": {
+    "first_seen": "2026-12-13",
+    "name": "Retirement Access Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "summerland-bank": {
+  "brand_id": "fa919a73-7ba1-eb11-a821-000d3a884a20",
+  "name": "Summerland Bank",
+  "products": {
+   "1": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday",
+    "unlisted_since": null
+   },
+   "10": {
+    "first_seen": "2026-12-13",
+    "name": "Community First",
+    "unlisted_since": null
+   },
+   "11": {
+    "first_seen": "2026-12-13",
+    "name": "Home Loan Offset",
+    "unlisted_since": null
+   },
+   "12": {
+    "first_seen": "2026-12-13",
+    "name": "Supersaver",
+    "unlisted_since": null
+   },
+   "13": {
+    "first_seen": "2026-12-13",
+    "name": "Money Sense",
+    "unlisted_since": null
+   },
+   "2": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver",
+    "unlisted_since": null
+   },
+   "3": {
+    "first_seen": "2026-12-13",
+    "name": "iSave Online",
+    "unlisted_since": null
+   },
+   "8": {
+    "first_seen": "2026-12-13",
+    "name": "Gold Class",
+    "unlisted_since": null
+   },
+   "87": {
+    "first_seen": "2026-12-13",
+    "name": "Community Partnership Account",
+    "unlisted_since": null
+   },
+   "9": {
+    "first_seen": "2026-12-13",
+    "name": "Business Plus",
+    "unlisted_since": null
+   }
+  }
+ },
+ "suncorp-bank": {
+  "brand_id": "1e13f188-0591-eb11-a821-000d3a884a20",
+  "name": "Suncorp Bank",
+  "products": {
+   "BPA": {
+    "first_seen": "2026-12-13",
+    "name": "Business Premium Account",
+    "unlisted_since": null
+   },
+   "BSA": {
+    "first_seen": "2026-12-13",
+    "name": "Business Saver Account",
+    "unlisted_since": null
+   },
+   "EDO": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Options Account",
+    "unlisted_since": null
+   },
+   "ESS": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Essentials Account",
+    "unlisted_since": null
+   },
+   "FMDAatcall": {
+    "first_seen": "2026-12-13",
+    "name": "Farm Management Deposit Account",
+    "unlisted_since": null
+   },
+   "GS": {
+    "first_seen": "2026-12-13",
+    "name": "Growth Saver Account",
+    "unlisted_since": null
+   },
+   "KS": {
+    "first_seen": "2026-12-13",
+    "name": "Kids Savings",
+    "unlisted_since": null
+   }
+  }
+ },
+ "swsbank": {
+  "brand_id": "ffc015ae-7ebf-eb11-a823-000d3a884a20",
+  "name": "SWSbank",
+  "products": {
+   "S10_Offset": {
+    "first_seen": "2026-12-13",
+    "name": "Offset Account",
+    "unlisted_since": null
+   },
+   "S11_OS": {
+    "first_seen": "2026-12-13",
+    "name": "Online Saver",
+    "unlisted_since": null
+   },
+   "S1_GS": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Account",
+    "unlisted_since": null
+   },
+   "S2_Sav": {
+    "first_seen": "2026-12-13",
+    "name": "Card Free Account",
+    "unlisted_since": null
+   },
+   "S4_BSav": {
+    "first_seen": "2026-12-13",
+    "name": "Budget Account",
+    "unlisted_since": null
+   },
+   "S5_Xmas": {
+    "first_seen": "2026-12-13",
+    "name": "Christmas Club",
+    "unlisted_since": null
+   },
+   "S6_Teen": {
+    "first_seen": "2026-12-13",
+    "name": "Teenager Account",
+    "unlisted_since": null
+   },
+   "S7_7DN": {
+    "first_seen": "2026-12-13",
+    "name": "Goal Account",
+    "unlisted_since": null
+   },
+   "S8_SSav": {
+    "first_seen": "2026-12-13",
+    "name": "Junior Account",
+    "unlisted_since": null
+   },
+   "S9_SMF": {
+    "first_seen": "2026-12-13",
+    "name": "SMF Superannuation",
+    "unlisted_since": null
+   }
+  }
+ },
+ "teachers-mutual-bank": {
+  "brand_id": "480a35cd-4c7d-eb11-a820-000d3a884a20",
+  "name": "Teachers Mutual Bank",
+  "products": {
+   "031f8f9a-4e33-469e-b650-a54873bd3d44": {
+    "first_seen": "2026-12-13",
+    "name": "Pension Advantage account",
+    "unlisted_since": null
+   },
+   "3bf99dc9-cc11-4f47-97d4-2e7c787138ff": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Direct account",
+    "unlisted_since": null
+   },
+   "501d1af4-4a3a-4b5f-a90f-c5a0933fb4a5": {
+    "first_seen": "2026-12-13",
+    "name": "Starter Saver account",
+    "unlisted_since": null
+   },
+   "a56e102d-bffe-45c5-a31e-f389cb47d985": {
+    "first_seen": "2026-12-13",
+    "name": "Edvest Cash Management account",
+    "unlisted_since": null
+   },
+   "bf4d1da2-6c0c-11f0-ad11-325096b39f47": {
+    "first_seen": "2026-12-13",
+    "name": "MOMENTUM SAVER",
+    "unlisted_since": null
+   },
+   "fbb42c5d-4a77-4dc6-b1f9-7ec45e439493": {
+    "first_seen": "2026-12-13",
+    "name": "Essential Saver account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "the-capricornian": {
+  "brand_id": "d722e732-77bf-eb11-a823-000d3a884a20",
+  "name": "The Capricornian",
+  "products": {
+   "00f87bdf-368b-490a-9946-17dc66b5b4da": {
+    "first_seen": "2026-12-13",
+    "name": "Club Account",
+    "unlisted_since": null
+   },
+   "1222b87e-7ac7-47ea-8fac-5ae0141b9717": {
+    "first_seen": "2026-12-13",
+    "name": "Business Access Account",
+    "unlisted_since": null
+   },
+   "33563233-c746-4110-b19e-2dbe984248fd": {
+    "first_seen": "2026-12-13",
+    "name": "iSaver",
+    "unlisted_since": null
+   },
+   "49c287aa-289c-4919-bdff-3118ad616179": {
+    "first_seen": "2026-12-13",
+    "name": "Personal Access Account",
+    "unlisted_since": null
+   },
+   "56e90b70-9407-4dfe-ada8-d3396fa01c2a": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Saver Account",
+    "unlisted_since": null
+   },
+   "57f2a9d4-5498-490f-82ea-61dff8720cS3": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver Account",
+    "unlisted_since": null
+   },
+   "8921bfda-33cd-4dbc-867d-54405ca11e1f": {
+    "first_seen": "2026-12-13",
+    "name": "Pension Access Account",
+    "unlisted_since": null
+   },
+   "9c393395-f87c-4268-84a4-06a91b34b47c": {
+    "first_seen": "2026-12-13",
+    "name": "Student Access Account",
+    "unlisted_since": null
+   },
+   "b8cd6f23-27b7-4840-ab9d-2f8bfeda0b4f": {
+    "first_seen": "2026-12-13",
+    "name": "Youth Access Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "the-mac": {
+  "brand_id": "1f412aa8-24c8-eb11-a823-000d3a884a20",
+  "name": "The Mac",
+  "products": {
+   "S15_FREEDOMYEARS": {
+    "first_seen": "2026-12-13",
+    "name": "FREEDOM YEARS",
+    "unlisted_since": null
+   },
+   "S16_MINIMAC": {
+    "first_seen": "2026-12-13",
+    "name": "MINI MAC BONUS SAVER",
+    "unlisted_since": null
+   },
+   "S17_YOUTHSAVER": {
+    "first_seen": "2026-12-13",
+    "name": "YOUTH SAVER ACCOUNT",
+    "unlisted_since": null
+   },
+   "S1_SAVINGS": {
+    "first_seen": "2026-12-13",
+    "name": "SAVINGS 1",
+    "unlisted_since": null
+   },
+   "S2_SAVINGS": {
+    "first_seen": "2026-12-13",
+    "name": "SAVINGS 2",
+    "unlisted_since": null
+   },
+   "S3_SAVINGS": {
+    "first_seen": "2026-12-13",
+    "name": "SAVINGS 3",
+    "unlisted_since": null
+   },
+   "S44_CHRISTMASSAVER": {
+    "first_seen": "2026-12-13",
+    "name": "CHRISTMAS SAVER",
+    "unlisted_since": null
+   },
+   "S4_SAVINGS": {
+    "first_seen": "2026-12-13",
+    "name": "SAVINGS 4",
+    "unlisted_since": null
+   },
+   "S5-SAVINGS": {
+    "first_seen": "2026-12-13",
+    "name": "SAVINGS 5",
+    "unlisted_since": null
+   },
+   "S50_ESAVER": {
+    "first_seen": "2026-12-13",
+    "name": "eSaver",
+    "unlisted_since": null
+   },
+   "S6_SAVINGS": {
+    "first_seen": "2026-12-13",
+    "name": "SAVINGS 6",
+    "unlisted_since": null
+   },
+   "S7_SAVINGS": {
+    "first_seen": "2026-12-13",
+    "name": "SAVINGS 7",
+    "unlisted_since": null
+   },
+   "S8_SAVINGS": {
+    "first_seen": "2026-12-13",
+    "name": "SAVINGS 8",
+    "unlisted_since": null
+   }
+  }
+ },
+ "thriday": {
+  "brand_id": "216813c9-21c6-ec11-a82e-000d3a8830d6",
+  "name": "Thriday",
+  "products": {}
+ },
+ "tiimely-home": {
+  "brand_id": "e9d78634-25aa-f011-9437-002248187b9e",
+  "name": "Tiimely Home",
+  "products": {
+   "85eb634c-eb02-4e68-8ffd-8bed5c211feb": {
+    "first_seen": "2026-12-13",
+    "name": "Tiimely home Offset Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "tmcu": {
+  "brand_id": "75a52ce6-120a-ec11-a826-000d3a884a20",
+  "name": "TMCU",
+  "products": {
+   "CHRISTMAS_CLUB_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "CHRISTMAS CLUB ACCOUNT",
+    "unlisted_since": null
+   },
+   "KIDS_SAVER_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "KIDS SAVER ACCOUNT",
+    "unlisted_since": null
+   },
+   "MULTI-ACCESS_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "MULTI-ACCESS ACCOUNT",
+    "unlisted_since": null
+   },
+   "OFFSET_SAVINGS_L56": {
+    "first_seen": "2026-12-13",
+    "name": "OFFSET SAVINGS - L56",
+    "unlisted_since": null
+   },
+   "OFFSET_SAVINGS_L62": {
+    "first_seen": "2026-12-13",
+    "name": "OFFSET SAVINGS - L62",
+    "unlisted_since": null
+   },
+   "OFFSET_SAVINGS_L68": {
+    "first_seen": "2026-12-13",
+    "name": "OFFSET SAVINGS - L68",
+    "unlisted_since": null
+   },
+   "OFFSET_SAVINGS_L79": {
+    "first_seen": "2026-12-13",
+    "name": "OFFSET SAVINGS - L79",
+    "unlisted_since": null
+   },
+   "S50_BUSINESS_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "BUSINESS ACCOUNT",
+    "unlisted_since": null
+   },
+   "S7_REDIFUND_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "REDIFUND ACCOUNT",
+    "unlisted_since": null
+   },
+   "S8_PREMIUM_SAVERS_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "PREMIUM SAVERS ACCOUNT",
+    "unlisted_since": null
+   }
+  }
+ },
+ "traditional-credit-union": {
+  "brand_id": "cae1ccc1-f2de-4b61-85b6-0320c180e009",
+  "name": "Traditional Credit Union",
+  "products": {
+   "TCU001": {
+    "first_seen": "2026-12-13",
+    "name": "S1 Everyday Account",
+    "unlisted_since": null
+   },
+   "TCU002": {
+    "first_seen": "2026-12-13",
+    "name": "S2 Budget Account",
+    "unlisted_since": null
+   },
+   "TCU0024": {
+    "first_seen": "2026-12-13",
+    "name": "S24 Business Transaction Account",
+    "unlisted_since": null
+   },
+   "TCU0028": {
+    "first_seen": "2026-12-13",
+    "name": "S28 Benevolent Account",
+    "unlisted_since": null
+   },
+   "TCU003": {
+    "first_seen": "2026-12-13",
+    "name": "S3 Christmas Club Account",
+    "unlisted_since": null
+   },
+   "TCU004": {
+    "first_seen": "2026-12-13",
+    "name": "S4 Family/Clan/Group Account",
+    "unlisted_since": null
+   },
+   "TCU006": {
+    "first_seen": "2026-12-13",
+    "name": "S6 Student Account",
+    "unlisted_since": null
+   },
+   "TCU009": {
+    "first_seen": "2026-12-13",
+    "name": "S9 Child account",
+    "unlisted_since": null
+   },
+   "TCU010": {
+    "first_seen": "2026-12-13",
+    "name": "S10 Online Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "tyro-banking": {
+  "brand_id": "3195340a-fe50-f011-95f3-00224818bd24",
+  "name": "Tyro Banking",
+  "products": {
+   "ffe0b8fd-f9ce-48eb-93c9-c6fe23195ffa": {
+    "first_seen": "2026-12-13",
+    "name": "Tyro Transaction Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "tyro-payments": {
+  "brand_id": "0bd792ee-49b4-eb11-a822-000d3a884a20",
+  "name": "Tyro Payments",
+  "products": {
+   "93efba95-f852-4455-a965-807c0de3812c": {
+    "first_seen": "2026-12-13",
+    "name": "Tyro Bank Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "ubank": {
+  "brand_id": "307dbf74-8bbe-eb11-a823-000d3a884a20",
+  "name": "Ubank",
+  "products": {
+   "1": {
+    "first_seen": "2026-12-13",
+    "name": "Save account",
+    "unlisted_since": null
+   },
+   "14": {
+    "first_seen": "2026-12-13",
+    "name": "Bills account",
+    "unlisted_since": null
+   },
+   "2": {
+    "first_seen": "2026-12-13",
+    "name": "Spend account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "unibank": {
+  "brand_id": "8ac1db25-30b1-eb11-a822-000d3a884a20",
+  "name": "UniBank",
+  "products": {
+   "4380bf0d-5531-4497-b1ea-3e5344c6a3f5": {
+    "first_seen": "2026-12-13",
+    "name": "Pension Advantage account",
+    "unlisted_since": null
+   },
+   "7309a297-db38-4ffe-833e-2cc07032988d": {
+    "first_seen": "2026-12-13",
+    "name": "Essential Saver account",
+    "unlisted_since": null
+   },
+   "766e55b7-3942-4df2-a472-f882552543be": {
+    "first_seen": "2026-12-13",
+    "name": "Edvest Cash Management account",
+    "unlisted_since": null
+   },
+   "8ec0c776-eec2-4dea-8fa3-64602cf50fa3": {
+    "first_seen": "2026-12-13",
+    "name": "Starter Saver account",
+    "unlisted_since": null
+   },
+   "c095041f-2d72-40c4-9cea-94183d0721bd": {
+    "first_seen": "2026-12-13",
+    "name": "Everyday Direct account",
+    "unlisted_since": null
+   },
+   "c2901370-6c0c-11f0-85f0-325096b39f47": {
+    "first_seen": "2026-12-13",
+    "name": "MOMENTUM SAVER",
+    "unlisted_since": null
+   }
+  }
+ },
+ "unity-bank": {
+  "brand_id": "bf7df75a-52bf-eb11-a823-000d3a884a20",
+  "name": "Unity Bank",
+  "products": {
+   "S12_PENSIONER_PLUS_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "Pensioner Plus Account",
+    "unlisted_since": null
+   },
+   "S13_BONUS_SAVER_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver Account",
+    "unlisted_since": null
+   },
+   "S1_ACCESS_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "Access Account",
+    "unlisted_since": null
+   },
+   "S23_MOMENTUM_OFFSET": {
+    "first_seen": "2026-12-13",
+    "name": "Momentum Mortgage Offset Account",
+    "unlisted_since": null
+   },
+   "S25_FIRST_HOME_LOAN_OFFSET": {
+    "first_seen": "2026-12-13",
+    "name": "First Home Loan Offset (HGS) - Mortgage Offset",
+    "unlisted_since": null
+   },
+   "S33_CHOICE_MORTGAGE_OFFSET": {
+    "first_seen": "2026-12-13",
+    "name": "Choice Mortgage Offset Account",
+    "unlisted_since": null
+   },
+   "S34_ADVANTAGE_MORTGAGE_OFFSET": {
+    "first_seen": "2026-12-13",
+    "name": "Advantage Mortgage Offset",
+    "unlisted_since": null
+   },
+   "S35_ESSENTIAL_WORKER_OFFSET": {
+    "first_seen": "2026-12-13",
+    "name": "Essential Worker Home Loan Offset Account",
+    "unlisted_since": null
+   },
+   "S37_VIC_HOMEBUYER_MORTGAGE_OFFSET": {
+    "first_seen": "2026-12-13",
+    "name": "VIC Homebuyer Offset",
+    "unlisted_since": null
+   },
+   "S3_MONEYMAX": {
+    "first_seen": "2026-12-13",
+    "name": "MoneyMAX",
+    "unlisted_since": null
+   },
+   "S4_CHRISTMAS_SAVER_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "Christmas Saver Account",
+    "unlisted_since": null
+   },
+   "S82_BUSIACCESS_SAVINGS_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "BusiAccess",
+    "unlisted_since": null
+   },
+   "S87_SMSF_ACCOUNT": {
+    "first_seen": "2026-12-13",
+    "name": "Self-Managed Superfund Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "unloan": {
+  "brand_id": "fcfec791-391b-ec11-a827-000d3a884a20",
+  "name": "Unloan",
+  "products": {}
+ },
+ "up": {
+  "brand_id": "bf1c01af-789d-eb11-a821-000d3a884a20",
+  "name": "Up",
+  "products": {
+   "up-essentials": {
+    "first_seen": "2026-12-13",
+    "name": "Up Essentials Saver",
+    "unlisted_since": null
+   },
+   "up-everyday": {
+    "first_seen": "2026-12-13",
+    "name": "Up Everyday Account",
+    "unlisted_since": null
+   },
+   "up-saver": {
+    "first_seen": "2026-12-13",
+    "name": "Up Saver",
+    "unlisted_since": null
+   }
+  }
+ },
+ "virgin-money": {
+  "brand_id": "5f4a4ddc-670f-ec11-a826-000d3a884a20",
+  "name": "Virgin Money",
+  "products": {
+   "36906e88-5c03-ee11-8f6e-00224814d330": {
+    "first_seen": "2026-12-13",
+    "name": "Virgin Money Boost Saver",
+    "unlisted_since": null
+   },
+   "cf176288-5c03-ee11-8f6e-00224814dce7": {
+    "first_seen": "2026-12-13",
+    "name": "Virgin Money Go Account",
+    "unlisted_since": null
+   },
+   "d4176288-5c03-ee11-8f6e-00224814dce7": {
+    "first_seen": "2026-12-13",
+    "name": "Virgin Money Grow Saver",
+    "unlisted_since": null
+   },
+   "d9176288-5c03-ee11-8f6e-00224814dce7": {
+    "first_seen": "2026-12-13",
+    "name": "Home Loan Companion Account",
+    "unlisted_since": null
+   }
+  }
+ },
+ "westpac": {
+  "brand_id": "ffe2945b-e094-ea11-a831-000d3a8842e1",
+  "name": "Westpac",
+  "products": {
+   "SavBump": {
+    "first_seen": "2026-12-13",
+    "name": "Bump Savings",
+    "unlisted_since": null
+   },
+   "SavBusCashRes": {
+    "first_seen": "2026-12-13",
+    "name": "Business Cash Reserve Savings",
+    "unlisted_since": null
+   },
+   "SavComSolCashRes": {
+    "first_seen": "2026-12-13",
+    "name": "Community Solutions Cash Reserve",
+    "unlisted_since": null
+   },
+   "SavESaver": {
+    "first_seen": "2026-12-13",
+    "name": "Westpac eSaver",
+    "unlisted_since": null
+   },
+   "SavLife": {
+    "first_seen": "2026-12-13",
+    "name": "Westpac Life",
+    "unlisted_since": null
+   },
+   "TrBusOne": {
+    "first_seen": "2026-12-13",
+    "name": "Business One",
+    "unlisted_since": null
+   },
+   "TrBusOneNegotiatorPlan": {
+    "first_seen": "2026-12-13",
+    "name": "Business One - Negotiator Plan",
+    "unlisted_since": null
+   },
+   "TrBusOnePlus": {
+    "first_seen": "2026-12-13",
+    "name": "Business One - Plus",
+    "unlisted_since": null
+   },
+   "TrBusPremiumCashReserve": {
+    "first_seen": "2026-12-13",
+    "name": "Business Premium Cash Reserve",
+    "unlisted_since": null
+   },
+   "TrChoice": {
+    "first_seen": "2026-12-13",
+    "name": "Westpac Choice",
+    "unlisted_since": null
+   },
+   "TrChoice55": {
+    "first_seen": "2026-12-13",
+    "name": "Westpac 55+ and Retired",
+    "unlisted_since": null
+   },
+   "TrChoiceConcession": {
+    "first_seen": "2026-12-13",
+    "name": "Westpac Choice for concession holders",
+    "unlisted_since": null
+   },
+   "TrChoiceMigrant": {
+    "first_seen": "2026-12-13",
+    "name": "Westpac Choice for migrants",
+    "unlisted_since": null
+   },
+   "TrChoiceStudent": {
+    "first_seen": "2026-12-13",
+    "name": "Bank account with debit card for Students and young adults",
+    "unlisted_since": null
+   },
+   "TrChoiceYouth": {
+    "first_seen": "2026-12-13",
+    "name": "Youth Bank Account and Debit Card",
+    "unlisted_since": null
+   },
+   "TrComSolOne": {
+    "first_seen": "2026-12-13",
+    "name": "Community Solutions One",
+    "unlisted_since": null
+   },
+   "WestpacCashInvestmentAcc": {
+    "first_seen": "2026-12-13",
+    "name": "Cash Investment Account",
+    "unlisted_since": null
+   },
+   "WestpacNoticeSaver": {
+    "first_seen": "2026-12-13",
+    "name": "Westpac Notice Saver 31, 60 & 90 days",
+    "unlisted_since": null
+   }
+  }
+ },
+ "woolworths-team-bank": {
+  "brand_id": "27562b79-f6c8-eb11-a823-000d3a884a20",
+  "name": "Woolworths Team Bank",
+  "products": {
+   "S1": {
+    "first_seen": "2026-12-13",
+    "name": "ACCESS ACCOUNT",
+    "unlisted_since": null
+   },
+   "S10": {
+    "first_seen": "2026-12-13",
+    "name": "NETPLUS",
+    "unlisted_since": null
+   },
+   "S2": {
+    "first_seen": "2026-12-13",
+    "name": "CHRISTMAS",
+    "unlisted_since": null
+   },
+   "S26": {
+    "first_seen": "2026-12-13",
+    "name": "Bonus Saver Account",
+    "unlisted_since": null
+   },
+   "S3": {
+    "first_seen": "2026-12-13",
+    "name": "BUDGET",
+    "unlisted_since": null
+   }
+  }
+ }
+}

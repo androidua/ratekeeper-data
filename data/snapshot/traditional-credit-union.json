@@ -1,0 +1,462 @@
+{
+ "bank_name": "Traditional Credit Union",
+ "normaliser_version": 1,
+ "products": {
+  "TCU001": {
+   "bank_id": "traditional-credit-union",
+   "bank_name": "Traditional Credit Union",
+   "bank_page": "https://tcu.com.au/personal-banking-2/",
+   "bank_terms_page": "https://tcu.com.au/wp-content/uploads/2025/10/Account-Access-Facility-Conditions-of-Use-PB-Accounts-v23-011125.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "999.99",
+     "method": "PER_TIER",
+     "min": "1",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "0",
+     "method": "PER_TIER",
+     "min": "1000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "TCU",
+   "cdr_product_id": "TCU001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "0ea1310fc311b28c",
+   "customer_type": "personal",
+   "effective_from": "2023-03-01T00:00:00.000+11:00",
+   "effective_to": "2027-10-31T00:00:00.000+11:00",
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "traditional-credit-union/TCU001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S1 Everyday Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://prd.tcu.com.au/cds-au/v1/banking/products/TCU001",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "TCU002": {
+   "bank_id": "traditional-credit-union",
+   "bank_name": "Traditional Credit Union",
+   "bank_page": "https://tcu.com.au/personal-banking-2/",
+   "bank_terms_page": "https://tcu.com.au/wp-content/uploads/2025/10/Account-Access-Facility-Conditions-of-Use-PB-Accounts-v23-011125.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "999.99",
+     "method": "PER_TIER",
+     "min": "1",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "0",
+     "method": "PER_TIER",
+     "min": "1000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "TCU",
+   "cdr_product_id": "TCU002",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "4ed65a6cbb802a8b",
+   "customer_type": "personal",
+   "effective_from": "2023-03-01T00:00:00.000+11:00",
+   "effective_to": "2027-10-31T00:00:00.000+11:00",
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "traditional-credit-union/TCU002",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S2 Budget Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://prd.tcu.com.au/cds-au/v1/banking/products/TCU002",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "TCU0024": {
+   "bank_id": "traditional-credit-union",
+   "bank_name": "Traditional Credit Union",
+   "bank_page": "https://tcu.com.au/business-banking-2/",
+   "bank_terms_page": "https://tcu.com.au/wp-content/uploads/2026/05/Account-Information-and-Access-V24-1703.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "1",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.01",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "0",
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "TCU",
+   "cdr_product_id": "TCU0024",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "c05dea8f45051169",
+   "customer_type": "business",
+   "effective_from": "2026-05-14T00:00:00.000+10:00",
+   "effective_to": "2028-05-14T00:00:00.000+10:00",
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "traditional-credit-union/TCU0024",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S24 Business Transaction Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://prd.tcu.com.au/cds-au/v1/banking/products/TCU0024",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "TCU0028": {
+   "bank_id": "traditional-credit-union",
+   "bank_name": "Traditional Credit Union",
+   "bank_page": "https://tcu.com.au/business-banking-2/",
+   "bank_terms_page": "https://tcu.com.au/wp-content/uploads/2025/10/Account-Access-Facility-Conditions-of-Use-PB-Accounts-v23-011125.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "1",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.01",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "0",
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "TCU",
+   "cdr_product_id": "TCU0028",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "ce9915215e226ca0",
+   "customer_type": "personal",
+   "effective_from": "2023-03-01T00:00:00.000+11:00",
+   "effective_to": "2027-10-31T00:00:00.000+11:00",
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "traditional-credit-union/TCU0028",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S28 Benevolent Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://prd.tcu.com.au/cds-au/v1/banking/products/TCU0028",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "TCU003": {
+   "bank_id": "traditional-credit-union",
+   "bank_name": "Traditional Credit Union",
+   "bank_page": "https://tcu.com.au/personal-banking-2/",
+   "bank_terms_page": "https://tcu.com.au/wp-content/uploads/2025/10/Account-Access-Facility-Conditions-of-Use-PB-Accounts-v23-011125.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "1",
+     "rate": "0.01",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "0",
+     "method": "WHOLE_BALANCE",
+     "min": "1000",
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "TCU",
+   "cdr_product_id": "TCU003",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "1fc180c1882703b0",
+   "customer_type": "business",
+   "effective_from": "2023-03-01T00:00:00.000+11:00",
+   "effective_to": "2027-10-31T00:00:00.000+11:00",
+   "headline": {
+    "base_rate": "0.01",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "traditional-credit-union/TCU003",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S3 Christmas Club Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://prd.tcu.com.au/cds-au/v1/banking/products/TCU003",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "TCU004": {
+   "bank_id": "traditional-credit-union",
+   "bank_name": "Traditional Credit Union",
+   "bank_page": "https://tcu.com.au/personal-banking-2/",
+   "bank_terms_page": "https://tcu.com.au/wp-content/uploads/2025/10/Account-Access-Facility-Conditions-of-Use-PB-Accounts-v23-011125.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "1",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "0",
+     "method": "WHOLE_BALANCE",
+     "min": "1000",
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "TCU",
+   "cdr_product_id": "TCU004",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "469dbb1cfed860ed",
+   "customer_type": "personal",
+   "effective_from": "2023-03-01T00:00:00.000+11:00",
+   "effective_to": "2027-10-31T00:00:00.000+11:00",
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "traditional-credit-union/TCU004",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S4 Family/Clan/Group Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://prd.tcu.com.au/cds-au/v1/banking/products/TCU004",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "TCU006": {
+   "bank_id": "traditional-credit-union",
+   "bank_name": "Traditional Credit Union",
+   "bank_page": "https://tcu.com.au/personal-banking-2/",
+   "bank_terms_page": "https://tcu.com.au/wp-content/uploads/2025/10/Account-Access-Facility-Conditions-of-Use-PB-Accounts-v23-011125.pdfhttps://tcu.com.au/wp-content/uploads/2020/07/Personal-Business-TC-Version-18-0107020.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "999.99",
+     "method": "PER_TIER",
+     "min": "1",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "0",
+     "method": "PER_TIER",
+     "min": "1000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "TCU",
+   "cdr_product_id": "TCU006",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "05443785e058ae7c",
+   "customer_type": "personal",
+   "effective_from": "2023-03-01T00:00:00.000+11:00",
+   "effective_to": "2027-10-31T00:00:00.000+11:00",
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "traditional-credit-union/TCU006",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 18,
+   "min_age": 13,
+   "name": "S6 Student Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://prd.tcu.com.au/cds-au/v1/banking/products/TCU006",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "TCU009": {
+   "bank_id": "traditional-credit-union",
+   "bank_name": "Traditional Credit Union",
+   "bank_page": "https://tcu.com.au/personal-banking-2/",
+   "bank_terms_page": "https://tcu.com.au/wp-content/uploads/2025/10/Account-Access-Facility-Conditions-of-Use-PB-Accounts-v23-011125.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "999.99",
+     "method": "PER_TIER",
+     "min": "1",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "0",
+     "method": "PER_TIER",
+     "min": "1000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "TCU",
+   "cdr_product_id": "TCU009",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "95d35cd4e13cff3b",
+   "customer_type": "personal",
+   "effective_from": "2023-03-01T00:00:00.000+11:00",
+   "effective_to": "2027-10-31T00:00:00.000+11:00",
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "traditional-credit-union/TCU009",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 12,
+   "min_age": null,
+   "name": "S9 Child account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://prd.tcu.com.au/cds-au/v1/banking/products/TCU009",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

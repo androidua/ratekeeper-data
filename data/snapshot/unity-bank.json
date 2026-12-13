@@ -1,0 +1,276 @@
+{
+ "bank_name": "Unity Bank",
+ "normaliser_version": 1,
+ "products": {
+  "S12_PENSIONER_PLUS_ACCOUNT": {
+   "bank_id": "unity-bank",
+   "bank_name": "Unity Bank",
+   "bank_page": "https://www.unity.bank/savings/savings-accounts/pensioner-plus-account/",
+   "bank_terms_page": "https://www.unity.bank/reusable-documents/disclosure-documents/account-and-access-facility-conditions-of-use/",
+   "base_rates": [
+    {
+     "bank_wording": "Tiered interest rates mean that the more money you contribute to the account, the higher rate of interest you can receive. Interest is calculated daily on the portion of the balance in each tier at the applicable interest rate and paid monthly. You can use this interest to grow your overall account balance or contribute towards your payments.",
+     "max": "48600",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Tiered interest rates mean that the more money you contribute to the account, the higher rate of interest you can receive. Interest is calculated daily on the portion of the balance in each tier at the applicable interest rate and paid monthly. You can use this interest to grow your overall account balance or contribute towards your payments.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "48600.01",
+     "rate": "0.0415",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "UNITY BANK",
+   "cdr_product_id": "S12_PENSIONER_PLUS_ACCOUNT",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "b2ff6c2a89c73bab",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0285",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "unity-bank/S12_PENSIONER_PLUS_ACCOUNT",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 55,
+   "name": "Pensioner Plus Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibank.unity.bank/OpenBanking/cds-au/v1/banking/products/S12_PENSIONER_PLUS_ACCOUNT",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S13_BONUS_SAVER_ACCOUNT": {
+   "bank_id": "unity-bank",
+   "bank_name": "Unity Bank",
+   "bank_page": "https://www.unity.bank/savings/savings-accounts/bonus-saver-account/",
+   "bank_terms_page": "https://www.unity.bank/reusable-documents/disclosure-documents/account-and-access-facility-conditions-of-use/",
+   "base_rates": [
+    {
+     "bank_wording": "All deposits made to the account receive interest on the balance together with a bonus interest, if these conditions are met: no withdrawals or transfers are made in the month, account not closed during the month and minimum $100 deposit each month by cash, cheque, payroll credit or direct credit.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Earn bonus interest on your savings if you deposit a minimum of $100 each month, make no withdrawals or transfers in the month, and do not close the account during the month."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-b1d02641",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "100"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.05",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "All deposits made to the account receive interest on the balance together with a bonus interest, if these conditions are met: no withdrawals or transfers are made in the month, account not closed during the month and minimum $100 deposit each month by cash, cheque, payroll credit or direct credit."
+     ]
+    }
+   ],
+   "brand_label": "UNITY BANK",
+   "cdr_product_id": "S13_BONUS_SAVER_ACCOUNT",
+   "checklist_status": "needs_override",
+   "content_hash": "6d3ac6b1b7618465",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.05",
+    "total_rate": "0.051",
+    "total_withheld_reason": null
+   },
+   "id": "unity-bank/S13_BONUS_SAVER_ACCOUNT",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bonus Saver Account",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://ibank.unity.bank/OpenBanking/cds-au/v1/banking/products/S13_BONUS_SAVER_ACCOUNT",
+   "terms_hash": "a8a52927100b9523"
+  },
+  "S3_MONEYMAX": {
+   "bank_id": "unity-bank",
+   "bank_name": "Unity Bank",
+   "bank_page": "https://www.unity.bank/savings/savings-accounts/moneymax-account/",
+   "bank_terms_page": "https://www.unity.bank/reusable-documents/disclosure-documents/account-and-access-facility-conditions-of-use/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated on your daily balance and paid each month, which adds to your overall account balance.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.05",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "UNITY BANK",
+   "cdr_product_id": "S3_MONEYMAX",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "1a6b508e8b859597",
+   "customer_type": "personal",
+   "effective_from": "2025-03-07T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.05",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "unity-bank/S3_MONEYMAX",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "MoneyMAX",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibank.unity.bank/OpenBanking/cds-au/v1/banking/products/S3_MONEYMAX",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S4_CHRISTMAS_SAVER_ACCOUNT": {
+   "bank_id": "unity-bank",
+   "bank_name": "Unity Bank",
+   "bank_page": "https://www.unity.bank/savings/savings-accounts/christmas-saver-account/",
+   "bank_terms_page": "https://www.unity.bank/reusable-documents/disclosure-documents/account-and-access-facility-conditions-of-use/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated on your daily balance and paid each month, which adds to your overall account balance.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0135",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "UNITY BANK",
+   "cdr_product_id": "S4_CHRISTMAS_SAVER_ACCOUNT",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "8f39c281b9720e8c",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0135",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "unity-bank/S4_CHRISTMAS_SAVER_ACCOUNT",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Christmas Saver Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibank.unity.bank/OpenBanking/cds-au/v1/banking/products/S4_CHRISTMAS_SAVER_ACCOUNT",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S87_SMSF_ACCOUNT": {
+   "bank_id": "unity-bank",
+   "bank_name": "Unity Bank",
+   "bank_page": "https://www.unity.bank/savings/savings-accounts/smsf-account/",
+   "bank_terms_page": "https://www.unity.bank/reusable-documents/disclosure-documents/account-and-access-facility-conditions-of-use/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated on your daily balance and paid each month, which adds to your overall account balance.",
+     "max": "99999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated on your daily balance and paid each month, which adds to your overall account balance.",
+     "max": "499999",
+     "method": "WHOLE_BALANCE",
+     "min": "99999.01",
+     "rate": "0.0495",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated on your daily balance and paid each month, which adds to your overall account balance.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "499999.01",
+     "rate": "0.052",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "UNITY BANK",
+   "cdr_product_id": "S87_SMSF_ACCOUNT",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "8045c3b146c6cbc5",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.035",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "unity-bank/S87_SMSF_ACCOUNT",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Self-Managed Superfund Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibank.unity.bank/OpenBanking/cds-au/v1/banking/products/S87_SMSF_ACCOUNT",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

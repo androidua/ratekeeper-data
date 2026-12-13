@@ -1,0 +1,1476 @@
+{
+ "bank_name": "CommBank",
+ "normaliser_version": 1,
+ "products": {
+  "07546f4ac1d4455d8dd2f3954d33ca68": {
+   "bank_id": "commbank",
+   "bank_name": "CommBank",
+   "bank_page": "https://www.commbank.com.au/business/bank-accounts/standard-business-cheque-account.html",
+   "bank_terms_page": "https://www.commbank.com.au/content/dam/commbank/business/pds/ADB2916.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "100000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CommBank",
+   "cdr_product_id": "07546f4ac1d4455d8dd2f3954d33ca68",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "35b2b89b25c98757",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commbank/07546f4ac1d4455d8dd2f3954d33ca68",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Standard Business Cheque Account - Interest Bearing Option",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.commbank.com.au/public/cds-au/v1/banking/products/07546f4ac1d4455d8dd2f3954d33ca68",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "71865ffd1ab249df9baa4b29c7751824": {
+   "bank_id": "commbank",
+   "bank_name": "CommBank",
+   "bank_page": null,
+   "bank_terms_page": "https://www.commbank.com.au/content/dam/commbank-assets/investing/docs/commsec-notice-investor-account-terms.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 2 days. Available for entities that are individual, Joint, Trust or Companies that do not meet the Financial Institution definition.",
+     "max": "1999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.042",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 2 days. Available for entities that are individual, Joint, Trust or Companies that do not meet the Financial Institution definition.",
+     "max": "1999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.042",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Call for the CommSec Notice Investor Account with a Notice period of 2 days. Available for entities that are individual, Joint, Trust or Companies that do not meet the Financial Institution definition.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 7 days. Available for entities that are individual, Joint, Trust or Companies that do not meet the Financial Institution definition.",
+     "max": "1999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0495",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 7 days. Available for entities that are individual, Joint, Trust or Companies that do not meet the Financial Institution definition.",
+     "max": "1999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0495",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Call for the CommSec Notice Investor Account with a Notice period of 7 days. Available for entities that are individual, Joint, Trust or Companies that do not meet the Financial Institution definition.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 2 days. Available for Financial Institutions that are in the business of operating and/or providing financial services for a third party.",
+     "max": "1999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.032",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 2 days. Available for Financial Institutions that are in the business of operating and/or providing financial services for a third party.",
+     "max": "1999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.032",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Call for the CommSec Notice Investor Account with a Notice period of 2 days. Available for Financial Institutions that are in the business of operating and/or providing financial services for a third party.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 7 days. Available for Financial Institutions that are in the business of operating and/or providing financial services for a third party.",
+     "max": "1999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0395",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 7 days. Available for Financial Institutions that are in the business of operating and/or providing financial services for a third party.",
+     "max": "1999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0395",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Call for the CommSec Notice Investor Account with a Notice period of 7 days. Available for Financial Institutions that are in the business of operating and/or providing financial services for a third party.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 2 days. Available for entities that are classified as a Self-Managed Superfund (SMSF) only.",
+     "max": "1999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 2 days. Available for entities that are classified as a Self-Managed Superfund (SMSF) only.",
+     "max": "1999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Call for the CommSec Notice Investor Account with a Notice period of 2 days. Available for entities that are classified as a Self-Managed Superfund (SMSF) only.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 7 days. Available for entities that are classified as a Self-Managed Superfund (SMSF) only.",
+     "max": "1999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0525",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 7 days. Available for entities that are classified as a Self-Managed Superfund (SMSF) only.",
+     "max": "1999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0525",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Call for the CommSec Notice Investor Account with a Notice period of 7 days. Available for entities that are classified as a Self-Managed Superfund (SMSF) only.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 2 days. Available for entities that are individual, Joint, Trust or Companies that do not meet the Financial Institution definition.",
+     "max": "9999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000000",
+     "rate": "0.042",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 2 days. Available for entities that are individual, Joint, Trust or Companies that do not meet the Financial Institution definition.",
+     "max": "9999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000000",
+     "rate": "0.042",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 7 days. Available for entities that are individual, Joint, Trust or Companies that do not meet the Financial Institution definition.",
+     "max": "9999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000000",
+     "rate": "0.0495",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 7 days. Available for entities that are individual, Joint, Trust or Companies that do not meet the Financial Institution definition.",
+     "max": "9999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000000",
+     "rate": "0.0495",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 2 days. Available for Financial Institutions that are in the business of operating and/or providing financial services for a third party.",
+     "max": "9999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000000",
+     "rate": "0.032",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 2 days. Available for Financial Institutions that are in the business of operating and/or providing financial services for a third party.",
+     "max": "9999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000000",
+     "rate": "0.032",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 7 days. Available for Financial Institutions that are in the business of operating and/or providing financial services for a third party.",
+     "max": "9999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000000",
+     "rate": "0.0395",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 7 days. Available for Financial Institutions that are in the business of operating and/or providing financial services for a third party.",
+     "max": "9999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000000",
+     "rate": "0.0395",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 2 days. Available for entities that are classified as a Self-Managed Superfund (SMSF) only.",
+     "max": "9999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000000",
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 2 days. Available for entities that are classified as a Self-Managed Superfund (SMSF) only.",
+     "max": "9999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000000",
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 7 days. Available for entities that are classified as a Self-Managed Superfund (SMSF) only.",
+     "max": "9999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000000",
+     "rate": "0.0525",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 7 days. Available for entities that are classified as a Self-Managed Superfund (SMSF) only.",
+     "max": "9999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000000",
+     "rate": "0.0525",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 2 days. Available for entities that are individual, Joint, Trust or Companies that do not meet the Financial Institution definition.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000000",
+     "rate": "0.041",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 2 days. Available for entities that are individual, Joint, Trust or Companies that do not meet the Financial Institution definition.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000000",
+     "rate": "0.041",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 7 days. Available for entities that are individual, Joint, Trust or Companies that do not meet the Financial Institution definition.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000000",
+     "rate": "0.0485",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 7 days. Available for entities that are individual, Joint, Trust or Companies that do not meet the Financial Institution definition.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000000",
+     "rate": "0.0485",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 2 days. Available for Financial Institutions that are in the business of operating and/or providing financial services for a third party.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000000",
+     "rate": "0.032",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 2 days. Available for Financial Institutions that are in the business of operating and/or providing financial services for a third party.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000000",
+     "rate": "0.032",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 7 days. Available for Financial Institutions that are in the business of operating and/or providing financial services for a third party.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000000",
+     "rate": "0.0395",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 7 days. Available for Financial Institutions that are in the business of operating and/or providing financial services for a third party.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000000",
+     "rate": "0.0395",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 2 days. Available for entities that are classified as a Self-Managed Superfund (SMSF) only.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000000",
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 2 days. Available for entities that are classified as a Self-Managed Superfund (SMSF) only.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000000",
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the CommSec Notice Investor Account with a Notice period of 7 days. Available for entities that are classified as a Self-Managed Superfund (SMSF) only.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000000",
+     "rate": "0.0525",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the CommSec Notice Investor Account with a Notice period of 7 days. Available for entities that are classified as a Self-Managed Superfund (SMSF) only.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000000",
+     "rate": "0.0525",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CommBank",
+   "cdr_product_id": "71865ffd1ab249df9baa4b29c7751824",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "98f2a72d2ea1cf95",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commbank/71865ffd1ab249df9baa4b29c7751824",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "CommSec Notice Investor",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.commbank.com.au/public/cds-au/v1/banking/products/71865ffd1ab249df9baa4b29c7751824",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "72f214498c7f47a98fe59b794e7c01ab": {
+   "bank_id": "commbank",
+   "bank_name": "CommBank",
+   "bank_page": "https://www.commbank.com.au/banking/goal-saver.html",
+   "bank_terms_page": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/SavingsInvestment_ADB2852.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "The standard variable rate applies if the bonus conditions are not met. The standard variable credit interest rate is paid on your entire account balance.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you have a higher account balance at the end of the month compared to the account balance at the start of the month (excluding interest and bank-initiated transactions).",
+       "cdr_type": "DEPOSIT_BALANCE_INCREASED",
+       "kind": "monthly",
+       "label": "Have a higher balance at the end of the month, not counting interest",
+       "source": "cdr",
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "unit": "AUD",
+       "value": "0.01"
+      },
+      {
+       "bank_wording": "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you make at least one deposit each calendar month into your account.",
+       "cdr_type": "MIN_DEPOSITS",
+       "kind": "monthly",
+       "label": "Make at least 1 deposit in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSITS",
+       "unit": "COUNT",
+       "value": "1"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-e54d7d3a",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "49999.99",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.054",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "249999.99",
+       "method": "WHOLE_BALANCE",
+       "min": "50000",
+       "rate": "0.054",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "999999.99",
+       "method": "WHOLE_BALANCE",
+       "min": "250000",
+       "rate": "0.054",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "1000000",
+       "rate": "0.054",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you: 1) Make at least one deposit each calendar month into your account; and 2) Have a higher account balance at the end of the month compared to the account balance at the start of the month (excluding interest and bank-initiated transactions). One variable bonus interest rate applies to your entire balance. The interest rate depends on how much you have in your account."
+     ]
+    }
+   ],
+   "brand_label": "CommBank",
+   "cdr_product_id": "72f214498c7f47a98fe59b794e7c01ab",
+   "checklist_status": "structured",
+   "content_hash": "ec1999144c3c9db5",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.054",
+    "total_rate": "0.055",
+    "total_withheld_reason": null
+   },
+   "id": "commbank/72f214498c7f47a98fe59b794e7c01ab",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "GoalSaver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.commbank.com.au/public/cds-au/v1/banking/products/72f214498c7f47a98fe59b794e7c01ab",
+   "terms_hash": "eb822ec83eb9bf07"
+  },
+  "7375f63775b4489a890655e25395e12d": {
+   "bank_id": "commbank",
+   "bank_name": "CommBank",
+   "bank_page": "https://www.commbank.com.au/banking/pensioner-security.html",
+   "bank_terms_page": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/SavingsInvestment_ADB2852.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Paid on the portion of the balance that falls within each balance band. Rates are calculated daily and credited to your account quarterly in March, June, September and December.",
+     "max": "9999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Paid on the portion of the balance that falls within each balance band. Rates are calculated daily and credited to your account quarterly in March, June, September and December.",
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.0185",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Paid on the portion of the balance that falls within each balance band. Rates are calculated daily and credited to your account quarterly in March, June, September and December.",
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0235",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Paid on the portion of the balance that falls within each balance band. Rates are calculated daily and credited to your account quarterly in March, June, September and December.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CommBank",
+   "cdr_product_id": "7375f63775b4489a890655e25395e12d",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "4c218afc02e7070f",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commbank/7375f63775b4489a890655e25395e12d",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 55,
+   "name": "Pensioner Security Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.commbank.com.au/public/cds-au/v1/banking/products/7375f63775b4489a890655e25395e12d",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "7aff9e0e85e6450eb052d4ff2e953223": {
+   "bank_id": "commbank",
+   "bank_name": "CommBank",
+   "bank_page": "https://www.commbank.com.au/banking/youthsaver.html",
+   "bank_terms_page": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/SavingsInvestment_ADB2852.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "For the portion of the balance over $50,000 and/or if the bonus criteria is not met the standard rate will apply.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0255",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you have a higher account balance at the end of the month compared to the account balance at the start of the month (excluding interest and bank-initiated transactions).",
+       "cdr_type": "DEPOSIT_BALANCE_INCREASED",
+       "kind": "monthly",
+       "label": "Have a higher balance at the end of the month, not counting interest",
+       "source": "cdr",
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "unit": "AUD",
+       "value": "0.01"
+      },
+      {
+       "bank_wording": "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you make at least one deposit each calendar month into your account.",
+       "cdr_type": "MIN_DEPOSITS",
+       "kind": "monthly",
+       "label": "Make at least 1 deposit in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSITS",
+       "unit": "COUNT",
+       "value": "1"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-e54d7d3a",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "50000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.03",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "With a Youthsaver, you can earn bonus interest on balances up to $50,000 when you grow your savings balance each calendar month (this excludes interest and bank initiated transactions)."
+     ]
+    }
+   ],
+   "brand_label": "CommBank",
+   "cdr_product_id": "7aff9e0e85e6450eb052d4ff2e953223",
+   "checklist_status": "structured",
+   "content_hash": "f6ff03b1e56eef50",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0255",
+    "bonus_rate": "0.03",
+    "total_rate": "0.0555",
+    "total_withheld_reason": null
+   },
+   "id": "commbank/7aff9e0e85e6450eb052d4ff2e953223",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 17,
+   "min_age": null,
+   "name": "Youthsaver Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.commbank.com.au/public/cds-au/v1/banking/products/7aff9e0e85e6450eb052d4ff2e953223",
+   "terms_hash": "006f93462ed2e24e"
+  },
+  "8bba7e425a5a4eeb8ecb7eec4daadf0c": {
+   "bank_id": "commbank",
+   "bank_name": "CommBank",
+   "bank_page": "https://www.commbank.com.au/personal/international/foreign-currency-account.html",
+   "bank_terms_page": "https://www.commbank.com.au/content/dam/commbank/business/pds/CBA3633.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Applicable to currency NZD",
+     "max": "59999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Applicable to currency ZAR",
+     "max": "249999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Applicable to currency NZD",
+     "max": "119999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "60000",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Applicable to currency NZD",
+     "max": "599999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "120000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Applicable to currency ZAR",
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.02625",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Applicable to currency ZAR",
+     "max": "2499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.03625",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Applicable to currency NZD",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "600000",
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Applicable to currency ZAR",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "2500000",
+     "rate": "0.04625",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CommBank",
+   "cdr_product_id": "8bba7e425a5a4eeb8ecb7eec4daadf0c",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "626ff32f0bd4458c",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commbank/8bba7e425a5a4eeb8ecb7eec4daadf0c",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Foreign Currency Account (Retail)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.commbank.com.au/public/cds-au/v1/banking/products/8bba7e425a5a4eeb8ecb7eec4daadf0c",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "9a2b1a1885e749538f08973b6998cf10": {
+   "bank_id": "commbank",
+   "bank_name": "CommBank",
+   "bank_page": "https://www.commbank.com.au/investing-and-super/smsf/smsf-saver.html",
+   "bank_terms_page": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/SavingsInvestment_ADB2852.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is paid at a banded interest rate. With interest paid on the portion of the balance within each band.",
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0515",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is paid at a banded interest rate. With interest paid on the portion of the balance within each band.",
+     "max": "999999.99",
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.0515",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is paid at a banded interest rate. With interest paid on the portion of the balance within each band.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "1000000",
+     "rate": "0.0515",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CommBank",
+   "cdr_product_id": "9a2b1a1885e749538f08973b6998cf10",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "ef5362cd6efcd3e8",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0515",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commbank/9a2b1a1885e749538f08973b6998cf10",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "SMSF Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.commbank.com.au/public/cds-au/v1/banking/products/9a2b1a1885e749538f08973b6998cf10",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "ad22b1f0967349e8a5d586afe7f0d845": {
+   "bank_id": "commbank",
+   "bank_name": "CommBank",
+   "bank_page": "https://www.commbank.com.au/banking/netbank-saver.html",
+   "bank_terms_page": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/SavingsInvestment_ADB2852.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum rate you will earn on your balance. The actual rate offered may vary and is subject to eligibility, terms and conditions and may include variable tiered interest from time to time.",
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum rate you will earn on your balance. The actual rate offered may vary and is subject to eligibility, terms and conditions and may include variable tiered interest from time to time.",
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum rate you will earn on your balance. The actual rate offered may vary and is subject to eligibility, terms and conditions and may include variable tiered interest from time to time.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.025",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CommBank",
+   "cdr_product_id": "ad22b1f0967349e8a5d586afe7f0d845",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "b79f21c6a01cc60a",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.025",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commbank/ad22b1f0967349e8a5d586afe7f0d845",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [
+      {
+       "bank_wording": "Fixed bonus margin for the first 5 months on your first NetBank Saver.",
+       "cdr_type": "NEW_ACCOUNTS",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      },
+      {
+       "bank_wording": "Fixed bonus margin for the first 5 months on your first NetBank Saver. A joint NetBank Saver account will receive the variable introductory rate if it is the first NetBank Saver account held by either account holder.",
+       "cdr_type": "OTHER",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P5M",
+     "flags": [],
+     "key": "b-8c71ba7c",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0325",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Fixed bonus margin for the first 5 months on your first NetBank Saver. A joint NetBank Saver account will receive the variable introductory rate if it is the first NetBank Saver account held by either account holder."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": 14,
+   "name": "NetBank Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.commbank.com.au/public/cds-au/v1/banking/products/ad22b1f0967349e8a5d586afe7f0d845",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "b31f8ddfc16b4121a0522fdc4af6cf7e": {
+   "bank_id": "commbank",
+   "bank_name": "CommBank",
+   "bank_page": "https://www.commbank.com.au/business/banking-and-cards/bank-accounts/business-online-saver.html",
+   "bank_terms_page": "https://www.commbank.com.au/content/dam/commbank/business/pds/ADB2916.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily and paid monthly on your balance at a tiered interest rate.",
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0075",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily and paid monthly on your balance at a tiered interest rate.",
+     "max": "249999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0115",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily and paid monthly on your balance at a tiered interest rate.",
+     "max": "999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.0155",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily and paid monthly on your balance at a tiered interest rate.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1000000",
+     "rate": "0.0175",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CommBank",
+   "cdr_product_id": "b31f8ddfc16b4121a0522fdc4af6cf7e",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "7b642e9cc775647d",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0075",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commbank/b31f8ddfc16b4121a0522fdc4af6cf7e",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Online Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.commbank.com.au/public/cds-au/v1/banking/products/b31f8ddfc16b4121a0522fdc4af6cf7e",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "b9e5529bf94f46e5a30b1baea8db0df5": {
+   "bank_id": "commbank",
+   "bank_name": "CommBank",
+   "bank_page": "https://www.commbank.com.au/business/international/international-payments/foreign-currency-accounts.html",
+   "bank_terms_page": "https://www.commbank.com.au/content/dam/commbank/business/pds/CBA3633.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Applicable to currency NZD",
+     "max": "59999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Applicable to currency ZAR",
+     "max": "249999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Applicable to currency NZD",
+     "max": "119999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "60000",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Applicable to currency NZD",
+     "max": "599999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "120000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Applicable to currency ZAR",
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.02625",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Applicable to currency ZAR",
+     "max": "2499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.03625",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Applicable to currency NZD",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "600000",
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Applicable to currency ZAR",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "2500000",
+     "rate": "0.04625",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CommBank",
+   "cdr_product_id": "b9e5529bf94f46e5a30b1baea8db0df5",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "e58a52016ebf1ed1",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commbank/b9e5529bf94f46e5a30b1baea8db0df5",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Foreign Currency Account (Business)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.commbank.com.au/public/cds-au/v1/banking/products/b9e5529bf94f46e5a30b1baea8db0df5",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "bfb76d44264b45b7b8edd61dca13aa94": {
+   "bank_id": "commbank",
+   "bank_name": "CommBank",
+   "bank_page": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/ADB3896.pdf",
+   "bank_terms_page": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/ADB3896.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the Capital Growth Account with a Notice period of 2 days.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the Capital Growth Account with a Notice period of 2 days.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.026",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Call for the Capital Growth Account with a Notice period of 2 days.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Hold for the Capital Growth Account with a Notice period of 7 days.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Notice for the Capital Growth Account with a Notice period of 7 days.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.026",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The interest rate applies on Balance on Call for the Capital Growth Account with a Notice period of 7 days.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CommBank",
+   "cdr_product_id": "bfb76d44264b45b7b8edd61dca13aa94",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "10a4626588fdf1c4",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commbank/bfb76d44264b45b7b8edd61dca13aa94",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Capital Growth Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.commbank.com.au/public/cds-au/v1/banking/products/bfb76d44264b45b7b8edd61dca13aa94",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "c46aece72af442a8a7253d61d502f800": {
+   "bank_id": "commbank",
+   "bank_name": "CommBank",
+   "bank_page": "https://www.commbank.com.au/business/investments/cash-deposit-account.html",
+   "bank_terms_page": "https://www.commbank.com.au/content/dam/commbank/business/pds/ADB2648.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CommBank",
+   "cdr_product_id": "c46aece72af442a8a7253d61d502f800",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "a9773875c5cf301a",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0025",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commbank/c46aece72af442a8a7253d61d502f800",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Cash Deposit Account (At Call)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.commbank.com.au/public/cds-au/v1/banking/products/c46aece72af442a8a7253d61d502f800",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "c50f2a2cf77c47248ebbb565d2d6c1cb": {
+   "bank_id": "commbank",
+   "bank_name": "CommBank",
+   "bank_page": null,
+   "bank_terms_page": "https://www.commbank.com.au/content/dam/commbank/personal/docs/CBA1026_Commonwealth_Private_TCs.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is paid at a banded interest rate. With interest paid on the portion of the balance within each band and subject to terms and conditions.",
+     "max": "99999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0095",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is paid at a banded interest rate. With interest paid on the portion of the balance within each band and subject to terms and conditions.",
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "100000",
+     "rate": "0.0095",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is paid at a banded interest rate. With interest paid on the portion of the balance within each band and subject to terms and conditions.",
+     "max": "499999.99",
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.0095",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is paid at a banded interest rate. With interest paid on the portion of the balance within each band and subject to terms and conditions.",
+     "max": "999999.99",
+     "method": "PER_TIER",
+     "min": "500000",
+     "rate": "0.0095",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is paid at a banded interest rate. With interest paid on the portion of the balance within each band and subject to terms and conditions.",
+     "max": "4999999.99",
+     "method": "PER_TIER",
+     "min": "1000000",
+     "rate": "0.016",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is paid at a banded interest rate. With interest paid on the portion of the balance within each band and subject to terms and conditions.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000000",
+     "rate": "0.026",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CommBank",
+   "cdr_product_id": "c50f2a2cf77c47248ebbb565d2d6c1cb",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "08793d0e1578eea1",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0095",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commbank/c50f2a2cf77c47248ebbb565d2d6c1cb",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Commonwealth Private Bank Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.commbank.com.au/public/cds-au/v1/banking/products/c50f2a2cf77c47248ebbb565d2d6c1cb",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "cea8baa02cca4e0990372984db2b0bf2": {
+   "bank_id": "commbank",
+   "bank_name": "CommBank",
+   "bank_page": "https://www.commbank.com.au/business/banking-and-cards/bank-accounts/farm-management-account.html",
+   "bank_terms_page": "https://www.commbank.com.au/business/pds/ADB2671.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "At Call Option. Payment frequency - Quarterly in March, June, September and December. Rate is on Per Annum basis.",
+     "max": "999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "At Call Option. Payment frequency - Quarterly in March, June, September and December. Rate is on Per Annum basis.",
+     "max": "29999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "1000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "At Call Option. Payment frequency - Quarterly in March, June, September and December. Rate is on Per Annum basis.",
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "30000",
+     "rate": "0.0075",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "At Call Option. Payment frequency - Quarterly in March, June, September and December. Rate is on Per Annum basis.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0135",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CommBank",
+   "cdr_product_id": "cea8baa02cca4e0990372984db2b0bf2",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "1e4d23622e13ec6d",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commbank/cea8baa02cca4e0990372984db2b0bf2",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Farm Management Deposit account (At Call)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.commbank.com.au/public/cds-au/v1/banking/products/cea8baa02cca4e0990372984db2b0bf2",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "da527ba1942246edac4d5da36dbc1da8": {
+   "bank_id": "commbank",
+   "bank_name": "CommBank",
+   "bank_page": "https://www.commbank.com.au/investing/commonwealth-direct-investment.html",
+   "bank_terms_page": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/SavingsInvestment_ADB2852.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Commsec and Private Bank rates for balance less than $50,000.",
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0085",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Self-managed superfunds (SMSF) that elect the SMSF Commonwealth direct investment account option with a balance less than $50,000.",
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.024",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Commsec and Private Bank rates for balance $50,000 and $249,999.",
+     "max": "249999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.016",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Self-managed superfunds (SMSF) that elect the SMSF Commonwealth direct investment account option with a balance between $50,000 and $249,999.",
+     "max": "249999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "CommSec and Private Bank rates for balance between $250,000 and $999,999.",
+     "max": "999999",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Self-managed superfunds (SMSF) that elect the SMSF Commonwealth direct investment account option with a balance between $250,000 and $999,999.",
+     "max": "999999",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Commsec and Private Bank rates for balance above $1,000,000.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1000000",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Self-managed superfunds (SMSF) that elect the SMSF Commonwealth direct investment account option with a balance over $1,000,000.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1000000",
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CommBank",
+   "cdr_product_id": "da527ba1942246edac4d5da36dbc1da8",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "c279e681627bbab4",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.024",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commbank/da527ba1942246edac4d5da36dbc1da8",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Commonwealth Direct Investment Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.commbank.com.au/public/cds-au/v1/banking/products/da527ba1942246edac4d5da36dbc1da8",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

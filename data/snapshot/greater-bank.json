@@ -1,0 +1,324 @@
+{
+ "bank_name": "Greater Bank",
+ "normaliser_version": 1,
+ "products": {
+  "3015": {
+   "bank_id": "greater-bank",
+   "bank_name": "Greater Bank",
+   "bank_page": "https://www.greater.com.au/personal/everyday-accounts/access-account",
+   "bank_terms_page": "https://www.greater.com.au/termsandconditions",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily on the portion of the account balance in each range.",
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily on the portion of the account balance in each range.",
+     "max": "99999.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily on the portion of the account balance in each range.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "100000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Greater Bank",
+   "cdr_product_id": "3015",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "3ee2a30ad1ea7ceb",
+   "customer_type": "personal",
+   "effective_from": "1983-12-31T13:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "greater-bank/3015",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Access",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.greater.com.au/cds-au/v1/banking/products/3015",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "3020": {
+   "bank_id": "greater-bank",
+   "bank_name": "Greater Bank",
+   "bank_page": "https://www.greater.com.au/personal/savings-accounts/bonus-saver",
+   "bank_terms_page": "https://www.greater.com.au/termsandconditions",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Greater Bank",
+   "cdr_product_id": "3020",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d122c005caf4aff5",
+   "customer_type": "personal",
+   "effective_from": "2005-10-31T13:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.045",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "greater-bank/3020",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bonus Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.greater.com.au/cds-au/v1/banking/products/3020",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "3025": {
+   "bank_id": "greater-bank",
+   "bank_name": "Greater Bank",
+   "bank_page": "https://www.greater.com.au/business/business-accounts#tab-business-access",
+   "bank_terms_page": "https://www.greater.com.au/termsandconditions#business",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily on the portion of the account balance in each range.",
+     "max": "99999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily on the portion of the account balance in each range.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "100000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Greater Bank",
+   "cdr_product_id": "3025",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d9948b0206cf9a42",
+   "customer_type": "business",
+   "effective_from": "1998-04-30T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "greater-bank/3025",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Access",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.greater.com.au/cds-au/v1/banking/products/3025",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "3030": {
+   "bank_id": "greater-bank",
+   "bank_name": "Greater Bank",
+   "bank_page": "https://www.greater.com.au/business/business-accounts#tab-business-optimiser",
+   "bank_terms_page": "https://www.greater.com.au/termsandconditions#business",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is tiered and calculated daily based on the daily balance",
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is tiered and calculated daily based on the daily balance",
+     "max": "199999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is tiered and calculated daily based on the daily balance",
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "200000",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is tiered and calculated daily based on the daily balance",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Greater Bank",
+   "cdr_product_id": "3030",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d95862f0b8ca72ca",
+   "customer_type": "business",
+   "effective_from": "2006-08-31T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "greater-bank/3030",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Optimiser",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.greater.com.au/cds-au/v1/banking/products/3030",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "3045": {
+   "bank_id": "greater-bank",
+   "bank_name": "Greater Bank",
+   "bank_page": "https://www.greater.com.au/personal/savings-accounts/life-saver",
+   "bank_terms_page": "https://www.greater.com.au/termsandconditions",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0575",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Greater Bank",
+   "cdr_product_id": "3045",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "5d5a70bb988fc645",
+   "customer_type": "personal",
+   "effective_from": "2014-10-31T13:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0575",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "greater-bank/3045",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 25,
+   "min_age": null,
+   "name": "Life Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.greater.com.au/cds-au/v1/banking/products/3045",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "3060": {
+   "bank_id": "greater-bank",
+   "bank_name": "Greater Bank",
+   "bank_page": "https://www.greater.com.au/personal/everyday-accounts/retirement-plus-account",
+   "bank_terms_page": "https://www.greater.com.au/termsandconditions",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily on the portion of the account balance in each range.",
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily on the portion of the account balance in each range.",
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily on the portion of the account balance in each range.",
+     "max": "99999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0205",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily on the portion of the account balance in each range.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "100000",
+     "rate": "0.0205",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Greater Bank",
+   "cdr_product_id": "3060",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d758bf808540ce65",
+   "customer_type": "personal",
+   "effective_from": "1994-02-28T13:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "greater-bank/3060",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 55,
+   "name": "Retirement Plus",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.greater.com.au/cds-au/v1/banking/products/3060",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "bank_name": "The Mac",
+ "normaliser_version": 1,
+ "products": {
+  "S15_FREEDOMYEARS": {
+   "bank_id": "the-mac",
+   "bank_name": "The Mac",
+   "bank_page": "https://themaccu.com.au/bank-save/everyday-accounts/freedom-years-account/",
+   "bank_terms_page": "https://themaccu.com.au/support/the-fine-print/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0002",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "4999.01",
+     "rate": "0.016",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.022",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "MACARTHUR CREDIT UNION LTD",
+   "cdr_product_id": "S15_FREEDOMYEARS",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "24cdc87f74294494",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0002",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "the-mac/S15_FREEDOMYEARS",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 65,
+   "name": "FREEDOM YEARS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.themaccu.com.au/OpenBanking/cds-au/v1/banking/products/S15_FREEDOMYEARS",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S44_CHRISTMASSAVER": {
+   "bank_id": "the-mac",
+   "bank_name": "The Mac",
+   "bank_page": "https://themaccu.com.au/solutions/everyday-banking-investments/all-everyday-banking-investments/",
+   "bank_terms_page": "https://themaccu.com.au/support/the-fine-print/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "MACARTHUR CREDIT UNION LTD",
+   "cdr_product_id": "S44_CHRISTMASSAVER",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "8fe808b8f9f6cab0",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.02",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "the-mac/S44_CHRISTMASSAVER",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "CHRISTMAS SAVER",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.themaccu.com.au/OpenBanking/cds-au/v1/banking/products/S44_CHRISTMASSAVER",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S50_ESAVER": {
+   "bank_id": "the-mac",
+   "bank_name": "The Mac",
+   "bank_page": "https://themaccu.com.au/bank-save/savings-accounts/esaver-account/",
+   "bank_terms_page": "https://themaccu.com.au/support/the-fine-print/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "MACARTHUR CREDIT UNION LTD",
+   "cdr_product_id": "S50_ESAVER",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "8b532e425611b648",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.02",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "the-mac/S50_ESAVER",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "eSaver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.themaccu.com.au/OpenBanking/cds-au/v1/banking/products/S50_ESAVER",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

@@ -1,0 +1,495 @@
+{
+ "bank_name": "Border Bank",
+ "normaliser_version": 1,
+ "products": {
+  "02a50836-f785-420f-8508-1904dc8bbc92": {
+   "bank_id": "border-bank",
+   "bank_name": "Border Bank",
+   "bank_page": "https://www.borderbank.com.au/banking",
+   "bank_terms_page": "https://www.borderbank.com.au/important-documents",
+   "base_rates": [
+    {
+     "bank_wording": "Balance $0 to $10,000",
+     "max": "10000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0575",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Balance $10,001 or more",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "10001",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Border Bank",
+   "cdr_product_id": "02a50836-f785-420f-8508-1904dc8bbc92",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "b2e2e408810cd6f9",
+   "customer_type": "personal",
+   "effective_from": "2022-04-11T09:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0575",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "border-bank/02a50836-f785-420f-8508-1904dc8bbc92",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "U30 SUPER CHARGE Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.prd.borderbank.com.au/cds-au/v1/banking/products/02a50836-f785-420f-8508-1904dc8bbc92",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "0bbfd4d4-c301-46ce-8248-d5ad19055ef1": {
+   "bank_id": "border-bank",
+   "bank_name": "Border Bank",
+   "bank_page": "https://www.borderbank.com.au/banking",
+   "bank_terms_page": "https://www.borderbank.com.au/important-documents",
+   "base_rates": [
+    {
+     "bank_wording": "Balance $0 to $499",
+     "max": "499",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Balance $500 to $20,000",
+     "max": "20000",
+     "method": "PER_TIER",
+     "min": "500",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Balance $20,001 to $50,000",
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "20001",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Balance $50,001 or more",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Border Bank",
+   "cdr_product_id": "0bbfd4d4-c301-46ce-8248-d5ad19055ef1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "85a5b53193bfbccf",
+   "customer_type": "personal",
+   "effective_from": "2020-09-24T08:44:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "border-bank/0bbfd4d4-c301-46ce-8248-d5ad19055ef1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Safeguard Transaction Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.prd.borderbank.com.au/cds-au/v1/banking/products/0bbfd4d4-c301-46ce-8248-d5ad19055ef1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "2f774fe3-962f-4120-bd75-7f2996e6127f": {
+   "bank_id": "border-bank",
+   "bank_name": "Border Bank",
+   "bank_page": "https://www.borderbank.com.au/forms/join",
+   "bank_terms_page": "https://www.borderbank.com.au/important-documents",
+   "base_rates": [
+    {
+     "bank_wording": "Balance $0 to $499",
+     "max": "499",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Balance $500 to $10,000",
+     "max": "10000",
+     "method": "WHOLE_BALANCE",
+     "min": "500",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Balance $10,001 or more",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10001",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Bonus Interest Rate available. Minimum of $100 to be deposited each month in order to achieve bonus interest. If a withdrawal is made in a month then no bonus interest will be paid."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $100 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "100"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-90f8c299",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.05",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Whole Balance Monthly. Bonus Interest rate applies if no withdrawals and a minimum deposit of $100 are made within a month"
+     ]
+    }
+   ],
+   "brand_label": "Border Bank",
+   "cdr_product_id": "2f774fe3-962f-4120-bd75-7f2996e6127f",
+   "checklist_status": "structured",
+   "content_hash": "cf22f2c8bf8554fd",
+   "customer_type": "personal",
+   "effective_from": "2020-09-24T12:02:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.05",
+    "total_rate": "0.0505",
+    "total_withheld_reason": null
+   },
+   "id": "border-bank/2f774fe3-962f-4120-bd75-7f2996e6127f",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Bonus Saver Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.prd.borderbank.com.au/cds-au/v1/banking/products/2f774fe3-962f-4120-bd75-7f2996e6127f",
+   "terms_hash": "67e50d629a77689e"
+  },
+  "4a05a5a8-0612-4d07-bd8d-319abb66b32e": {
+   "bank_id": "border-bank",
+   "bank_name": "Border Bank",
+   "bank_page": "https://www.borderbank.com.au/banking",
+   "bank_terms_page": "https://www.borderbank.com.au/important-documents",
+   "base_rates": [
+    {
+     "bank_wording": "Balance $0 to $499",
+     "max": "499",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Balance $500 to $20,000",
+     "max": "20000",
+     "method": "PER_TIER",
+     "min": "500",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Balance $20,001 to $50,000",
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "20001",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Balance $50,001 or more",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50001",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Border Bank",
+   "cdr_product_id": "4a05a5a8-0612-4d07-bd8d-319abb66b32e",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "f023b25599f7b9ea",
+   "customer_type": "personal",
+   "effective_from": "2020-09-20T12:02:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "border-bank/4a05a5a8-0612-4d07-bd8d-319abb66b32e",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Easy Access Transaction Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.prd.borderbank.com.au/cds-au/v1/banking/products/4a05a5a8-0612-4d07-bd8d-319abb66b32e",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "5c91aaf2-d9fa-4d4e-8f86-f7ee573f1900": {
+   "bank_id": "border-bank",
+   "bank_name": "Border Bank",
+   "bank_page": "https://www.borderbank.com.au/forms/dynamo-and-flex",
+   "bank_terms_page": "https://www.borderbank.com.au/important-documents",
+   "base_rates": [
+    {
+     "bank_wording": "Balance $0.00 to $49,999.99",
+     "max": "50000",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.004",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Balance $50,000 or more Interest payable is capped to a maximum deposit amount of $49,999.99 Balance greater than $50,000.00",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Bonus Interest Rate available. Minimum of $20 to be deposited each month in order to achieve bonus interest. If a withdrawal is made in a month then no bonus interest will be paid."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $20 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "20"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-4336de66",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.046",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Whole Balance Monthly. Bonus Interest rate applies if no withdrawals and a minimum deposit of $20 are made within a month"
+     ]
+    }
+   ],
+   "brand_label": "Border Bank",
+   "cdr_product_id": "5c91aaf2-d9fa-4d4e-8f86-f7ee573f1900",
+   "checklist_status": "structured",
+   "content_hash": "858692ad9059b29f",
+   "customer_type": "personal",
+   "effective_from": "2020-09-24T02:02:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.004",
+    "bonus_rate": "0.046",
+    "total_rate": "0.05",
+    "total_withheld_reason": null
+   },
+   "id": "border-bank/5c91aaf2-d9fa-4d4e-8f86-f7ee573f1900",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 18,
+   "min_age": null,
+   "name": "Dynamo/Flex Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.prd.borderbank.com.au/cds-au/v1/banking/products/5c91aaf2-d9fa-4d4e-8f86-f7ee573f1900",
+   "terms_hash": "31208dff3ddb1db0"
+  },
+  "8bca93cc-9312-4089-9a9c-aa1d70192571": {
+   "bank_id": "border-bank",
+   "bank_name": "Border Bank",
+   "bank_page": "https://www.borderbank.com.au/forms/join",
+   "bank_terms_page": "https://www.borderbank.com.au/important-documents",
+   "base_rates": [
+    {
+     "bank_wording": "Whole Balance",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.025",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Border Bank",
+   "cdr_product_id": "8bca93cc-9312-4089-9a9c-aa1d70192571",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "fcb1193d6bf30626",
+   "customer_type": "personal",
+   "effective_from": "2020-09-24T02:02:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.025",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "border-bank/8bca93cc-9312-4089-9a9c-aa1d70192571",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Retirement Plus Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.prd.borderbank.com.au/cds-au/v1/banking/products/8bca93cc-9312-4089-9a9c-aa1d70192571",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "c6d0b470-e4c0-4882-beea-21a7809f291d": {
+   "bank_id": "border-bank",
+   "bank_name": "Border Bank",
+   "bank_page": "https://www.borderbank.com.au/banking",
+   "bank_terms_page": "https://www.borderbank.com.au/important-documents",
+   "base_rates": [
+    {
+     "bank_wording": "Balance $0 to $49,999",
+     "max": "49999",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.009",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Balance $50,000 to $99,999",
+     "max": "99999",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0205",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Balance $100,000 to $249,999",
+     "max": "249999",
+     "method": "PER_TIER",
+     "min": "100000",
+     "rate": "0.048",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Over $250,000",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.004",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Border Bank",
+   "cdr_product_id": "c6d0b470-e4c0-4882-beea-21a7809f291d",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "c64a72059714c0e7",
+   "customer_type": "personal",
+   "effective_from": "2020-09-20T12:02:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.009",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "border-bank/c6d0b470-e4c0-4882-beea-21a7809f291d",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Savings Plus Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.prd.borderbank.com.au/cds-au/v1/banking/products/c6d0b470-e4c0-4882-beea-21a7809f291d",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

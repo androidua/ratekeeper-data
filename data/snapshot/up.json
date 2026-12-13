@@ -1,0 +1,209 @@
+{
+ "bank_name": "Up",
+ "normaliser_version": 1,
+ "products": {
+  "up-essentials": {
+   "bank_id": "up",
+   "bank_name": "Up",
+   "bank_page": "https://up.com.au/",
+   "bank_terms_page": "https://up.com.au/product-terms/",
+   "base_rates": [
+    {
+     "bank_wording": "Available on any balance.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Up",
+   "cdr_product_id": "up-essentials",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "8e0be108dd5652fa",
+   "customer_type": "personal",
+   "effective_from": "2025-04-14T00:00:00+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.02",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "up/up-essentials",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "Up Essentials Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.up.com.au/cds-au/v1/banking/products/up-essentials",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "up-saver": {
+   "bank_id": "up",
+   "bank_name": "Up",
+   "bank_page": "https://up.com.au/saving",
+   "bank_terms_page": "https://up.com.au/product-terms/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_PURCHASES",
+       "kind": "monthly",
+       "label": "Make at least 5 eligible purchases in the month",
+       "source": "cdr",
+       "type": "MIN_PURCHASES",
+       "unit": "COUNT",
+       "value": "5"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "DEPOSIT_RULE_ONLY_IN_TEXT",
+      "OTHER_ACCOUNT_INVOLVED",
+      "RATE_MAY_BE_A_TOTAL"
+     ],
+     "key": "b-e605b9e4",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_PURCHASES",
+       "value": "5"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0385",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "250000.01",
+       "rate": "0.02",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Earn a total 5.85% on any eligible Saver when you make 5 or more eligible card purchases from your Everyday Account and no withdrawals are made from that Saver during the month. No monthly deposit required.",
+      "Available on multiple Savers, up to a combined balance of $250,000.",
+      "This rate applies to the portion of your combined Saver balances above $250,000, when no withdrawals are made during the month and you make 5 or more eligible card purchases from your Everyday Account.",
+      "Available on multiple Savers, exceeding a combined balance of $250,000."
+     ]
+    },
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_PURCHASES",
+       "kind": "monthly",
+       "label": "Make at least 5 eligible purchases in the month",
+       "source": "cdr",
+       "type": "MIN_PURCHASES",
+       "unit": "COUNT",
+       "value": "5"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "WITHDRAWAL_RULE_ONLY_IN_TEXT",
+      "OTHER_ACCOUNT_INVOLVED",
+      "RATE_MAY_BE_A_TOTAL"
+     ],
+     "key": "b-5275b7db",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_PURCHASES",
+       "value": "5"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.02",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Earn a total 2.00% on any eligible Saver you withdraw from during the month, when you make 5 or more eligible card purchases from your Everyday Account."
+     ]
+    }
+   ],
+   "brand_label": "Up",
+   "cdr_product_id": "up-saver",
+   "checklist_status": "needs_override",
+   "content_hash": "1a3f6f43b631d2f5",
+   "customer_type": "personal",
+   "effective_from": "2019-07-02T00:00:00+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "several_bonuses"
+   },
+   "id": "up/up-saver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "Up Saver",
+   "other_rates": [],
+   "review_flags": [
+    "DEPOSIT_RULE_ONLY_IN_TEXT",
+    "OTHER_ACCOUNT_INVOLVED",
+    "RATE_MAY_BE_A_TOTAL",
+    "SEVERAL_BONUSES",
+    "WITHDRAWAL_RULE_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://api.up.com.au/cds-au/v1/banking/products/up-saver",
+   "terms_hash": "c3b79082430a5e76"
+  }
+ }
+}

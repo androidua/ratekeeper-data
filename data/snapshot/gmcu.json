@@ -1,0 +1,630 @@
+{
+ "bank_name": "gmcu",
+ "normaliser_version": 1,
+ "products": {
+  "Advantage_Saver": {
+   "bank_id": "gmcu",
+   "bank_name": "gmcu",
+   "bank_page": "https://www.gmcu.com.au/banking/savings-accounts/view-all-savings-accounts",
+   "bank_terms_page": "https://www.gmcu.com.au/pds",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "1.01",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Advantage Saver account is a savings account for those dedicated to a regular savings plan. A bonus rate is available in months where there are no withdrawals and a deposit of at least $20."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "20"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "1",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0504",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "1.01",
+       "rate": "0.0504",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "Goulburn Murray Credit Union Co-Operative Ltd",
+   "cdr_product_id": "Advantage_Saver",
+   "checklist_status": "needs_override",
+   "content_hash": "65e050f65a210a06",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": "0.0504",
+    "total_rate": "0.0505",
+    "total_withheld_reason": null
+   },
+   "id": "gmcu/Advantage_Saver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Advantage Saver",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://secure.gmcu.com.au/OpenBanking/cds-au/v1/banking/products/Advantage_Saver",
+   "terms_hash": "9cd2d7b26a4cb359"
+  },
+  "Cash_Manger": {
+   "bank_id": "gmcu",
+   "bank_name": "gmcu",
+   "bank_page": "https://www.gmcu.com.au/banking/savings-accounts/view-all-savings-accounts",
+   "bank_terms_page": "https://www.gmcu.com.au/pds",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999",
+     "method": "PER_TIER",
+     "min": "9999.01",
+     "rate": "0.004",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "PER_TIER",
+     "min": "19999.01",
+     "rate": "0.004",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999",
+     "method": "PER_TIER",
+     "min": "49999.01",
+     "rate": "0.004",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "99999.01",
+     "rate": "0.004",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Goulburn Murray Credit Union Co-Operative Ltd",
+   "cdr_product_id": "Cash_Manger",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "ae299f55b03a7cb4",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "gmcu/Cash_Manger",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Cash Manager",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.gmcu.com.au/OpenBanking/cds-au/v1/banking/products/Cash_Manger",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Christmas_Saver": {
+   "bank_id": "gmcu",
+   "bank_name": "gmcu",
+   "bank_page": "https://www.gmcu.com.au/banking/savings-accounts/view-all-savings-accounts/",
+   "bank_terms_page": "https://www.gmcu.com.au/pds",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.011",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Goulburn Murray Credit Union Co-Operative Ltd",
+   "cdr_product_id": "Christmas_Saver",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "38b3fb278754e239",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.011",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "gmcu/Christmas_Saver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Christmas Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.gmcu.com.au/OpenBanking/cds-au/v1/banking/products/Christmas_Saver",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "My_Business": {
+   "bank_id": "gmcu",
+   "bank_name": "gmcu",
+   "bank_page": "https://www.gmcu.com.au/banking/transaction-accounts/view-all-transaction-accounts/",
+   "bank_terms_page": "https://www.gmcu.com.au/pds",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "24999",
+     "method": "PER_TIER",
+     "min": "4999.01",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "PER_TIER",
+     "min": "24999.01",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "49999.01",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Goulburn Murray Credit Union Co-Operative Ltd",
+   "cdr_product_id": "My_Business",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "6048510049479301",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "gmcu/My_Business",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "My Business",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.gmcu.com.au/OpenBanking/cds-au/v1/banking/products/My_Business",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "My_Connect": {
+   "bank_id": "gmcu",
+   "bank_name": "gmcu",
+   "bank_page": "https://www.gmcu.com.au/banking/transaction-accounts/view-all-transaction-accounts/",
+   "bank_terms_page": "https://www.gmcu.com.au/pds",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "24999",
+     "method": "PER_TIER",
+     "min": "4999.01",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "PER_TIER",
+     "min": "24999.01",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "49999.01",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Goulburn Murray Credit Union Co-Operative Ltd",
+   "cdr_product_id": "My_Connect",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "5d6604353f4fc0e9",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "gmcu/My_Connect",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 21,
+   "min_age": null,
+   "name": "My Connect",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.gmcu.com.au/OpenBanking/cds-au/v1/banking/products/My_Connect",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "My_Everyday": {
+   "bank_id": "gmcu",
+   "bank_name": "gmcu",
+   "bank_page": "https://www.gmcu.com.au/banking/transaction-accounts/view-all-transaction-accounts/",
+   "bank_terms_page": "https://www.gmcu.com.au/pds",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "24999",
+     "method": "PER_TIER",
+     "min": "4999.01",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "PER_TIER",
+     "min": "24999.01",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "49999.01",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Goulburn Murray Credit Union Co-Operative Ltd",
+   "cdr_product_id": "My_Everyday",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "f1da77cbc371ed40",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "gmcu/My_Everyday",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "My Everyday",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.gmcu.com.au/OpenBanking/cds-au/v1/banking/products/My_Everyday",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "My_Everyday_Start": {
+   "bank_id": "gmcu",
+   "bank_name": "gmcu",
+   "bank_page": "https://www.gmcu.com.au/banking/transaction-accounts/view-all-transaction-accounts/",
+   "bank_terms_page": "https://www.gmcu.com.au/pds",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "24999",
+     "method": "PER_TIER",
+     "min": "4999.01",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "PER_TIER",
+     "min": "24999.01",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "49999.01",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Goulburn Murray Credit Union Co-Operative Ltd",
+   "cdr_product_id": "My_Everyday_Start",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "468c202ef8056541",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "gmcu/My_Everyday_Start",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 21,
+   "min_age": null,
+   "name": "My Everyday Start",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.gmcu.com.au/OpenBanking/cds-au/v1/banking/products/My_Everyday_Start",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "My_Freedom": {
+   "bank_id": "gmcu",
+   "bank_name": "gmcu",
+   "bank_page": "https://www.gmcu.com.au/banking/transaction-accounts/view-all-transaction-accounts/",
+   "bank_terms_page": "https://www.gmcu.com.au/pds",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "499",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "48000",
+     "method": "PER_TIER",
+     "min": "499.01",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "48000.01",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Goulburn Murray Credit Union Co-Operative Ltd",
+   "cdr_product_id": "My_Freedom",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "660a0931dfedeed8",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "gmcu/My_Freedom",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 55,
+   "name": "My Freedom",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.gmcu.com.au/OpenBanking/cds-au/v1/banking/products/My_Freedom",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Online_Saver": {
+   "bank_id": "gmcu",
+   "bank_name": "gmcu",
+   "bank_page": "https://www.gmcu.com.au/banking/savings-accounts/view-all-savings-accounts/",
+   "bank_terms_page": "https://www.gmcu.com.au/pds",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0105",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Goulburn Murray Credit Union Co-Operative Ltd",
+   "cdr_product_id": "Online_Saver",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "59d304dad7cf2d3b",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0105",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "gmcu/Online_Saver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Online Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.gmcu.com.au/OpenBanking/cds-au/v1/banking/products/Online_Saver",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Our_Community": {
+   "bank_id": "gmcu",
+   "bank_name": "gmcu",
+   "bank_page": "https://www.gmcu.com.au/banking/transaction-accounts/view-all-transaction-accounts/",
+   "bank_terms_page": "https://www.gmcu.com.au/pds",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "24999",
+     "method": "PER_TIER",
+     "min": "4999.01",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "24999.01",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Goulburn Murray Credit Union Co-Operative Ltd",
+   "cdr_product_id": "Our_Community",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "f79b5194032aceea",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "gmcu/Our_Community",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Our Community",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.gmcu.com.au/OpenBanking/cds-au/v1/banking/products/Our_Community",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

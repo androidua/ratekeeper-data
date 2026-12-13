@@ -1,0 +1,279 @@
+{
+ "bank_name": "Revolut",
+ "normaliser_version": 1,
+ "products": {
+  "550e8400-e29b-41d4-a716-446655440003": {
+   "bank_id": "revolut",
+   "bank_name": "Revolut",
+   "bank_page": "https://www.revolut.com/en-AU/savings/",
+   "bank_terms_page": "https://www.revolut.com/en-AU/legal/savings-account/",
+   "base_rates": [
+    {
+     "bank_wording": "Standard Plan p.a. variable interest rate. Interest is earnt and paid daily. Rates may change at any time.",
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Plus Plan p.a. variable interest rate. Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Premium Plan p.a. variable interest rate (balances up to $250,000). Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0415",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Metal Plan p.a. variable interest rate (balances up to $250,000). Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0485",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Ultra Plan p.a. variable interest rate. Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0555",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Premium Plan p.a. variable interest rate (balances from $250,001 up to $1,000,000). Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "250001",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Metal Plan p.a. variable interest rate (balances from $250,001 up to $1,000,000). Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "250001",
+     "rate": "0.0415",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Ultra Plan p.a. variable interest rate. Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "250001",
+     "rate": "0.0485",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Revolut",
+   "cdr_product_id": "550e8400-e29b-41d4-a716-446655440003",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "70054499e23dcc5b",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0555",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "revolut/550e8400-e29b-41d4-a716-446655440003",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [
+      {
+       "bank_wording": "Available to new Revolut customers who create a Revolut Instant Access Savings account within 1 month of completing KYC verification, during the promotional sign-up window. The promotional rate applies for 3 months from savings account creation, after which the default plan rate applies.",
+       "cdr_type": "NEW_CUSTOMER",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P3M",
+     "flags": [
+      "INTRO_RATE_MAY_BE_A_TOTAL"
+     ],
+     "key": "b-32cce93b",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": "50000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.065",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Boosted promotional rate for 3 months on balances up to $50,000, available to new Revolut AU retail customers subject to specific conditions. After 3 months, rate will revert to your default plan rate"
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Revolut Instant Access Savings",
+   "other_rates": [],
+   "review_flags": [
+    "INTRO_RATE_MAY_BE_A_TOTAL"
+   ],
+   "source_url": "https://au-cdr-public.revolut.com/public/cds-au/v1/banking/products/550e8400-e29b-41d4-a716-446655440003",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "b3ad3f63-c3e5-4a92-ad48-e83edf32325e": {
+   "bank_id": "revolut",
+   "bank_name": "Revolut",
+   "bank_page": "https://www.revolut.com/en-AU/revolut-kids-and-teens-parent-and-guardians/",
+   "bank_terms_page": "https://www.revolut.com/en-AU/legal/u18-savings-account/",
+   "base_rates": [
+    {
+     "bank_wording": "Parent's Standard Plan p.a. variable interest rate. Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all the parent's personal savings accounts. Rates may change at any time.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Parent's Plus Plan p.a. variable interest rate. Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all the parent's personal savings accounts. Rates may change at any time.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Parent's Premium Plan p.a. variable interest rate. Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all the parent's personal savings accounts. Rates may change at any time.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0415",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Parent's Metal Plan p.a. variable interest rate. Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all the parent's personal savings accounts. Rates may change at any time.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0485",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Parent's Ultra Plan p.a. variable interest rate. Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all the parent's personal savings accounts. Rates may change at any time.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0555",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Revolut",
+   "cdr_product_id": "b3ad3f63-c3e5-4a92-ad48-e83edf32325e",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "05944279901e9ca4",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0555",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "revolut/b3ad3f63-c3e5-4a92-ad48-e83edf32325e",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 18,
+   "min_age": 6,
+   "name": "Revolut Kids & Teens Instant Access Savings",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://au-cdr-public.revolut.com/public/cds-au/v1/banking/products/b3ad3f63-c3e5-4a92-ad48-e83edf32325e",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "d1849c3e-419a-4251-90d8-c98a6f79e619": {
+   "bank_id": "revolut",
+   "bank_name": "Revolut",
+   "bank_page": "https://www.revolut.com/en-AU/business/business-account-plans/",
+   "bank_terms_page": "https://www.revolut.com/en-AU/legal/business-savings/",
+   "base_rates": [
+    {
+     "bank_wording": "Basic Plan variable interest rate. Interest accrues and is applied daily. Rates may change at any time.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Grow Plan variable interest rate. Interest accrues and is applied daily. Rates may change at any time.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Scale Plan variable interest rate. Interest accrues and is applied daily. Rates may change at any time.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0425",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Enterprise Plan variable interest rate. Interest accrues and is applied daily. Rates may change at any time.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Revolut",
+   "cdr_product_id": "d1849c3e-419a-4251-90d8-c98a6f79e619",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "29704d3a39d8fabe",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.045",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "revolut/d1849c3e-419a-4251-90d8-c98a6f79e619",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Revolut Business Instant Access Savings",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://au-cdr-public.revolut.com/public/cds-au/v1/banking/products/d1849c3e-419a-4251-90d8-c98a6f79e619",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

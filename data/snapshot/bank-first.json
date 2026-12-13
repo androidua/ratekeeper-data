@@ -1,0 +1,793 @@
+{
+ "bank_name": "Bank First",
+ "normaliser_version": 1,
+ "products": {
+  "084cf055-883f-4214-8d86-d99811bba357": {
+   "bank_id": "bank-first",
+   "bank_name": "Bank First",
+   "bank_page": "https://www.bankfirst.com.au/banking/preschool-accounts/savings",
+   "bank_terms_page": "https://www.bankfirst.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.048",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank First Production",
+   "cdr_product_id": "084cf055-883f-4214-8d86-d99811bba357",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "4968cbdf1094ccd2",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-first/084cf055-883f-4214-8d86-d99811bba357",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Preschool Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankfirst.com.au/cds-au/v1/banking/products/084cf055-883f-4214-8d86-d99811bba357",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "2e9788d2-636a-4c59-9f2b-1e23935028ff": {
+   "bank_id": "bank-first",
+   "bank_name": "Bank First",
+   "bank_page": "https://www.bankfirst.com.au/bank-accounts/savings-accounts/first-saver",
+   "bank_terms_page": "https://www.bankfirst.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.049",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "2000",
+     "rate": "0.049",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank First Production",
+   "cdr_product_id": "2e9788d2-636a-4c59-9f2b-1e23935028ff",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "971bcc490c7281e7",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.049",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-first/2e9788d2-636a-4c59-9f2b-1e23935028ff",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 17,
+   "min_age": null,
+   "name": "First Saver Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankfirst.com.au/cds-au/v1/banking/products/2e9788d2-636a-4c59-9f2b-1e23935028ff",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "4bef9078-e3f2-4330-8038-588b7e94ba37": {
+   "bank_id": "bank-first",
+   "bank_name": "Bank First",
+   "bank_page": "https://www.bankfirst.com.au/bank-accounts/preschool-accounts/transact/petty-cash-account",
+   "bank_terms_page": "https://www.bankfirst.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank First Production",
+   "cdr_product_id": "4bef9078-e3f2-4330-8038-588b7e94ba37",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "cab3ade59498f00a",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-first/4bef9078-e3f2-4330-8038-588b7e94ba37",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Preschool Petty Cash Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankfirst.com.au/cds-au/v1/banking/products/4bef9078-e3f2-4330-8038-588b7e94ba37",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "523398f7-b767-446a-b4f7-ee26025a82ba": {
+   "bank_id": "bank-first",
+   "bank_name": "Bank First",
+   "bank_page": "https://www.bankfirst.com.au/bank-accounts/transaction-accounts/pension-account",
+   "bank_terms_page": "https://www.bankfirst.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "48599.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.039",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "149999.99",
+     "method": "PER_TIER",
+     "min": "48600",
+     "rate": "0.039",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "150000",
+     "rate": "0.039",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank First Production",
+   "cdr_product_id": "523398f7-b767-446a-b4f7-ee26025a82ba",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "0dc51dc06f506d69",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.039",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-first/523398f7-b767-446a-b4f7-ee26025a82ba",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Pension Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankfirst.com.au/cds-au/v1/banking/products/523398f7-b767-446a-b4f7-ee26025a82ba",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "5df8fad1-a08c-44bd-9b2f-7e64c32e6c6e": {
+   "bank_id": "bank-first",
+   "bank_name": "Bank First",
+   "bank_page": "https://www.bankfirst.com.au/bank-accounts/school-accounts/everyday-school-account",
+   "bank_terms_page": "https://www.bankfirst.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.029",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank First Production",
+   "cdr_product_id": "5df8fad1-a08c-44bd-9b2f-7e64c32e6c6e",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "fb96f2021ff7920c",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-first/5df8fad1-a08c-44bd-9b2f-7e64c32e6c6e",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "School Everyday Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankfirst.com.au/cds-au/v1/banking/products/5df8fad1-a08c-44bd-9b2f-7e64c32e6c6e",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "6512a9e8-baef-49b8-b8b2-ee2ee97ee50e": {
+   "bank_id": "bank-first",
+   "bank_name": "Bank First",
+   "bank_page": "https://www.bankfirst.com.au/bank-accounts/savings-accounts/first-home-bonus-saver",
+   "bank_terms_page": "https://www.bankfirst.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "0.01",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Bonus interest additional to the base rate is earned when deposits totalling a minimum of $100 and no withdrawals are made in the month.",
+       "cdr_type": "MAX_WITHDRAWAL_AMOUNT",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": "Bonus interest additional to the base rate is earned when deposits totalling a minimum of $100 and no withdrawals are made in the month.",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $100 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "100"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-90f8c299",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "0.01",
+       "rate": "0.055",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus interest additional to the base rate is earned when deposits totalling a minimum of $100 and no withdrawals are made in the calendar month"
+     ]
+    }
+   ],
+   "brand_label": "Bank First Production",
+   "cdr_product_id": "6512a9e8-baef-49b8-b8b2-ee2ee97ee50e",
+   "checklist_status": "structured",
+   "content_hash": "00548530edac093e",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.055",
+    "total_rate": "0.0555",
+    "total_withheld_reason": null
+   },
+   "id": "bank-first/6512a9e8-baef-49b8-b8b2-ee2ee97ee50e",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "First Home Bonus Saver Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankfirst.com.au/cds-au/v1/banking/products/6512a9e8-baef-49b8-b8b2-ee2ee97ee50e",
+   "terms_hash": "09f19721ccabd3ff"
+  },
+  "6690c88c-04b8-4c36-8a56-cec0909f8ad4": {
+   "bank_id": "bank-first",
+   "bank_name": "Bank First",
+   "bank_page": "https://www.bankfirst.com.au/bank-accounts/savings-accounts/christmas-club",
+   "bank_terms_page": "https://www.bankfirst.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0385",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank First Production",
+   "cdr_product_id": "6690c88c-04b8-4c36-8a56-cec0909f8ad4",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "38e3b99d00acf2cf",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0385",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-first/6690c88c-04b8-4c36-8a56-cec0909f8ad4",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Christmas Club Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankfirst.com.au/cds-au/v1/banking/products/6690c88c-04b8-4c36-8a56-cec0909f8ad4",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "7001a0c9-b435-4dae-b386-f1cabd79229f": {
+   "bank_id": "bank-first",
+   "bank_name": "Bank First",
+   "bank_page": "https://www.bankfirst.com.au/bank-accounts/savings-accounts/bonus-saver",
+   "bank_terms_page": "https://www.bankfirst.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "149999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "149999.99",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Bonus interest additional to the base rate is earned when at least one deposit of a minimum of $1.00 and no withdrawals are made in the month.",
+       "cdr_type": "MAX_WITHDRAWAL_AMOUNT",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": "Bonus interest additional to the base rate is earned when at least one deposit of a minimum of $1.00 and no withdrawals are made in the month.",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $1 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "1"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-7473ede2",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "149999.99",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0545",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "149999.99",
+       "rate": "0.0545",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus interest additional to the base rate applies when you make at least one deposit of a minimum of $1.00 and no withdrawals in the calendar month"
+     ]
+    }
+   ],
+   "brand_label": "Bank First Production",
+   "cdr_product_id": "7001a0c9-b435-4dae-b386-f1cabd79229f",
+   "checklist_status": "structured",
+   "content_hash": "aa9ddcb106c317ff",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.0545",
+    "total_rate": "0.055",
+    "total_withheld_reason": null
+   },
+   "id": "bank-first/7001a0c9-b435-4dae-b386-f1cabd79229f",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bonus Saver Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankfirst.com.au/cds-au/v1/banking/products/7001a0c9-b435-4dae-b386-f1cabd79229f",
+   "terms_hash": "d9577c240dfd985b"
+  },
+  "c4738728-0e16-4957-b37b-5547a99d56c4": {
+   "bank_id": "bank-first",
+   "bank_name": "Bank First",
+   "bank_page": "https://www.bankfirst.com.au/bank-accounts/savings-accounts/online-saver",
+   "bank_terms_page": "https://www.bankfirst.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "149999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000",
+     "rate": "0.043",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "150000",
+     "rate": "0.043",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank First Production",
+   "cdr_product_id": "c4738728-0e16-4957-b37b-5547a99d56c4",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "c695df11393134d3",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-first/c4738728-0e16-4957-b37b-5547a99d56c4",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Online Saver Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankfirst.com.au/cds-au/v1/banking/products/c4738728-0e16-4957-b37b-5547a99d56c4",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "d5a0e79e-b820-4629-9e63-1fd43725c0ee": {
+   "bank_id": "bank-first",
+   "bank_name": "Bank First",
+   "bank_page": "https://www.bankfirst.com.au/bank-accounts/preschool-accounts/transact/fund-raising-account",
+   "bank_terms_page": "https://www.bankfirst.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0465",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank First Production",
+   "cdr_product_id": "d5a0e79e-b820-4629-9e63-1fd43725c0ee",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "a50124a28846d8d2",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0465",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-first/d5a0e79e-b820-4629-9e63-1fd43725c0ee",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Preschool Fundraising Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankfirst.com.au/cds-au/v1/banking/products/d5a0e79e-b820-4629-9e63-1fd43725c0ee",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "d74f2aca-fb7e-4fc9-a044-a842eb1430a8": {
+   "bank_id": "bank-first",
+   "bank_name": "Bank First",
+   "bank_page": "https://www.bankfirst.com.au/bank-accounts/preschool-accounts/transact/day-to-day-account",
+   "bank_terms_page": "https://www.bankfirst.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "14999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "29999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "15000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "30000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank First Production",
+   "cdr_product_id": "d74f2aca-fb7e-4fc9-a044-a842eb1430a8",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "dfc9597b8881d2c4",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-first/d74f2aca-fb7e-4fc9-a044-a842eb1430a8",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Preschool Day to Day Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankfirst.com.au/cds-au/v1/banking/products/d74f2aca-fb7e-4fc9-a044-a842eb1430a8",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "e0589ed4-b32b-4d7d-9c60-2ad88b038e11": {
+   "bank_id": "bank-first",
+   "bank_name": "Bank First",
+   "bank_page": "https://www.bankfirst.com.au/bank-accounts/transaction-accounts/first-access-account",
+   "bank_terms_page": "https://www.bankfirst.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0245",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank First Production",
+   "cdr_product_id": "e0589ed4-b32b-4d7d-9c60-2ad88b038e11",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "5ee95b9981ff5dbf",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0245",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-first/e0589ed4-b32b-4d7d-9c60-2ad88b038e11",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 17,
+   "min_age": null,
+   "name": "First Access Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankfirst.com.au/cds-au/v1/banking/products/e0589ed4-b32b-4d7d-9c60-2ad88b038e11",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "f1d7c8a4-9e63-4b2f-8a71-c5e904d2b6ef": {
+   "bank_id": "bank-first",
+   "bank_name": "Bank First",
+   "bank_page": "https://www.bankfirst.com.au/banking/savings-accounts/strong-start-saver",
+   "bank_terms_page": "https://www.bankfirst.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "0.01",
+     "rate": "0.059",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "149999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.059",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "150000",
+     "rate": "0.059",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "999999.99",
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.0475",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "1000000",
+     "rate": "0.0475",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank First Production",
+   "cdr_product_id": "f1d7c8a4-9e63-4b2f-8a71-c5e904d2b6ef",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "dd40bb77a8777295",
+   "customer_type": "personal",
+   "effective_from": "2026-09-01T06:15:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.059",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-first/f1d7c8a4-9e63-4b2f-8a71-c5e904d2b6ef",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 35,
+   "min_age": 15,
+   "name": "Strong Start Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankfirst.com.au/cds-au/v1/banking/products/f1d7c8a4-9e63-4b2f-8a71-c5e904d2b6ef",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "f552452d-7c34-4e49-b18f-85b72bac750f": {
+   "bank_id": "bank-first",
+   "bank_name": "Bank First",
+   "bank_page": "https://www.bankfirst.com.au/banking/preschool-accounts/long-service-sick-leave-provisions",
+   "bank_terms_page": "https://www.bankfirst.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.048",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank First Production",
+   "cdr_product_id": "f552452d-7c34-4e49-b18f-85b72bac750f",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "e956161f47cc2c4a",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.048",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-first/f552452d-7c34-4e49-b18f-85b72bac750f",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Preschool Long Service and Sick Leave Provisions Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankfirst.com.au/cds-au/v1/banking/products/f552452d-7c34-4e49-b18f-85b72bac750f",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

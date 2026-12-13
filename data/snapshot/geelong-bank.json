@@ -1,0 +1,552 @@
+{
+ "bank_name": "Geelong Bank",
+ "normaliser_version": 1,
+ "products": {
+  "S2": {
+   "bank_id": "geelong-bank",
+   "bank_name": "Geelong Bank",
+   "bank_page": "https://geelongbank.com.au/savings-loans/savings-investment-accounts/early-bird-christmas-club-account/",
+   "bank_terms_page": "https://geelongbank.com.au/about-us/disclosures-publications/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0425",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "GEELONG BANK",
+   "cdr_product_id": "S2",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "214cedc35b862793",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0425",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "geelong-bank/S2",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Christmas Club Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://online.geelongbank.com.au/OpenBanking/cds-au/v1/banking/products/S2",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S50": {
+   "bank_id": "geelong-bank",
+   "bank_name": "Geelong Bank",
+   "bank_page": "https://geelongbank.com.au/savings-loans/savings-investment-accounts/young-achievers-savings-account/",
+   "bank_terms_page": "https://geelongbank.com.au/about-us/disclosures-publications/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Bonus interest earned for each month if you make no withdrawals during the month and the account has a deposit during that month."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.021",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "GEELONG BANK",
+   "cdr_product_id": "S50",
+   "checklist_status": "needs_override",
+   "content_hash": "5b10b1e581053775",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.015",
+    "bonus_rate": "0.021",
+    "total_rate": "0.036",
+    "total_withheld_reason": null
+   },
+   "id": "geelong-bank/S50",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 18,
+   "min_age": null,
+   "name": "Young Achiever Savings",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://online.geelongbank.com.au/OpenBanking/cds-au/v1/banking/products/S50",
+   "terms_hash": "1415a6a177b6c0ec"
+  },
+  "S55": {
+   "bank_id": "geelong-bank",
+   "bank_name": "Geelong Bank",
+   "bank_page": "https://geelongbank.com.au/savings-loans/savings-investment-accounts/achieve-savers-account/",
+   "bank_terms_page": "https://geelongbank.com.au/about-us/disclosures-publications/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0145",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.0145",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Bonus interest earned for each month if you make no withdrawals and the account has a deposit during that month."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-5e9242b9",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "4999.99",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0175",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "249999.99",
+       "method": "PER_TIER",
+       "min": "5000",
+       "rate": "0.0175",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus interest earned for each month if you make no withdrawals during the month and the account has a credit balance at all times during that month."
+     ]
+    }
+   ],
+   "brand_label": "GEELONG BANK",
+   "cdr_product_id": "S55",
+   "checklist_status": "needs_override",
+   "content_hash": "d6aaf36263972a88",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": "0.0175",
+    "total_rate": "0.0176",
+    "total_withheld_reason": null
+   },
+   "id": "geelong-bank/S55",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Achieve Saver",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://online.geelongbank.com.au/OpenBanking/cds-au/v1/banking/products/S55",
+   "terms_hash": "908cc1f6f94b48a7"
+  },
+  "S65": {
+   "bank_id": "geelong-bank",
+   "bank_name": "Geelong Bank",
+   "bank_page": "https://geelongbank.com.au/savings-loans/savings-investment-accounts/senior-savers-account/",
+   "bank_terms_page": "https://geelongbank.com.au/about-us/disclosures-publications/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.018",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49200.99",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.019",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "49201",
+     "rate": "0.0195",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.0215",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "GEELONG BANK",
+   "cdr_product_id": "S65",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "9675a06ecb6d004c",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.018",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "geelong-bank/S65",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Senior Savers",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://online.geelongbank.com.au/OpenBanking/cds-au/v1/banking/products/S65",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S70": {
+   "bank_id": "geelong-bank",
+   "bank_name": "Geelong Bank",
+   "bank_page": "https://geelongbank.com.au/savings-loans/savings-investment-accounts/online-saver-account/",
+   "bank_terms_page": "https://geelongbank.com.au/about-us/disclosures-publications/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "0.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "GEELONG BANK",
+   "cdr_product_id": "S70",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "5f21c1044f7c7ccc",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "geelong-bank/S70",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Online Saver Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://online.geelongbank.com.au/OpenBanking/cds-au/v1/banking/products/S70",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S75": {
+   "bank_id": "geelong-bank",
+   "bank_name": "Geelong Bank",
+   "bank_page": "https://geelongbank.com.au/savings-loans/savings-investment-accounts/superfund-maximiser-account/",
+   "bank_terms_page": "https://geelongbank.com.au/about-us/disclosures-publications/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "0.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "1",
+     "rate": "0.047",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "GEELONG BANK",
+   "cdr_product_id": "S75",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "994d0fefc9441158",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "geelong-bank/S75",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Superfund Maximiser",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://online.geelongbank.com.au/OpenBanking/cds-au/v1/banking/products/S75",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S8": {
+   "bank_id": "geelong-bank",
+   "bank_name": "Geelong Bank",
+   "bank_page": "https://geelongbank.com.au/savings-loans/home-loans/affinity-home-loan/affinity-saver-account/",
+   "bank_terms_page": "https://geelongbank.com.au/about-us/disclosures-publications/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "100000",
+     "method": "PER_TIER",
+     "min": "2000",
+     "rate": "0.0485",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "100000.01",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "GEELONG BANK",
+   "cdr_product_id": "S8",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "bb26c1eae034880a",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "geelong-bank/S8",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Affinity Savers",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://online.geelongbank.com.au/OpenBanking/cds-au/v1/banking/products/S8",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S80": {
+   "bank_id": "geelong-bank",
+   "bank_name": "Geelong Bank",
+   "bank_page": "https://geelongbank.com.au/savings-loans/savings-investment-accounts/isaver-account/",
+   "bank_terms_page": "https://geelongbank.com.au/about-us/disclosures-publications/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.014",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.014",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Bonus interest earned for each month if you make no withdrawals during the month and the account has a deposit during that month."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $200 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "200"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "WITHDRAWAL_RULE_ONLY_IN_TEXT"
+     ],
+     "key": "b-7819c3e1",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "200"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "249999.99",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0181",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "250000",
+       "rate": "0",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Simply deposit a minimum of $200 per month to earn bonus interest."
+     ]
+    }
+   ],
+   "brand_label": "GEELONG BANK",
+   "cdr_product_id": "S80",
+   "checklist_status": "needs_override",
+   "content_hash": "07f6ce1380022387",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.014",
+    "bonus_rate": "0.0181",
+    "total_rate": "0.0321",
+    "total_withheld_reason": null
+   },
+   "id": "geelong-bank/S80",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "iSaver",
+   "other_rates": [],
+   "review_flags": [
+    "WITHDRAWAL_RULE_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://online.geelongbank.com.au/OpenBanking/cds-au/v1/banking/products/S80",
+   "terms_hash": "dc36f4cd83d38700"
+  }
+ }
+}

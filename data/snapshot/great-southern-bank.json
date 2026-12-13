@@ -1,0 +1,420 @@
+{
+ "bank_name": "Great Southern Bank",
+ "normaliser_version": 1,
+ "products": {
+  "2000-2000": {
+   "bank_id": "great-southern-bank",
+   "bank_name": "Great Southern Bank",
+   "bank_page": "https://www.greatsouthernbank.com.au/bank-and-save/savings-accounts/youth-esaver-account",
+   "bank_terms_page": "https://www.greatsouthernbank.com.au/gitc",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated on daily balances and paid monthly. Rate applies on a stepped basis.",
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.06",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated on daily balances and paid monthly. Rate applies on a stepped basis.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Great Southern Bank",
+   "cdr_product_id": "2000-2000",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "394f1e0879e9a170",
+   "customer_type": "personal",
+   "effective_from": "2019-12-31T14:00:00.00000Z",
+   "effective_to": "2030-12-31T13:59:59.00000Z",
+   "headline": {
+    "base_rate": "0.06",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "great-southern-bank/2000-2000",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 17,
+   "min_age": null,
+   "name": "Youth eSaver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.open-banking.greatsouthernbank.com.au/cds-au/v1/banking/products/2000-2000",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "2000-2600": {
+   "bank_id": "great-southern-bank",
+   "bank_name": "Great Southern Bank",
+   "bank_page": "https://www.greatsouthernbank.com.au/bank-and-save/everyday-accounts/everyday-50-account",
+   "bank_terms_page": "https://www.greatsouthernbank.com.au/gitc",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated on daily balances and paid monthly. Rate applies on a stepped basis.",
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated on daily balances and paid monthly. Rate applies on a stepped basis.",
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0175",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated on daily balances and paid monthly. Rate applies on a stepped basis.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Great Southern Bank",
+   "cdr_product_id": "2000-2600",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "c4b95266b758f418",
+   "customer_type": "personal",
+   "effective_from": "2019-12-31T14:00:00.00000Z",
+   "effective_to": "2030-12-31T13:59:59.00000Z",
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "great-southern-bank/2000-2600",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 50,
+   "name": "Everyday 50+ Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.open-banking.greatsouthernbank.com.au/cds-au/v1/banking/products/2000-2600",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "2000-2700": {
+   "bank_id": "great-southern-bank",
+   "bank_name": "Great Southern Bank",
+   "bank_page": "https://www.greatsouthernbank.com.au/banking/savings-accounts/everyday-saver",
+   "bank_terms_page": "https://www.greatsouthernbank.com.au/gitc",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated on daily balances and paid monthly. Rate applies on a stepped basis.",
+     "max": "750000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.053",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated on daily balances and paid monthly. Rate applies on a stepped basis.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "750000.01",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Great Southern Bank",
+   "cdr_product_id": "2000-2700",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "b46085410d7b858b",
+   "customer_type": "personal",
+   "effective_from": "2024-09-07T14:00:00.00000Z",
+   "effective_to": "2030-12-30T14:00:00.00000Z",
+   "headline": {
+    "base_rate": "0.053",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "great-southern-bank/2000-2700",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Everyday Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.open-banking.greatsouthernbank.com.au/cds-au/v1/banking/products/2000-2700",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "2000-3100": {
+   "bank_id": "great-southern-bank",
+   "bank_name": "Great Southern Bank",
+   "bank_page": "https://www.greatsouthernbank.com.au/bank-and-save/savings-accounts/home-saver",
+   "bank_terms_page": "https://www.greatsouthernbank.com.au/gitc",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily on whole balances and paid monthly. The base rate of interest is payable on the whole balance held in your account.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Receive bonus interest on balances up to $100,000 when you deposit $2,000 or more each month into your Everyday Edge Account from a non-Great Southern Bank account and make five or more Visa Debit Card purchases."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT",
+      "OTHER_ACCOUNT_INVOLVED",
+      "DEPOSIT_SOURCE_IN_TEXT"
+     ],
+     "key": "b-bc44789d",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "2000"
+      },
+      {
+       "type": "MIN_PURCHASES",
+       "value": "5"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "100000",
+       "method": "WHOLE_BALANCE",
+       "min": "1",
+       "rate": "0.0525",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Receive bonus interest on balances up to $100,000 when you deposit $2,000 or more each month into your Everyday Edge Account from a non-Great Southern Bank account and make five or more Visa Debit Card purchases."
+     ]
+    }
+   ],
+   "brand_label": "Great Southern Bank",
+   "cdr_product_id": "2000-3100",
+   "checklist_status": "needs_override",
+   "content_hash": "e1dd263322332904",
+   "customer_type": "personal",
+   "effective_from": "2021-06-12T14:01:00.00000Z",
+   "effective_to": "2030-12-31T13:59:59.00000Z",
+   "headline": {
+    "base_rate": "0.005",
+    "bonus_rate": "0.0525",
+    "total_rate": "0.0575",
+    "total_withheld_reason": null
+   },
+   "id": "great-southern-bank/2000-3100",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Home Saver",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT",
+    "DEPOSIT_SOURCE_IN_TEXT",
+    "OTHER_ACCOUNT_INVOLVED"
+   ],
+   "source_url": "https://api.open-banking.greatsouthernbank.com.au/cds-au/v1/banking/products/2000-3100",
+   "terms_hash": "bc6d9d3aa6b4f480"
+  },
+  "2000-3200": {
+   "bank_id": "great-southern-bank",
+   "bank_name": "Great Southern Bank",
+   "bank_page": "https://www.greatsouthernbank.com.au/bank-and-save/savings-accounts/goal-saver",
+   "bank_terms_page": "https://www.greatsouthernbank.com.au/gitc",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily on whole balances and paid monthly. The base rate of interest is payable on the whole balance held in your account.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "For customers aged 18 to 24 years old. Receive bonus interest on balances up to $50,000 when you deposit $500 or more each month into your Everyday Edge Account from a non-Great Southern Bank account and make five or more Visa Debit Card purchases."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT",
+      "DIFFERS_BY_AGE",
+      "OTHER_ACCOUNT_INVOLVED",
+      "DEPOSIT_SOURCE_IN_TEXT"
+     ],
+     "key": "b-296dcbbe",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "500"
+      },
+      {
+       "type": "MIN_PURCHASES",
+       "value": "5"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "50000",
+       "method": "WHOLE_BALANCE",
+       "min": "1",
+       "rate": "0.0535",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Receive bonus interest on balances up to $50,000 when you deposit $500 or more each month into your Everyday Edge Account from a non-Great Southern Bank account and make five or more Visa Debit Card purchases."
+     ]
+    }
+   ],
+   "brand_label": "Great Southern Bank",
+   "cdr_product_id": "2000-3200",
+   "checklist_status": "needs_override",
+   "content_hash": "102fab22251e1e20",
+   "customer_type": "personal",
+   "effective_from": "2022-03-26T14:00:00.00000Z",
+   "effective_to": "2030-12-31T13:59:59.00000Z",
+   "headline": {
+    "base_rate": "0.005",
+    "bonus_rate": "0.0535",
+    "total_rate": "0.0585",
+    "total_withheld_reason": null
+   },
+   "id": "great-southern-bank/2000-3200",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 24,
+   "min_age": 18,
+   "name": "Goal Saver",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT",
+    "DEPOSIT_SOURCE_IN_TEXT",
+    "DIFFERS_BY_AGE",
+    "OTHER_ACCOUNT_INVOLVED"
+   ],
+   "source_url": "https://api.open-banking.greatsouthernbank.com.au/cds-au/v1/banking/products/2000-3200",
+   "terms_hash": "5033404e618c11a2"
+  },
+  "2000-3400": {
+   "bank_id": "great-southern-bank",
+   "bank_name": "Great Southern Bank",
+   "bank_page": "https://www.greatsouthernbank.com.au/banking/savings-accounts/future-saver",
+   "bank_terms_page": "https://www.greatsouthernbank.com.au/gitc",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily on whole balances and paid monthly. The base rate of interest is payable on the whole balance held in your account.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Receive a stepped bonus rate if the balance of the Future Saver account increases by $250 by the end of each calendar month"
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-f01bbad8",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "value": "250"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "500000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0525",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "500000.01",
+       "rate": "0.039",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Rate applies on a stepped basis. Bonus interest is applied on top of the base rate if the balance of the Future Saver account increases by $250 by the end of each calendar month (excluding interest payments, withholding tax and fees)."
+     ]
+    }
+   ],
+   "brand_label": "Great Southern Bank",
+   "cdr_product_id": "2000-3400",
+   "checklist_status": "needs_override",
+   "content_hash": "6345c5e5f00fc61c",
+   "customer_type": "personal",
+   "effective_from": "2024-09-07T14:00:00.00000Z",
+   "effective_to": "2030-12-30T14:00:00.00000Z",
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.0525",
+    "total_rate": "0.0535",
+    "total_withheld_reason": null
+   },
+   "id": "great-southern-bank/2000-3400",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Future Saver",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://api.open-banking.greatsouthernbank.com.au/cds-au/v1/banking/products/2000-3400",
+   "terms_hash": "8557e096b1fa6948"
+  }
+ }
+}

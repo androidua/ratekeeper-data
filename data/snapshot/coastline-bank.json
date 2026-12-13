@@ -1,0 +1,324 @@
+{
+ "bank_name": "Coastline Bank",
+ "normaliser_version": 1,
+ "products": {
+  "111": {
+   "bank_id": "coastline-bank",
+   "bank_name": "Coastline Bank",
+   "bank_page": "https://www.coastline.com.au/personal/savings-accounts",
+   "bank_terms_page": "https://www.coastline.com.au/conditions-of-use/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "0.01",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "20000000.01",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Coastline",
+   "cdr_product_id": "111",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "23e69d85937f316b",
+   "customer_type": "personal",
+   "effective_from": "2023-10-11T13:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.03",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "coastline-bank/111",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Coastline Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.coastline.com.au/cds-au/v1/banking/products/111",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "14": {
+   "bank_id": "coastline-bank",
+   "bank_name": "Coastline Bank",
+   "bank_page": "https://www.coastline.com.au/personal/savings-accounts",
+   "bank_terms_page": "https://www.coastline.com.au/conditions-of-use/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1000",
+     "rate": "0.0195",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Coastline",
+   "cdr_product_id": "14",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "c5a5ca91f3c8a2ee",
+   "customer_type": "personal",
+   "effective_from": "2006-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0195",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "coastline-bank/14",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Christmas Club",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.coastline.com.au/cds-au/v1/banking/products/14",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "2": {
+   "bank_id": "coastline-bank",
+   "bank_name": "Coastline Bank",
+   "bank_page": "https://www.coastline.com.au/personal/gold-benefits-club",
+   "bank_terms_page": "https://www.coastline.com.au/conditions-of-use/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "24999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "25000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.031",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Coastline",
+   "cdr_product_id": "2",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "3c43fbfe8ffffa6c",
+   "customer_type": "personal",
+   "effective_from": "2006-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "coastline-bank/2",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 50,
+   "name": "Gold Benefits Savings",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.coastline.com.au/cds-au/v1/banking/products/2",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "3": {
+   "bank_id": "coastline-bank",
+   "bank_name": "Coastline Bank",
+   "bank_page": "https://www.coastline.com.au/personal/savings-accounts",
+   "bank_terms_page": "https://www.coastline.com.au/conditions-of-use/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "24999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.004",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "25000",
+     "rate": "0.004",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.004",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Coastline",
+   "cdr_product_id": "3",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "35b1001fa20565a2",
+   "customer_type": "personal",
+   "effective_from": "2006-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.004",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "coastline-bank/3",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bonus Reward Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.coastline.com.au/cds-au/v1/banking/products/3",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "57": {
+   "bank_id": "coastline-bank",
+   "bank_name": "Coastline Bank",
+   "bank_page": "https://www.coastline.com.au/personal/kids-and-youth-accounts",
+   "bank_terms_page": "https://www.coastline.com.au/conditions-of-use/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "10000",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "20000",
+     "method": "WHOLE_BALANCE",
+     "min": "10000.01",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "20000.01",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Coastline",
+   "cdr_product_id": "57",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "0d5f7708a95e6363",
+   "customer_type": "personal",
+   "effective_from": "2019-05-26T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.035",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "coastline-bank/57",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 12,
+   "min_age": null,
+   "name": "Cubs Access Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.coastline.com.au/cds-au/v1/banking/products/57",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "59": {
+   "bank_id": "coastline-bank",
+   "bank_name": "Coastline Bank",
+   "bank_page": "https://www.coastline.com.au/personal/kids-and-youth-accounts",
+   "bank_terms_page": "https://www.coastline.com.au/conditions-of-use/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "10000",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "20000",
+     "method": "WHOLE_BALANCE",
+     "min": "10000.01",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "20000.01",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Coastline",
+   "cdr_product_id": "59",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "201121f4e2a3cba9",
+   "customer_type": "personal",
+   "effective_from": "2019-05-27T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.035",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "coastline-bank/59",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 18,
+   "min_age": 12,
+   "name": "Kickstart Access Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.coastline.com.au/cds-au/v1/banking/products/59",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

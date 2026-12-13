@@ -1,0 +1,686 @@
+{
+ "bank_name": "Arab Bank Australia Limited",
+ "normaliser_version": 1,
+ "products": {
+  "BOSA01": {
+   "bank_id": "arab-bank-australia-limited",
+   "bank_name": "Arab Bank Australia Limited",
+   "bank_page": "https://www.arabbank.com.au/business/accounts/online-savings-account",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.003",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "2999",
+     "method": "WHOLE_BALANCE",
+     "min": "2000",
+     "rate": "0.003",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "WHOLE_BALANCE",
+     "min": "3000",
+     "rate": "0.003",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.003",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.003",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.003",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.003",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.032",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "999999",
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.0075",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1000000",
+     "rate": "0.0075",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Arab Bank Australia Ltd Prod",
+   "cdr_product_id": "BOSA01",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "1fc759d97f920a18",
+   "customer_type": "business",
+   "effective_from": "2020-08-16T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.003",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "arab-bank-australia-limited/BOSA01",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Online Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.arabbank.com.au/cds-au/v1/banking/products/BOSA01",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "CMA01": {
+   "bank_id": "arab-bank-australia-limited",
+   "bank_name": "Arab Bank Australia Limited",
+   "bank_page": "https://www.arabbank.com.au/personal/transaction-investment-accounts/cash-management-account",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.003",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.004",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Arab Bank Australia Ltd Prod",
+   "cdr_product_id": "CMA01",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "41018ca67af9d596",
+   "customer_type": "personal",
+   "effective_from": "2020-08-16T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "arab-bank-australia-limited/CMA01",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Cash Management Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.arabbank.com.au/cds-au/v1/banking/products/CMA01",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "POSA01": {
+   "bank_id": "arab-bank-australia-limited",
+   "bank_name": "Arab Bank Australia Limited",
+   "bank_page": "https://www.arabbank.com.au/personal/transaction-investment-accounts/personal-online-savings-account",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "2999",
+     "method": "WHOLE_BALANCE",
+     "min": "2000",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "WHOLE_BALANCE",
+     "min": "3000",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0485",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0485",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.0485",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "999999",
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.0495",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1000000",
+     "rate": "0.0495",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Arab Bank Australia Ltd Prod",
+   "cdr_product_id": "POSA01",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "3fd2fc72c07c4339",
+   "customer_type": "personal",
+   "effective_from": "2020-08-16T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.03",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "arab-bank-australia-limited/POSA01",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Personal Online Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.arabbank.com.au/cds-au/v1/banking/products/POSA01",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "STACHF01": {
+   "bank_id": "arab-bank-australia-limited",
+   "bank_name": "Arab Bank Australia Limited",
+   "bank_page": "https://www.arabbank.com.au/personal/foreign-exchange/statement-account",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Arab Bank Australia Ltd Prod",
+   "cdr_product_id": "STACHF01",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "fbb8bc53eb5cf650",
+   "customer_type": "personal",
+   "effective_from": "2020-08-16T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "arab-bank-australia-limited/STACHF01",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Foreign Currency Statement Account (CHF)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.arabbank.com.au/cds-au/v1/banking/products/STACHF01",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "STAEUR01": {
+   "bank_id": "arab-bank-australia-limited",
+   "bank_name": "Arab Bank Australia Limited",
+   "bank_page": "https://www.arabbank.com.au/personal/foreign-exchange/statement-account",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Arab Bank Australia Ltd Prod",
+   "cdr_product_id": "STAEUR01",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "6a1c4786e2e13e05",
+   "customer_type": "personal",
+   "effective_from": "2020-08-16T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "arab-bank-australia-limited/STAEUR01",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Foreign Currency Statement Account (EUR)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.arabbank.com.au/cds-au/v1/banking/products/STAEUR01",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "STASTUDENT01": {
+   "bank_id": "arab-bank-australia-limited",
+   "bank_name": "Arab Bank Australia Limited",
+   "bank_page": "https://www.arabbank.com.au/personal/transaction-investment-accounts/student-account",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999",
+     "method": "WHOLE_BALANCE",
+     "min": "2000",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Arab Bank Australia Ltd Prod",
+   "cdr_product_id": "STASTUDENT01",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "dbdd32698a60c5c4",
+   "customer_type": "personal",
+   "effective_from": "2020-08-16T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0025",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "arab-bank-australia-limited/STASTUDENT01",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Statement (Student) Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.arabbank.com.au/cds-au/v1/banking/products/STASTUDENT01",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "STAUSD01": {
+   "bank_id": "arab-bank-australia-limited",
+   "bank_name": "Arab Bank Australia Limited",
+   "bank_page": "https://www.arabbank.com.au/personal/foreign-exchange/statement-account",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999",
+     "method": "WHOLE_BALANCE",
+     "min": "2000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Arab Bank Australia Ltd Prod",
+   "cdr_product_id": "STAUSD01",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "8f4fd7def4e3f829",
+   "customer_type": "personal",
+   "effective_from": "2020-08-16T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "arab-bank-australia-limited/STAUSD01",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Foreign Currency Statement Account (USD)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.arabbank.com.au/cds-au/v1/banking/products/STAUSD01",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Stmt01": {
+   "bank_id": "arab-bank-australia-limited",
+   "bank_name": "Arab Bank Australia Limited",
+   "bank_page": "https://www.arabbank.com.au/personal/transaction-investment-accounts/statement-account",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": "*Rates are subject to change without Notice. All rates available are for Australian Dollar Deposits Only. For a list of fees and Charges visit our website arabbank.com.au.",
+     "max": "1999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "*Rates are subject to change without Notice. All rates available are for Australian Dollar Deposits Only. For a list of fees and Charges visit our website arabbank.com.au.",
+     "max": "9999",
+     "method": "WHOLE_BALANCE",
+     "min": "2000",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "*Rates are subject to change without Notice. All rates available are for Australian Dollar Deposits Only. For a list of fees and Charges visit our website arabbank.com.au.",
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "*Rates are subject to change without Notice. All rates available are for Australian Dollar Deposits Only. For a list of fees and Charges visit our website arabbank.com.au.",
+     "max": "99999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "*Rates are subject to change without Notice. All rates available are for Australian Dollar Deposits Only. For a list of fees and Charges visit our website arabbank.com.au.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Arab Bank Australia Ltd Prod",
+   "cdr_product_id": "Stmt01",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "9db8dfb5c6b66d84",
+   "customer_type": "personal",
+   "effective_from": "2020-08-16T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0025",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "arab-bank-australia-limited/Stmt01",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Statement Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.arabbank.com.au/cds-au/v1/banking/products/Stmt01",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

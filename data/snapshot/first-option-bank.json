@@ -1,0 +1,873 @@
+{
+ "bank_name": "First Option Bank",
+ "normaliser_version": 1,
+ "products": {
+  "BILLS_ACCOUNT": {
+   "bank_id": "first-option-bank",
+   "bank_name": "First Option Bank",
+   "bank_page": "https://firstoptionbank.com.au/accounts",
+   "bank_terms_page": "https://firstoptionbank.com.au/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "FIRST OPTION BANK",
+   "cdr_product_id": "BILLS_ACCOUNT",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "908b0b10c0be7c65",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "first-option-bank/BILLS_ACCOUNT",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bills Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://internetbanking.firstoption.com.au/OpenBanking/cds-au/v1/banking/products/BILLS_ACCOUNT",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "BONUS_SAVER": {
+   "bank_id": "first-option-bank",
+   "bank_name": "First Option Bank",
+   "bank_page": "https://firstoptionbank.com.au/accounts/",
+   "bank_terms_page": "https://firstoptionbank.com.au/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "2000000",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "2000000.01",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "2000000",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.04",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "2000000.01",
+       "rate": "0.04",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "FIRST OPTION BANK",
+   "cdr_product_id": "BONUS_SAVER",
+   "checklist_status": "needs_override",
+   "content_hash": "4afbefd8811ec0a1",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.04",
+    "total_rate": "0.0405",
+    "total_withheld_reason": null
+   },
+   "id": "first-option-bank/BONUS_SAVER",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "Bonus Saver",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://internetbanking.firstoption.com.au/OpenBanking/cds-au/v1/banking/products/BONUS_SAVER",
+   "terms_hash": "b2a4387c1b9ea6df"
+  },
+  "BUSINESS_CASH_HUB": {
+   "bank_id": "first-option-bank",
+   "bank_name": "First Option Bank",
+   "bank_page": null,
+   "bank_terms_page": "https://firstoptionbank.com.au/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "5000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000.01",
+     "rate": "0.01",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "FIRST OPTION BANK",
+   "cdr_product_id": "BUSINESS_CASH_HUB",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "47efc213e07b2b42",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "first-option-bank/BUSINESS_CASH_HUB",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "BUSINESS CASH HUB",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://internetbanking.firstoption.com.au/OpenBanking/cds-au/v1/banking/products/BUSINESS_CASH_HUB",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "CASH_MANAGEMENT": {
+   "bank_id": "first-option-bank",
+   "bank_name": "First Option Bank",
+   "bank_page": null,
+   "bank_terms_page": "https://firstoptionbank.com.au/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "5000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "5000.01",
+     "rate": "0.027",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "100000",
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "100000.01",
+     "rate": "0.034",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "FIRST OPTION BANK",
+   "cdr_product_id": "CASH_MANAGEMENT",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "7b2578060efa2fac",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.025",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "first-option-bank/CASH_MANAGEMENT",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 1,
+   "name": "CASH MANAGEMENT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://internetbanking.firstoption.com.au/OpenBanking/cds-au/v1/banking/products/CASH_MANAGEMENT",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "CHRISTMAS_SAVER": {
+   "bank_id": "first-option-bank",
+   "bank_name": "First Option Bank",
+   "bank_page": "https://firstoptionbank.com.au/accounts/",
+   "bank_terms_page": "https://firstoptionbank.com.au/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0275",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "FIRST OPTION BANK",
+   "cdr_product_id": "CHRISTMAS_SAVER",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "269eb9eb9ca9d856",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0275",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "first-option-bank/CHRISTMAS_SAVER",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "CHRISTMAS SAVER",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://internetbanking.firstoption.com.au/OpenBanking/cds-au/v1/banking/products/CHRISTMAS_SAVER",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "GST_TAX_SAVER": {
+   "bank_id": "first-option-bank",
+   "bank_name": "First Option Bank",
+   "bank_page": null,
+   "bank_terms_page": "https://firstoptionbank.com.au/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "FIRST OPTION BANK",
+   "cdr_product_id": "GST_TAX_SAVER",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "aad2cef1cf058e46",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "first-option-bank/GST_TAX_SAVER",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "GST/TAX SAVER",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://internetbanking.firstoption.com.au/OpenBanking/cds-au/v1/banking/products/GST_TAX_SAVER",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "KIDS_BONUS_SAVER": {
+   "bank_id": "first-option-bank",
+   "bank_name": "First Option Bank",
+   "bank_page": "https://firstoptionbank.com.au/accounts/",
+   "bank_terms_page": "https://firstoptionbank.com.au/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "10000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "10000.01",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "10000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0575",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "10000.01",
+       "rate": "0.008",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "FIRST OPTION BANK",
+   "cdr_product_id": "KIDS_BONUS_SAVER",
+   "checklist_status": "needs_override",
+   "content_hash": "fb5247eb4191033c",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.0575",
+    "total_rate": "0.058",
+    "total_withheld_reason": null
+   },
+   "id": "first-option-bank/KIDS_BONUS_SAVER",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 17,
+   "min_age": null,
+   "name": "KIDS BONUS SAVER",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://internetbanking.firstoption.com.au/OpenBanking/cds-au/v1/banking/products/KIDS_BONUS_SAVER",
+   "terms_hash": "b2a4387c1b9ea6df"
+  },
+  "PAY_ACCOUNT": {
+   "bank_id": "first-option-bank",
+   "bank_name": "First Option Bank",
+   "bank_page": "https://firstoptionbank.com.au/accounts/",
+   "bank_terms_page": "https://firstoptionbank.com.au/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "FIRST OPTION BANK",
+   "cdr_product_id": "PAY_ACCOUNT",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "46247aecf7512edd",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "first-option-bank/PAY_ACCOUNT",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Spend Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://internetbanking.firstoption.com.au/OpenBanking/cds-au/v1/banking/products/PAY_ACCOUNT",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "RETIREMENT_ACCESS": {
+   "bank_id": "first-option-bank",
+   "bank_name": "First Option Bank",
+   "bank_page": null,
+   "bank_terms_page": "https://firstoptionbank.com.au/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "5000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "5000.01",
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.04",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "FIRST OPTION BANK",
+   "cdr_product_id": "RETIREMENT_ACCESS",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "13e80fd1a070708e",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "first-option-bank/RETIREMENT_ACCESS",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "RETIREMENT ACCESS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://internetbanking.firstoption.com.au/OpenBanking/cds-au/v1/banking/products/RETIREMENT_ACCESS",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S11_RETIREMENT_ACCESS": {
+   "bank_id": "first-option-bank",
+   "bank_name": "First Option Bank",
+   "bank_page": null,
+   "bank_terms_page": "https://firstoptionbank.com.au/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "FIRST OPTION BANK",
+   "cdr_product_id": "S11_RETIREMENT_ACCESS",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "8e3af70748e9d211",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "first-option-bank/S11_RETIREMENT_ACCESS",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "S11 RETIREMENT ACCESS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://internetbanking.firstoption.com.au/OpenBanking/cds-au/v1/banking/products/S11_RETIREMENT_ACCESS",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "SAVE_ACCOUNT": {
+   "bank_id": "first-option-bank",
+   "bank_name": "First Option Bank",
+   "bank_page": "https://firstoptionbank.com.au/accounts/",
+   "bank_terms_page": "https://firstoptionbank.com.au/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "2000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0075",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "2000.01",
+     "rate": "0.056",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.05",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "FIRST OPTION BANK",
+   "cdr_product_id": "SAVE_ACCOUNT",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "53cb2b8c654e41f4",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0075",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "first-option-bank/SAVE_ACCOUNT",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Save Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://internetbanking.firstoption.com.au/OpenBanking/cds-au/v1/banking/products/SAVE_ACCOUNT",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "SAVINGSPLUSBONUS": {
+   "bank_id": "first-option-bank",
+   "bank_name": "First Option Bank",
+   "bank_page": "https://firstoptionbank.com.au/term-deposits/",
+   "bank_terms_page": "https://firstoptionbank.com.au/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Earn Bonus interest on your savings account when you deposit $100 per month with no withdrawals"
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "100"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.056",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "250000.01",
+       "rate": "0.0475",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "FIRST OPTION BANK",
+   "cdr_product_id": "SAVINGSPLUSBONUS",
+   "checklist_status": "needs_override",
+   "content_hash": "daaecea3b8cb332e",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0025",
+    "bonus_rate": "0.056",
+    "total_rate": "0.0585",
+    "total_withheld_reason": null
+   },
+   "id": "first-option-bank/SAVINGSPLUSBONUS",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 16,
+   "min_age": null,
+   "name": "SAVINGS + BONUS",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://internetbanking.firstoption.com.au/OpenBanking/cds-au/v1/banking/products/SAVINGSPLUSBONUS",
+   "terms_hash": "b0750855bfb214c1"
+  },
+  "SMART_START_ACCESS_SAVER": {
+   "bank_id": "first-option-bank",
+   "bank_name": "First Option Bank",
+   "bank_page": null,
+   "bank_terms_page": "https://firstoptionbank.com.au/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "1000.01",
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "FIRST OPTION BANK",
+   "cdr_product_id": "SMART_START_ACCESS_SAVER",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "5447061303453e86",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "first-option-bank/SMART_START_ACCESS_SAVER",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 24,
+   "min_age": 13,
+   "name": "Smart Start Access Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://internetbanking.firstoption.com.au/OpenBanking/cds-au/v1/banking/products/SMART_START_ACCESS_SAVER",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "SPECIAL_PURPOSE": {
+   "bank_id": "first-option-bank",
+   "bank_name": "First Option Bank",
+   "bank_page": "https://firstoptionbank.com.au/accounts/",
+   "bank_terms_page": "https://firstoptionbank.com.au/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "FIRST OPTION BANK",
+   "cdr_product_id": "SPECIAL_PURPOSE",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "283c54a2b22b6f98",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "first-option-bank/SPECIAL_PURPOSE",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Special Purpose",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://internetbanking.firstoption.com.au/OpenBanking/cds-au/v1/banking/products/SPECIAL_PURPOSE",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Super_Cash_Hub": {
+   "bank_id": "first-option-bank",
+   "bank_name": "First Option Bank",
+   "bank_page": null,
+   "bank_terms_page": "https://firstoptionbank.com.au/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "5000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000.01",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "FIRST OPTION BANK",
+   "cdr_product_id": "Super_Cash_Hub",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "544b9fe605c81d0b",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "first-option-bank/Super_Cash_Hub",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Super Cash Hub",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://internetbanking.firstoption.com.au/OpenBanking/cds-au/v1/banking/products/Super_Cash_Hub",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

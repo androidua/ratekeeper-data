@@ -1,0 +1,333 @@
+{
+ "bank_name": "MyState Bank",
+ "normaliser_version": 1,
+ "products": {
+  "13002307": {
+   "bank_id": "mystate-bank",
+   "bank_name": "MyState Bank",
+   "bank_page": null,
+   "bank_terms_page": "https://mystate.com.au/wp-content/uploads/terms.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Variable interest rate paid on the portion of the balance for existing customers and introductory period expiration Rates calculated daily, paid monthly",
+     "max": "500000",
+     "method": "PER_TIER",
+     "min": "1",
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Variable interest rate paid on portion of balance rates calculated daily and paid monthly",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "500000.01",
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "My State PM Production",
+   "cdr_product_id": "13002307",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "30331d81059b6f48",
+   "customer_type": "personal",
+   "effective_from": "2025-12-03T07:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.055",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "mystate-bank/13002307",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": null,
+       "kind": "unknown",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P4M",
+     "flags": [],
+     "key": "b-45dd96ff",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": "500000",
+       "method": "PER_TIER",
+       "min": "1",
+       "rate": "0.003",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Variable interest rate paid for the first four months for new customers"
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Hello Saver account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.mystate.com.au/cds-au/v1/banking/products/13002307",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "51dd511c-abf8-4aaa-941c-631a26848111": {
+   "bank_id": "mystate-bank",
+   "bank_name": "MyState Bank",
+   "bank_page": "https://mystate.com.au/legal/",
+   "bank_terms_page": "https://mystate.com.au/legal/",
+   "base_rates": [
+    {
+     "bank_wording": "Tiered interest rate is calculated on the credit balance of the account with the highest rate paid on the whole balance.",
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Tiered interest rate is calculated on the credit balance of the account with the highest rate paid on the whole balance.",
+     "max": "500000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Tiered interest rate is calculated on the credit balance of the account with the highest rate paid on the whole balance.",
+     "max": "750000",
+     "method": "PER_TIER",
+     "min": "500000.01",
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Tiered interest rate is calculated on the credit balance of the account with the highest rate paid on the whole balance.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "750000.01",
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "My State PM Production",
+   "cdr_product_id": "51dd511c-abf8-4aaa-941c-631a26848111",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "db164d80860f3c80",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.045",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "mystate-bank/51dd511c-abf8-4aaa-941c-631a26848111",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "E&P High Yield Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.mystate.com.au/cds-au/v1/banking/products/51dd511c-abf8-4aaa-941c-631a26848111",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "587ef585-7b27-49aa-8ef7-887a96e92005": {
+   "bank_id": "mystate-bank",
+   "bank_name": "MyState Bank",
+   "bank_page": "https://mystate.com.au/business/savings-investments/business-online-saver/",
+   "bank_terms_page": "https://mystate.com.au/legal/",
+   "base_rates": [
+    {
+     "bank_wording": "Tiered interest rate is calculated on the credit balance of the account with the highest rate paid on the whole balance.",
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Tiered interest rate is calculated on the credit balance of the account with the highest rate paid on the whole balance.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.006",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "My State PM Production",
+   "cdr_product_id": "587ef585-7b27-49aa-8ef7-887a96e92005",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "3919a37e76442f42",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "mystate-bank/587ef585-7b27-49aa-8ef7-887a96e92005",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Online Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.mystate.com.au/cds-au/v1/banking/products/587ef585-7b27-49aa-8ef7-887a96e92005",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "f2c94853-abb7-4c8e-ae43-66427d186380": {
+   "bank_id": "mystate-bank",
+   "bank_name": "MyState Bank",
+   "bank_page": "https://mystate.com.au/bank-accounts/saving-accounts/bonus-saver-account/",
+   "bank_terms_page": "https://mystate.com.au/legal/",
+   "base_rates": [],
+   "bonus_notes": [
+    "Enjoy bonus interest when you deposit $20 or more in to your Bonus Saver Account and make 5 or more eligible VISA Debit card transactions from your linked account each month. Take your money out as often as you need without losing the bonus interest you've already earned."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BUNDLE_BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT",
+      "OTHER_ACCOUNT_INVOLVED"
+     ],
+     "key": "b-f4f178a1",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "20"
+      },
+      {
+       "type": "MIN_PURCHASES",
+       "value": "5"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "500000",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.055",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "0",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.055",
+       "unit": "PERCENT"
+      },
+      {
+       "max": "0.05",
+       "method": "PER_TIER",
+       "min": "0.05",
+       "rate": "0.055",
+       "unit": "PERCENT"
+      }
+     ],
+     "wording": [
+      "Linked MyState Bank Glide Account or Basic Account",
+      "Enjoy bonus interest when an eligible deposit of $20 or more in to your Bonus Saver Account and make 5 or more eligible VISA Debit card transactions from your linked account each month."
+     ]
+    },
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT",
+      "OTHER_ACCOUNT_INVOLVED"
+     ],
+     "key": "b-f70781b6",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "20"
+      },
+      {
+       "type": "MIN_PURCHASES",
+       "value": "5"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0545",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Enjoy bonus interest when an eligible deposit of $20 or more in to your Bonus Saver Account and make 5 or more eligible VISA Debit card transactions from your linked account each month.",
+      "Eligible deposit and Visa transactions are described on our web site."
+     ]
+    }
+   ],
+   "brand_label": "My State PM Production",
+   "cdr_product_id": "f2c94853-abb7-4c8e-ae43-66427d186380",
+   "checklist_status": "needs_override",
+   "content_hash": "d48aaa883594dfc1",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "several_bonuses"
+   },
+   "id": "mystate-bank/f2c94853-abb7-4c8e-ae43-66427d186380",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 13,
+   "name": "Bonus Saver",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT",
+    "NO_BASE_RATE_PUBLISHED",
+    "OTHER_ACCOUNT_INVOLVED",
+    "SEVERAL_BONUSES"
+   ],
+   "source_url": "https://public.cdr.mystate.com.au/cds-au/v1/banking/products/f2c94853-abb7-4c8e-ae43-66427d186380",
+   "terms_hash": "3b0e445fb239a8c5"
+  }
+ }
+}

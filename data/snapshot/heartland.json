@@ -1,0 +1,63 @@
+{
+ "bank_name": "Heartland",
+ "normaliser_version": 1,
+ "products": {
+  "S02.1": {
+   "bank_id": "heartland",
+   "bank_name": "Heartland",
+   "bank_page": "https://www.heartlandbank.com.au/generalterms",
+   "bank_terms_page": "https://www.heartlandbank.com.au/generalterms",
+   "base_rates": [
+    {
+     "bank_wording": "$0 to $300,000",
+     "max": "300000",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.05",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "300,000.01 TO 2,000,000",
+     "max": "2000000",
+     "method": "WHOLE_BALANCE",
+     "min": "300000.01",
+     "rate": "0.05",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "GREATOR THAN 2,000,000",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "2000000.01",
+     "rate": "0.04",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Heartland Bank",
+   "cdr_product_id": "S02.1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "e4213ce03ca239b3",
+   "customer_type": "personal",
+   "effective_from": "2022-06-23T03:00:41Z",
+   "effective_to": "2030-06-24T23:00:50Z",
+   "headline": {
+    "base_rate": "0.05",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "heartland/S02.1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 14,
+   "name": "MySavings account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.cdr.heartlandbank.com.au/cds-au/v1/banking/products/S02.1",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

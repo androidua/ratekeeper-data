@@ -1,0 +1,735 @@
+{
+ "bank_name": "Auswide Bank Ltd",
+ "normaliser_version": 1,
+ "products": {
+  "0f2f9cef-6eb8-4cd4-8e1f-a029dca347b6": {
+   "bank_id": "auswide-bank-ltd",
+   "bank_name": "Auswide Bank Ltd",
+   "bank_page": null,
+   "bank_terms_page": "https://auswidebank.com.au/help/resources/terms-and-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0475",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "A-Auswide Bank",
+   "cdr_product_id": "0f2f9cef-6eb8-4cd4-8e1f-a029dca347b6",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "09ead9ae0aede8bf",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0475",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "auswide-bank-ltd/0f2f9cef-6eb8-4cd4-8e1f-a029dca347b6",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "WEALTH MANAGEMENT ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.auswidebank.com.au/openbanking/cds-au/v1/banking/products/0f2f9cef-6eb8-4cd4-8e1f-a029dca347b6",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "2a8b2cf9-0e9a-49a3-bb3a-aeab5a62042d": {
+   "bank_id": "auswide-bank-ltd",
+   "bank_name": "Auswide Bank Ltd",
+   "bank_page": "https://auswidebank.com.au/banking/business-and-club-accounts/self-managed-superannuation-fund-account/",
+   "bank_terms_page": "https://auswidebank.com.au/help/resources/terms-and-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0425",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0425",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0425",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0425",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0425",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.0425",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.0425",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "A-Auswide Bank",
+   "cdr_product_id": "2a8b2cf9-0e9a-49a3-bb3a-aeab5a62042d",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "2c4315712f876510",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0425",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "auswide-bank-ltd/2a8b2cf9-0e9a-49a3-bb3a-aeab5a62042d",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "SELF-MANAGED SUPER FUND",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.auswidebank.com.au/openbanking/cds-au/v1/banking/products/2a8b2cf9-0e9a-49a3-bb3a-aeab5a62042d",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "4a276227-7f7a-4cac-a018-88138b099a8e": {
+   "bank_id": "auswide-bank-ltd",
+   "bank_name": "Auswide Bank Ltd",
+   "bank_page": "https://auswidebank.com.au/banking/savings-and-term-deposits/bonus-plus-saver//",
+   "bank_terms_page": "https://auswidebank.com.au/help/resources/terms-and-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": "Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no withdrawals, debit transfer, or electronic debits from the account in the calendar month.",
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no withdrawals, debit transfer, or electronic debits from the account in the calendar month.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "A savings account that pays bonus interest when a deposit and no withdrawals are made during the month"
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-f02a5627",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSITS",
+       "value": "1"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "4999.99",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.038",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "5000",
+       "rate": "0.038",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no withdrawals, debit transfer, or electronic debits from the account in the calendar month."
+     ]
+    }
+   ],
+   "brand_label": "A-Auswide Bank",
+   "cdr_product_id": "4a276227-7f7a-4cac-a018-88138b099a8e",
+   "checklist_status": "needs_override",
+   "content_hash": "37d6e285d356ed11",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": "0.038",
+    "total_rate": "0.0381",
+    "total_withheld_reason": null
+   },
+   "id": "auswide-bank-ltd/4a276227-7f7a-4cac-a018-88138b099a8e",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "BONUS PLUS SAVER",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://api.auswidebank.com.au/openbanking/cds-au/v1/banking/products/4a276227-7f7a-4cac-a018-88138b099a8e",
+   "terms_hash": "4e45caddea5f1d2b"
+  },
+  "4bc606d6-2ed5-4ff4-8404-5f48609536e8": {
+   "bank_id": "auswide-bank-ltd",
+   "bank_name": "Auswide Bank Ltd",
+   "bank_page": "https://auswidebank.com.au/banking/savings-and-term-deposits/online-saver/",
+   "bank_terms_page": "https://auswidebank.com.au/help/resources/terms-and-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.025",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "A-Auswide Bank",
+   "cdr_product_id": "4bc606d6-2ed5-4ff4-8404-5f48609536e8",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d6668ed235977998",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.025",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "auswide-bank-ltd/4bc606d6-2ed5-4ff4-8404-5f48609536e8",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "ONLINE SAVER",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.auswidebank.com.au/openbanking/cds-au/v1/banking/products/4bc606d6-2ed5-4ff4-8404-5f48609536e8",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "50c95686-e192-43d4-9fcb-a058c7b179d6": {
+   "bank_id": "auswide-bank-ltd",
+   "bank_name": "Auswide Bank Ltd",
+   "bank_page": "https://auswidebank.com.au/banking/everyday-accounts/everyday-pension-account//",
+   "bank_terms_page": "https://auswidebank.com.au/help/resources/terms-and-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "2000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "2000.01",
+     "rate": "0.0075",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.0105",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "A-Auswide Bank",
+   "cdr_product_id": "50c95686-e192-43d4-9fcb-a058c7b179d6",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d5b24bbf55298b5d",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "auswide-bank-ltd/50c95686-e192-43d4-9fcb-a058c7b179d6",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "EVERYDAY BASIC ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.auswidebank.com.au/openbanking/cds-au/v1/banking/products/50c95686-e192-43d4-9fcb-a058c7b179d6",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "516f4dc2-271b-4812-91ce-fdb9a6eb6c04": {
+   "bank_id": "auswide-bank-ltd",
+   "bank_name": "Auswide Bank Ltd",
+   "bank_page": "https://auswidebank.com.au/banking/savings-and-term-deposits/ziggy-kids-saver/",
+   "bank_terms_page": "https://auswidebank.com.au/help/resources/terms-and-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": "Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no withdrawals, debit transfers or eletrronic debits from the account in the same calendar month.",
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no withdrawals, debit transfers or eletrronic debits from the account in the same calendar month.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-afd8887c",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSITS",
+       "value": "1"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "4999.99",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.04",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "5000",
+       "rate": "0.04",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Make at least 1 deposit, credit transfer or electronic credit to the account in the calendar month. Make no withdrawals, debit transfers or eletrronic debits from the account in the same calendar month."
+     ]
+    }
+   ],
+   "brand_label": "A-Auswide Bank",
+   "cdr_product_id": "516f4dc2-271b-4812-91ce-fdb9a6eb6c04",
+   "checklist_status": "needs_override",
+   "content_hash": "4c4a5e355c9b4e71",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": "0.04",
+    "total_rate": "0.0401",
+    "total_withheld_reason": null
+   },
+   "id": "auswide-bank-ltd/516f4dc2-271b-4812-91ce-fdb9a6eb6c04",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 15,
+   "min_age": 1,
+   "name": "ZIGGY KIDS SAVER",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://api.auswidebank.com.au/openbanking/cds-au/v1/banking/products/516f4dc2-271b-4812-91ce-fdb9a6eb6c04",
+   "terms_hash": "502b394307e54e71"
+  },
+  "5dab416d-1eab-4066-8fc8-ef7ca7ecb8fa": {
+   "bank_id": "auswide-bank-ltd",
+   "bank_name": "Auswide Bank Ltd",
+   "bank_page": null,
+   "bank_terms_page": "https://auswidebank.com.au/help/resources/terms-and-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "A-Auswide Bank",
+   "cdr_product_id": "5dab416d-1eab-4066-8fc8-ef7ca7ecb8fa",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "fe0aeda228b07321",
+   "customer_type": "business",
+   "effective_from": "2024-07-22T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0325",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "auswide-bank-ltd/5dab416d-1eab-4066-8fc8-ef7ca7ecb8fa",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "CONTROLLED MONEY",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.auswidebank.com.au/openbanking/cds-au/v1/banking/products/5dab416d-1eab-4066-8fc8-ef7ca7ecb8fa",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "60f02256-3125-4a50-964f-bdb862efdd4e": {
+   "bank_id": "auswide-bank-ltd",
+   "bank_name": "Auswide Bank Ltd",
+   "bank_page": "https://auswidebank.com.au/banking/everyday-accounts/cash-management-account/",
+   "bank_terms_page": "https://auswidebank.com.au/help/resources/terms-and-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0145",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0165",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.019",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0365",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "A-Auswide Bank",
+   "cdr_product_id": "60f02256-3125-4a50-964f-bdb862efdd4e",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "03ccc2163bc57411",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "auswide-bank-ltd/60f02256-3125-4a50-964f-bdb862efdd4e",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "CASH MANAGEMENT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.auswidebank.com.au/openbanking/cds-au/v1/banking/products/60f02256-3125-4a50-964f-bdb862efdd4e",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "73a44d40-679a-44ec-aff1-67a5de45cf69": {
+   "bank_id": "auswide-bank-ltd",
+   "bank_name": "Auswide Bank Ltd",
+   "bank_page": "https://nationalseniors.com.au/moneymanager",
+   "bank_terms_page": "https://nationalseniors.com.au/moneymanager",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0475",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "A-Auswide Bank",
+   "cdr_product_id": "73a44d40-679a-44ec-aff1-67a5de45cf69",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "e7f76a3d4d89e604",
+   "customer_type": "personal",
+   "effective_from": "2022-02-01T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0475",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "auswide-bank-ltd/73a44d40-679a-44ec-aff1-67a5de45cf69",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "NATIONAL SENIORS AUSTRALIA MONEY MANAGER ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.auswidebank.com.au/openbanking/cds-au/v1/banking/products/73a44d40-679a-44ec-aff1-67a5de45cf69",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "83899927-ff5a-4ef6-9abe-de02bbfaf8cb": {
+   "bank_id": "auswide-bank-ltd",
+   "bank_name": "Auswide Bank Ltd",
+   "bank_page": "https://auswidebank.com.au/banking/business-and-club-accounts/everyday-club-account/",
+   "bank_terms_page": "https://auswidebank.com.au/help/resources/terms-and-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.002",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.003",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "A-Auswide Bank",
+   "cdr_product_id": "83899927-ff5a-4ef6-9abe-de02bbfaf8cb",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "4221a1a77a14d554",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "auswide-bank-ltd/83899927-ff5a-4ef6-9abe-de02bbfaf8cb",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "EVERYDAY CLUB ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.auswidebank.com.au/openbanking/cds-au/v1/banking/products/83899927-ff5a-4ef6-9abe-de02bbfaf8cb",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "8f569f3c-c774-4fc5-89e7-c9fcb0a28aa8": {
+   "bank_id": "auswide-bank-ltd",
+   "bank_name": "Auswide Bank Ltd",
+   "bank_page": "https://auswidebank.com.au/banking/business-and-club-accounts/business-access-account/",
+   "bank_terms_page": "https://auswidebank.com.au/help/resources/terms-and-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "A-Auswide Bank",
+   "cdr_product_id": "8f569f3c-c774-4fc5-89e7-c9fcb0a28aa8",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "c910984efd706b88",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "auswide-bank-ltd/8f569f3c-c774-4fc5-89e7-c9fcb0a28aa8",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "BUSINESS ACCESS ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.auswidebank.com.au/openbanking/cds-au/v1/banking/products/8f569f3c-c774-4fc5-89e7-c9fcb0a28aa8",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

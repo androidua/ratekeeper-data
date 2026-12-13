@@ -1,0 +1,1031 @@
+{
+ "bank_name": "IMB Bank",
+ "normaliser_version": 1,
+ "products": {
+  "TSA-22-1": {
+   "bank_id": "imb-bank",
+   "bank_name": "IMB Bank",
+   "bank_page": "https://www.imb.com.au/banking/saving-accounts/reward-saver-account",
+   "bank_terms_page": "https://www.imb.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Maximum 0 withdrawal in a month",
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": "Minimum $50 deposit required with no withdrawals to meet Bonus Interest Criteria",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $50 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "50"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-5e7db310",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "1000000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.037",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "To earn bonus interest account holder must make a minimum $50 deposit and no withdrawals per month. If bonus interest criteria are not met for the calendar month, both the Standard Variable Bonus Interest and Introductory Fixed Bonus Interest Rate are forfeited."
+     ]
+    }
+   ],
+   "brand_label": "IMB Bank",
+   "cdr_product_id": "TSA-22-1",
+   "checklist_status": "structured",
+   "content_hash": "5a540553b2500585",
+   "customer_type": "personal",
+   "effective_from": "2020-10-01T00:00:00+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": "0.037",
+    "total_rate": "0.037",
+    "total_withheld_reason": null
+   },
+   "id": "imb-bank/TSA-22-1",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [
+      {
+       "bank_wording": "Maximum 0 withdrawal in a month",
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": "Minimum $50 deposit required with no withdrawals to meet Bonus Interest Criteria",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $50 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "50"
+      },
+      {
+       "bank_wording": "Intro rate for new accounts only",
+       "cdr_type": "NEW_ACCOUNTS",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P4M",
+     "flags": [],
+     "key": "b-819c406a",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": "1000000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0215",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Introductory Fixed Bonus Interest Rate is payable for the first 4 interest payments for new accounts opened from 18th March 2026, for new or existing members who have not held a Reward Saver account before. To earn bonus interest account holder must make a minimum $50 deposit and no withdrawals per month. If bonus interest criteria are not met for the calendar month, both the Standard Variable Bonus Interest and Introductory Fixed Bonus Interest Rate are forfeited. This offer is available for a limited time only."
+     ]
+    },
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [],
+     "duration": "P4M",
+     "flags": [],
+     "key": "b-030efcba",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "1000000.01",
+       "rate": "0",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Introductory Fixed Bonus Interest Rate is payable for the first 4 interest payments for new accounts opened from 18th March 2026, for new or existing members who have not held a Reward Saver account before. To earn bonus interest account holder must make a minimum $50 deposit and no withdrawals per month. If bonus interest criteria are not met for the calendar month, both the Standard Variable Bonus Interest and Introductory Fixed Bonus Interest Rate are forfeited. This offer is available for a limited time only."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Reward Saver Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.openbanking.imb.com.au/cds-au/v1/banking/products/TSA-22-1",
+   "terms_hash": "e8ebc36b781d3914"
+  },
+  "TSA-22-2": {
+   "bank_id": "imb-bank",
+   "bank_name": "IMB Bank",
+   "bank_page": "https://www.imb.com.au/banking/saving-accounts/reward-saver-kick-start-account",
+   "bank_terms_page": "https://www.imb.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Maximum 0 withdrawal in a month",
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": "Minimum $20 deposit required with no withdrawals to meet Bonus Interest Criteria",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $20 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "20"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-4336de66",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "100000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.025",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "100000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.037",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "1000000",
+       "method": "PER_TIER",
+       "min": "100000.01",
+       "rate": "0.037",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "For Reward Saver Kick Start accounts opened prior to 1 September 2021, the Fixed Bonus Interest Rate continues to apply. Can be converted to the Kick Start Bonus Interest Rate on request. The Fixed Bonus Interest Rate is payable on balances from $0-$4999 at 1.00% p.a. Bonus interest criteria applies.",
+      "Standard Variable Bonus Interest Rate. To earn bonus interest the account holder must make a minimum $20 deposit and no withdrawals per month. If bonus interest criteria are not met for the calendar month, both the Standard Variable Bonus Interest and Fixed Bonus Interest Rate are forfeited."
+     ]
+    }
+   ],
+   "brand_label": "IMB Bank",
+   "cdr_product_id": "TSA-22-2",
+   "checklist_status": "structured",
+   "content_hash": "baf7ebcd73656eed",
+   "customer_type": "personal",
+   "effective_from": "2020-10-01T00:00:00+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": "0.025",
+    "total_rate": "0.025",
+    "total_withheld_reason": null
+   },
+   "id": "imb-bank/TSA-22-2",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 29,
+   "min_age": 13,
+   "name": "Reward Saver Kick Start",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.openbanking.imb.com.au/cds-au/v1/banking/products/TSA-22-2",
+   "terms_hash": "4200642b25ef6c0f"
+  },
+  "TSA-23-1": {
+   "bank_id": "imb-bank",
+   "bank_name": "IMB Bank",
+   "bank_page": "https://www.imb.com.au/banking/saving-accounts/cash-management-account",
+   "bank_terms_page": "https://www.imb.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.017",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.017",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.019",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "IMB Bank",
+   "cdr_product_id": "TSA-23-1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "13ce303e3ae42c09",
+   "customer_type": "personal",
+   "effective_from": "2020-10-01T00:00:00+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "imb-bank/TSA-23-1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Cash Management Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.openbanking.imb.com.au/cds-au/v1/banking/products/TSA-23-1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "TSA-24-1": {
+   "bank_id": "imb-bank",
+   "bank_name": "IMB Bank",
+   "bank_page": null,
+   "bank_terms_page": "https://www.imb.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "IMB Bank",
+   "cdr_product_id": "TSA-24-1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "675ef7973bd8dfab",
+   "customer_type": "business",
+   "effective_from": "2020-10-01T00:00:00+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "imb-bank/TSA-24-1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Real Estate Business Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.openbanking.imb.com.au/cds-au/v1/banking/products/TSA-24-1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "TSA-25-1": {
+   "bank_id": "imb-bank",
+   "bank_name": "IMB Bank",
+   "bank_page": "https://www.imb.com.au/business/business-accounts",
+   "bank_terms_page": "https://www.imb.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "IMB Bank",
+   "cdr_product_id": "TSA-25-1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "590f4efbf67ec451",
+   "customer_type": "business",
+   "effective_from": "2020-10-01T00:00:00+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "imb-bank/TSA-25-1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Transaction Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.openbanking.imb.com.au/cds-au/v1/banking/products/TSA-25-1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "TSA-28-1": {
+   "bank_id": "imb-bank",
+   "bank_name": "IMB Bank",
+   "bank_page": null,
+   "bank_terms_page": "https://www.imb.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "IMB Bank",
+   "cdr_product_id": "TSA-28-1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "3e28e76890ae6209",
+   "customer_type": "business",
+   "effective_from": "2020-10-01T00:00:00+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "imb-bank/TSA-28-1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Tax Management Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.openbanking.imb.com.au/cds-au/v1/banking/products/TSA-28-1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "TSA-29-1": {
+   "bank_id": "imb-bank",
+   "bank_name": "IMB Bank",
+   "bank_page": "https://www.imb.com.au/banking/transaction-accounts/zoo-account",
+   "bank_terms_page": "https://www.imb.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Maximum 0 withdrawal in a month",
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": "Minimum $10 deposit required with no withdrawals to meet Bonus Interest Criteria",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $10 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "10"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-66e365ee",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.049",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Standard Variable Bonus interest is payable when bonus interest criteria are met - a minimum $10 deposit and no withdrawals are made in the calendar month."
+     ]
+    }
+   ],
+   "brand_label": "IMB Bank",
+   "cdr_product_id": "TSA-29-1",
+   "checklist_status": "structured",
+   "content_hash": "725ef013f3b5b377",
+   "customer_type": "personal",
+   "effective_from": "2020-10-01T00:00:00+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.049",
+    "total_rate": "0.05",
+    "total_withheld_reason": null
+   },
+   "id": "imb-bank/TSA-29-1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 12,
+   "min_age": null,
+   "name": "Zoo Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.openbanking.imb.com.au/cds-au/v1/banking/products/TSA-29-1",
+   "terms_hash": "ad5ebad9c0a501dc"
+  },
+  "TSA-33-1": {
+   "bank_id": "imb-bank",
+   "bank_name": "IMB Bank",
+   "bank_page": "https://www.imb.com.au/banking/saving-accounts/cash-management-account",
+   "bank_terms_page": "https://www.imb.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0275",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "IMB Bank",
+   "cdr_product_id": "TSA-33-1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "806961400a445f11",
+   "customer_type": "business",
+   "effective_from": "2020-10-01T00:00:00+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "imb-bank/TSA-33-1",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [
+      {
+       "bank_wording": "Intro rate for new accounts only",
+       "cdr_type": "NEW_ACCOUNTS",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P4M",
+     "flags": [],
+     "key": "b-340831f5",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": "49999",
+       "method": "WHOLE_BALANCE",
+       "min": "20000",
+       "rate": "0.02",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "99999",
+       "method": "WHOLE_BALANCE",
+       "min": "50000",
+       "rate": "0.02",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "249999",
+       "method": "WHOLE_BALANCE",
+       "min": "100000",
+       "rate": "0.02",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "250000",
+       "rate": "0.02",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Introductory Fixed Bonus Interest Rate is payment for the first 4 interest payments for new accounts open from 2nd September 2025, for new or existing Members who have not held a Business Cash Management account before."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Cash Management Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.openbanking.imb.com.au/cds-au/v1/banking/products/TSA-33-1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "TSA-35-1": {
+   "bank_id": "imb-bank",
+   "bank_name": "IMB Bank",
+   "bank_page": "https://www.imb.com.au/banking/saving-accounts/diy-super-account",
+   "bank_terms_page": "https://www.imb.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.029",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "IMB Bank",
+   "cdr_product_id": "TSA-35-1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "5a629ca4757b2c12",
+   "customer_type": "business",
+   "effective_from": "2020-10-01T00:00:00+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "imb-bank/TSA-35-1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "DIY Super Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.openbanking.imb.com.au/cds-au/v1/banking/products/TSA-35-1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "TSA-4-1": {
+   "bank_id": "imb-bank",
+   "bank_name": "IMB Bank",
+   "bank_page": "https://www.imb.com.au/banking/transaction-accounts/everyday-account",
+   "bank_terms_page": "https://www.imb.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "IMB Bank",
+   "cdr_product_id": "TSA-4-1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "7e4476f64184bd63",
+   "customer_type": "personal",
+   "effective_from": "2020-10-01T00:00:00+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "imb-bank/TSA-4-1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Everyday Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.openbanking.imb.com.au/cds-au/v1/banking/products/TSA-4-1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "TSA-6-1": {
+   "bank_id": "imb-bank",
+   "bank_name": "IMB Bank",
+   "bank_page": "https://www.imb.com.au/banking/saving-accounts/christmas-club-account",
+   "bank_terms_page": "https://www.imb.com.au/important-information",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-9d695109",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.035",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "If there are any withdrawals between January 1 and October 31 the account will be closed and the bonus forfeited."
+     ]
+    }
+   ],
+   "brand_label": "IMB Bank",
+   "cdr_product_id": "TSA-6-1",
+   "checklist_status": "needs_override",
+   "content_hash": "d32ba26a852e73be",
+   "customer_type": "personal",
+   "effective_from": "2020-10-01T00:00:00+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": "0.035",
+    "total_rate": null,
+    "total_withheld_reason": "no_base_rate_published"
+   },
+   "id": "imb-bank/TSA-6-1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Christmas Club Account",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT",
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://openbank.openbanking.imb.com.au/cds-au/v1/banking/products/TSA-6-1",
+   "terms_hash": "33ff54c5fa416e8f"
+  },
+  "TSA-8-1": {
+   "bank_id": "imb-bank",
+   "bank_name": "IMB Bank",
+   "bank_page": "https://www.imb.com.au/banking/transaction-accounts/everyday-50plus",
+   "bank_terms_page": "https://www.imb.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": "Interest paid quarterly in March, June, September and December",
+     "max": "9999",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest paid quarterly in March, June, September and December",
+     "max": "49999",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.022",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest paid quarterly in March, June, September and December",
+     "max": "249999",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.027",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest paid quarterly in March, June, September and December",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "IMB Bank",
+   "cdr_product_id": "TSA-8-1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "c42c2bcd57cad5aa",
+   "customer_type": "personal",
+   "effective_from": "2020-10-01T00:00:00+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "imb-bank/TSA-8-1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 50,
+   "name": "Everyday 50PLUS Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.openbanking.imb.com.au/cds-au/v1/banking/products/TSA-8-1",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

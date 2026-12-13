@@ -1,0 +1,368 @@
+{
+ "bank_name": "Dnister",
+ "normaliser_version": 1,
+ "products": {
+  "15": {
+   "bank_id": "dnister",
+   "bank_name": "Dnister",
+   "bank_page": "https://www.dnister.com.au/portfolio-items/community-saver",
+   "bank_terms_page": "https://www.dnister.com.au/wp-content/uploads/2025/10/PDS-FSG-Update-28-October-2025.pdf",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "BONUS_PURPOSE_UNCLEAR"
+     ],
+     "key": "b-3d873b53",
+     "kind": "unclear",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0097",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Dnister Benefit Contribution",
+      "Dnister pays a contribution based on the applicable interest rate and daily balance of a My Community Saver Account. This contribution is paid into the nominated eligible community organisation's Community Access Account."
+     ]
+    }
+   ],
+   "brand_label": "Dnister Bank",
+   "cdr_product_id": "15",
+   "checklist_status": "needs_override",
+   "content_hash": "3fea2d21f01e4819",
+   "customer_type": "personal",
+   "effective_from": "2013-04-28T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": "0.0097",
+    "total_rate": null,
+    "total_withheld_reason": "no_base_rate_published"
+   },
+   "id": "dnister/15",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "My Community Saver",
+   "other_rates": [],
+   "review_flags": [
+    "BONUS_PURPOSE_UNCLEAR",
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://public.cdr-api.dnister.com.au/cds-au/v1/banking/products/15",
+   "terms_hash": "988f0480320957c7"
+  },
+  "17": {
+   "bank_id": "dnister",
+   "bank_name": "Dnister",
+   "bank_page": "https://www.dnister.com.au/portfolio-items/isaver",
+   "bank_terms_page": "https://www.dnister.com.au/wp-content/uploads/2025/10/PDS-FSG-Update-28-October-2025.pdf",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Dnister Bank",
+   "cdr_product_id": "17",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "7f09d152b188b255",
+   "customer_type": "personal",
+   "effective_from": "2005-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "dnister/17",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [],
+     "duration": "P2M",
+     "flags": [
+      "INTRO_LENGTH_DISAGREES_WITH_TEXT"
+     ],
+     "key": "b-a3866bca",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.033",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Variable Interest on entire balance $1 and over - Special introductory interest rate for 3 months"
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "iSaver",
+   "other_rates": [],
+   "review_flags": [
+    "INTRO_LENGTH_DISAGREES_WITH_TEXT",
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://public.cdr-api.dnister.com.au/cds-au/v1/banking/products/17",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "18": {
+   "bank_id": "dnister",
+   "bank_name": "Dnister",
+   "bank_page": "https://www.dnister.com.au/portfolio-items/bonus-saver",
+   "bank_terms_page": "https://www.dnister.com.au/wp-content/uploads/2025/10/PDS-FSG-Update-28-October-2025.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "$1.00 and over",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-9036f0c5",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "20.00"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0535",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus Rate",
+      "Deposit $20.00 per month with no withdrawals to earn the Bonus Rate."
+     ]
+    }
+   ],
+   "brand_label": "Dnister Bank",
+   "cdr_product_id": "18",
+   "checklist_status": "needs_override",
+   "content_hash": "9525f9028c701820",
+   "customer_type": "personal",
+   "effective_from": "2007-03-22T13:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.0535",
+    "total_rate": "0.054",
+    "total_withheld_reason": null
+   },
+   "id": "dnister/18",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bonus Saver",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://public.cdr-api.dnister.com.au/cds-au/v1/banking/products/18",
+   "terms_hash": "36ac3e7ec5916d26"
+  },
+  "30": {
+   "bank_id": "dnister",
+   "bank_name": "Dnister",
+   "bank_page": "https://www.dnister.com.au/portfolio-items/pensioner-savings",
+   "bank_terms_page": "https://www.dnister.com.au/wp-content/uploads/2025/10/PDS-FSG-Update-28-October-2025.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "These rates are for single account holders",
+     "max": "75000",
+     "method": "PER_TIER",
+     "min": "1",
+     "rate": "0.029",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "75000",
+     "method": "PER_TIER",
+     "min": "2001",
+     "rate": "0.029",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "0",
+     "method": "PER_TIER",
+     "min": "75001",
+     "rate": "0.034",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Dnister Bank",
+   "cdr_product_id": "30",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "c0ff476a622d7856",
+   "customer_type": "personal",
+   "effective_from": "2005-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.029",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "dnister/30",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Pensioner Savings",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.dnister.com.au/cds-au/v1/banking/products/30",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "31": {
+   "bank_id": "dnister",
+   "bank_name": "Dnister",
+   "bank_page": "https://www.dnister.com.au/portfolio-items/max-saver/",
+   "bank_terms_page": "https://www.dnister.com.au/wp-content/uploads/2025/10/PDS-FSG-Update-28-October-2025.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Base rate - $1.00 and over",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-ad73765c",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "1500"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0545",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus Rate",
+      "To earn the Bonus Rate deposit $1,500 per month, withdraw up to $1,000 per month (maximum 4 withdrawals per month)."
+     ]
+    }
+   ],
+   "brand_label": "Dnister Bank",
+   "cdr_product_id": "31",
+   "checklist_status": "needs_override",
+   "content_hash": "7b36be343d27eb82",
+   "customer_type": "personal",
+   "effective_from": "2005-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.0545",
+    "total_rate": "0.055",
+    "total_withheld_reason": null
+   },
+   "id": "dnister/31",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [],
+     "duration": "P1M",
+     "flags": [],
+     "key": "b-4de8eac2",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.001",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "The Introductory Rate applies for a period of one month upon account opening."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Max Saver",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://public.cdr-api.dnister.com.au/cds-au/v1/banking/products/31",
+   "terms_hash": "b40cb7b510ea2272"
+  }
+ }
+}

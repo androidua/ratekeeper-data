@@ -1,0 +1,587 @@
+{
+ "bank_name": "BCU Bank",
+ "normaliser_version": 1,
+ "products": {
+  "138": {
+   "bank_id": "bcu-bank",
+   "bank_name": "BCU Bank",
+   "bank_page": "https://www.bcu.com.au/everyday-banking/savings-accounts/kids-savings-account/",
+   "bank_terms_page": "https://www.bcu.com.au/important-information/terms-and-conditions/savings-accounts--access-channels/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0265",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "bcu",
+   "cdr_product_id": "138",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "f136a17d99cc6161",
+   "customer_type": "personal",
+   "effective_from": "2020-04-15T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0375",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bcu-bank/138",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 12,
+   "min_age": null,
+   "name": "Scoot Super Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.bcu.com.au/cds-au/v1/banking/products/138",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "150": {
+   "bank_id": "bcu-bank",
+   "bank_name": "BCU Bank",
+   "bank_page": "https://www.bcu.com.au/business-banking/bank-accounts/business-isaver-account/",
+   "bank_terms_page": "https://www.bcu.com.au/important-information/terms-and-conditions/savings-accounts--access-channels/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0185",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.021",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "bcu",
+   "cdr_product_id": "150",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "27f98f1c406eceae",
+   "customer_type": "business",
+   "effective_from": "2020-04-15T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0185",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bcu-bank/150",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business iSaver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.bcu.com.au/cds-au/v1/banking/products/150",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "278": {
+   "bank_id": "bcu-bank",
+   "bank_name": "BCU Bank",
+   "bank_page": "https://www.bcu.com.au/everyday-banking/savings-accounts/bonus-saver-account/",
+   "bank_terms_page": "https://www.bcu.com.au/important-information/terms-and-conditions/savings-accounts--access-channels/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "bcu",
+   "cdr_product_id": "278",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "7c7d92de52d77522",
+   "customer_type": "personal",
+   "effective_from": "2023-03-01T13:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bcu-bank/278",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [
+      {
+       "bank_wording": "Rate available for new accounts.",
+       "cdr_type": "NEW_ACCOUNTS",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      },
+      {
+       "bank_wording": "Rate available to new customers.",
+       "cdr_type": "NEW_CUSTOMER",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      },
+      {
+       "bank_wording": "Rate available to existing customers.",
+       "cdr_type": "EXISTING_CUST",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      },
+      {
+       "bank_wording": "Interest rate applies for the first four months on daily closing balances from account opening date.",
+       "cdr_type": "OTHER",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P4M",
+     "flags": [],
+     "key": "b-f8e2ec9d",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": "5000000",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.058",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "The Bonus Saver introductory interest rate applies for the first four months on daily closing balances from account opening date. At the end of the bonus period the standard ongoing variable interest rate at that time will apply."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": 12,
+   "name": "Bonus Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.bcu.com.au/cds-au/v1/banking/products/278",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "281": {
+   "bank_id": "bcu-bank",
+   "bank_name": "BCU Bank",
+   "bank_page": "https://www.bcu.com.au/everyday-banking/savings-accounts/boss-saver/",
+   "bank_terms_page": "https://www.bcu.com.au/important-information/terms-and-conditions/savings-accounts--access-channels/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.002",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Rate available to new customers.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.002",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Want a savings account to deposit and hold or withdraw money for personal use without being penalised? A savings account that earns you additional bonus interest when the monthly bonus interest criteria is met each month.",
+    "Earn bonus interest, when you deposit at least $500 into your eligible transaction account from an external source and make 5 eligible Visa Debit card transactions from your linked transaction account each month. For details refer to the website."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [
+      "100000"
+     ],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BUNDLE_BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Rate is applied when you deposit at least $500 into your eligible transaction account from an external source.",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $500 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "500"
+      },
+      {
+       "bank_wording": "Rate is applied when you make 5 eligible Visa Debit card transactions from your linked transaction account.",
+       "cdr_type": "MIN_PURCHASES",
+       "kind": "monthly",
+       "label": "Make at least 5 eligible purchases in the month",
+       "source": "cdr",
+       "type": "MIN_PURCHASES",
+       "unit": "COUNT",
+       "value": "5"
+      },
+      {
+       "bank_wording": "Rate available for new accounts.",
+       "cdr_type": "NEW_ACCOUNTS",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      },
+      {
+       "bank_wording": "Rate available to new customers.",
+       "cdr_type": "NEW_CUSTOMER",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      },
+      {
+       "bank_wording": "Rate available to existing customers.",
+       "cdr_type": "EXISTING_CUST",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      },
+      {
+       "bank_wording": "Bonus interest is paid on balances up to $100,000 with balances in excess of $100,000 receiving the standard rate.",
+       "cdr_type": "OTHER",
+       "kind": "unknown",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "WITHDRAWAL_RULE_ONLY_IN_TEXT",
+      "FREE_TEXT_CONDITION",
+      "OTHER_ACCOUNT_INVOLVED",
+      "DEPOSIT_SOURCE_IN_TEXT",
+      "BALANCE_CAP_ONLY_IN_TEXT"
+     ],
+     "key": "b-1791a766",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "500"
+      },
+      {
+       "type": "MIN_PURCHASES",
+       "value": "5"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0555",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus interest is applied on balances upto $100,000. When you deposit at least $500 into your eligible transaction account from an external source and make 5 eligible Visa Debit card transactions from your linked transaction account each month."
+     ]
+    }
+   ],
+   "brand_label": "bcu",
+   "cdr_product_id": "281",
+   "checklist_status": "needs_override",
+   "content_hash": "9740318bc5ab54b6",
+   "customer_type": "personal",
+   "effective_from": "2024-07-11T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.002",
+    "bonus_rate": "0.0555",
+    "total_rate": "0.0575",
+    "total_withheld_reason": null
+   },
+   "id": "bcu-bank/281",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Boss Saver",
+   "other_rates": [],
+   "review_flags": [
+    "BALANCE_CAP_ONLY_IN_TEXT",
+    "DEPOSIT_SOURCE_IN_TEXT",
+    "FREE_TEXT_CONDITION",
+    "OTHER_ACCOUNT_INVOLVED",
+    "WITHDRAWAL_RULE_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://public.cdr-api.bcu.com.au/cds-au/v1/banking/products/281",
+   "terms_hash": "f3fbf7b11bbb43b5"
+  },
+  "292": {
+   "bank_id": "bcu-bank",
+   "bank_name": "BCU Bank",
+   "bank_page": "https://www.bcu.com.au/everyday-banking/savings-accounts/power-saver/",
+   "bank_terms_page": "https://www.bcu.com.au/important-information/terms-and-conditions/savings-accounts--access-channels/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "0",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Earn bonus interest when you make a minimum deposit of $100 and no withdrawals to the account in the calendar month."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Rate is applied when no withdrawals are made within the calendar month.",
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": "Rate is applied when a minimum of $100 is deposited within the calendar month.",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $100 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "100"
+      },
+      {
+       "bank_wording": "Rate available for new accounts.",
+       "cdr_type": "NEW_ACCOUNTS",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      },
+      {
+       "bank_wording": "Rate available to new customers.",
+       "cdr_type": "NEW_CUSTOMER",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      },
+      {
+       "bank_wording": "Rate available to existing customers.",
+       "cdr_type": "EXISTING_CUST",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      },
+      {
+       "bank_wording": "Bonus interest is paid on balances up to $250,000 with balances in excess of $250,000 receiving the standard rate.",
+       "cdr_type": "OTHER",
+       "kind": "unknown",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "FREE_TEXT_CONDITION"
+     ],
+     "key": "b-90f8c299",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "100"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.051",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus interest applied when minimum $100 deposited and no withdrawals made from the account during the calendar month. Bonus interest is paid on balances up to $250,000 with balances in excess of $250,000 receiving the standard rate."
+     ]
+    }
+   ],
+   "brand_label": "bcu",
+   "cdr_product_id": "292",
+   "checklist_status": "needs_override",
+   "content_hash": "a9190cf63ed57317",
+   "customer_type": "personal",
+   "effective_from": "2025-07-27T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.005",
+    "bonus_rate": "0.051",
+    "total_rate": "0.056",
+    "total_withheld_reason": null
+   },
+   "id": "bcu-bank/292",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Power Saver",
+   "other_rates": [],
+   "review_flags": [
+    "FREE_TEXT_CONDITION"
+   ],
+   "source_url": "https://public.cdr-api.bcu.com.au/cds-au/v1/banking/products/292",
+   "terms_hash": "3a4d9935b896763d"
+  },
+  "304": {
+   "bank_id": "bcu-bank",
+   "bank_name": "BCU Bank",
+   "bank_page": null,
+   "bank_terms_page": "https://www.bcu.com.au/important-information/terms-and-conditions/savings-accounts--access-channels/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.003",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.021",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.026",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "100000",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "bcu",
+   "cdr_product_id": "304",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "1945832b6ea50adf",
+   "customer_type": "personal",
+   "effective_from": "2026-03-19T13:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.003",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bcu-bank/304",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 55,
+   "name": "Golden Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.bcu.com.au/cds-au/v1/banking/products/304",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

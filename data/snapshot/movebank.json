@@ -1,0 +1,396 @@
+{
+ "bank_name": "MoveBank",
+ "normaliser_version": 1,
+ "products": {
+  "0b61e81c-a7f6-4845-ae64-f9dd29169030": {
+   "bank_id": "movebank",
+   "bank_name": "MoveBank",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "MoveBank",
+   "cdr_product_id": "0b61e81c-a7f6-4845-ae64-f9dd29169030",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "1da92b07a950bc37",
+   "customer_type": "personal",
+   "effective_from": "2026-07-31T04:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "movebank/0b61e81c-a7f6-4845-ae64-f9dd29169030",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Term Deposit",
+   "other_rates": [
+    {
+     "bank_wording": "Rate for a 4 month term, interest paid at maturity.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.051"
+    },
+    {
+     "bank_wording": "Rate for a 7 month term, interest paid at maturity.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0535"
+    },
+    {
+     "bank_wording": "Rate for a 12 month term, interest paid monthly",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.054"
+    },
+    {
+     "bank_wording": "Rate for a 11 month term, interest paid at maturity.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0535"
+    },
+    {
+     "bank_wording": "Rate for a 3 month term, interest paid at maturity.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.051"
+    },
+    {
+     "bank_wording": "Rate for a 6 month term, interest paid at maturity.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.053"
+    },
+    {
+     "bank_wording": "Rate for a 8 month term, interest paid at maturity.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0545"
+    },
+    {
+     "bank_wording": null,
+     "cdr_rate_type": "FIXED",
+     "rate": "0.053"
+    },
+    {
+     "bank_wording": "Rate for a 10 month term, interest paid at maturity.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0555"
+    },
+    {
+     "bank_wording": "Rate for a 12 month term, interest paid yearly.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.055"
+    },
+    {
+     "bank_wording": "Rate for a 5 month term, interest paid at maturity.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.054"
+    },
+    {
+     "bank_wording": "Rate for a 13 - 24 month term, interest paid monthly.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.053"
+    },
+    {
+     "bank_wording": "Rate for a 13 - 24 month term, interest paid yearly.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.054"
+    }
+   ],
+   "review_flags": [
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://od1.cdr.digital.move.bank/api/cds-au/v1/banking/products/0b61e81c-a7f6-4845-ae64-f9dd29169030",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "4bb8798f-6059-4dea-89f9-db5015a30c89": {
+   "bank_id": "movebank",
+   "bank_name": "MoveBank",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Minimum $200 in deposits (credits) to the account during the calendar month.",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $200 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "200"
+      },
+      {
+       "bank_wording": "No withdrawals from the account during the calendar month.",
+       "cdr_type": "OTHER",
+       "kind": "monthly",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "WITHDRAWAL_RULE_ONLY_IN_TEXT",
+      "FREE_TEXT_CONDITION"
+     ],
+     "key": "b-7819c3e1",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "200"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.054",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Monthly deposit and no-withdrawal bonus",
+      "Bonus rate payable for a calendar month when the eligibility criteria below are met, in addition to the base rate."
+     ]
+    }
+   ],
+   "brand_label": "MoveBank",
+   "cdr_product_id": "4bb8798f-6059-4dea-89f9-db5015a30c89",
+   "checklist_status": "needs_override",
+   "content_hash": "28428c98fd5dff31",
+   "customer_type": "personal",
+   "effective_from": "2026-07-31T04:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.054",
+    "total_rate": "0.055",
+    "total_withheld_reason": null
+   },
+   "id": "movebank/4bb8798f-6059-4dea-89f9-db5015a30c89",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bonus Saver",
+   "other_rates": [],
+   "review_flags": [
+    "FREE_TEXT_CONDITION",
+    "WITHDRAWAL_RULE_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://od1.cdr.digital.move.bank/api/cds-au/v1/banking/products/4bb8798f-6059-4dea-89f9-db5015a30c89",
+   "terms_hash": "56534989a4a96e77"
+  },
+  "de32ed1f-1b03-4344-9eb1-74266f4014dd": {
+   "bank_id": "movebank",
+   "bank_name": "MoveBank",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.011",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "MoveBank",
+   "cdr_product_id": "de32ed1f-1b03-4344-9eb1-74266f4014dd",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "64aa02f8e7065e75",
+   "customer_type": "personal",
+   "effective_from": "2026-07-31T04:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.011",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "movebank/de32ed1f-1b03-4344-9eb1-74266f4014dd",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Express Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://od1.cdr.digital.move.bank/api/cds-au/v1/banking/products/de32ed1f-1b03-4344-9eb1-74266f4014dd",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "f6e39d0c-39bc-48ef-82e0-53bb6d495ea7": {
+   "bank_id": "movebank",
+   "bank_name": "MoveBank",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.049",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "MoveBank",
+   "cdr_product_id": "f6e39d0c-39bc-48ef-82e0-53bb6d495ea7",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d12665196c7e7c7a",
+   "customer_type": "personal",
+   "effective_from": "2026-07-31T04:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.049",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "movebank/f6e39d0c-39bc-48ef-82e0-53bb6d495ea7",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Online Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://od1.cdr.digital.move.bank/api/cds-au/v1/banking/products/f6e39d0c-39bc-48ef-82e0-53bb6d495ea7",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "ff2bc097-6390-4e1d-b97a-a3ebc42df30c": {
+   "bank_id": "movebank",
+   "bank_name": "MoveBank",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Minimum $200 in deposits (credits) to the account during the calendar month.",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $200 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "200"
+      },
+      {
+       "bank_wording": "No withdrawals from the account during the calendar month.",
+       "cdr_type": "OTHER",
+       "kind": "monthly",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "WITHDRAWAL_RULE_ONLY_IN_TEXT",
+      "FREE_TEXT_CONDITION"
+     ],
+     "key": "b-7819c3e1",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "200"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "25000",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.057",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Monthly deposit and no-withdrawal bonus",
+      "Bonus rate payable for a calendar month when the eligibility criteria below are met, in addition to the base rate."
+     ]
+    }
+   ],
+   "brand_label": "MoveBank",
+   "cdr_product_id": "ff2bc097-6390-4e1d-b97a-a3ebc42df30c",
+   "checklist_status": "needs_override",
+   "content_hash": "1c560efd05001b07",
+   "customer_type": "personal",
+   "effective_from": "2026-07-31T04:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.057",
+    "total_rate": "0.058",
+    "total_withheld_reason": null
+   },
+   "id": "movebank/ff2bc097-6390-4e1d-b97a-a3ebc42df30c",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Growth Saver",
+   "other_rates": [],
+   "review_flags": [
+    "FREE_TEXT_CONDITION",
+    "WITHDRAWAL_RULE_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://od1.cdr.digital.move.bank/api/cds-au/v1/banking/products/ff2bc097-6390-4e1d-b97a-a3ebc42df30c",
+   "terms_hash": "56534989a4a96e77"
+  }
+ }
+}

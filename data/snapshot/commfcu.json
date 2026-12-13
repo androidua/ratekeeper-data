@@ -1,0 +1,401 @@
+{
+ "bank_name": "CommFCU",
+ "normaliser_version": 1,
+ "products": {
+  "S14-EP": {
+   "bank_id": "commfcu",
+   "bank_name": "CommFCU",
+   "bank_page": "https://communityfirst.com.au/products/everyday-plus/",
+   "bank_terms_page": "https://communityfirst.com.au/support/important-information/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "100000",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Community First Credit Union",
+   "cdr_product_id": "S14-EP",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "6be5d0328c9c85e9",
+   "customer_type": "personal",
+   "effective_from": "2026-11-26T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commfcu/S14-EP",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 55,
+   "name": "Everyday Plus",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://netbank.communityfirst.com.au/cf-OpenBanking/cds-au/v1/banking/products/S14-EP",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S16-OS": {
+   "bank_id": "commfcu",
+   "bank_name": "CommFCU",
+   "bank_page": "https://communityfirst.com.au/products/online-saver",
+   "bank_terms_page": "https://communityfirst.com.au/support/important-information/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.0425",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Community First Credit Union",
+   "cdr_product_id": "S16-OS",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "5ada0522f225d20c",
+   "customer_type": "personal",
+   "effective_from": "2026-11-26T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0375",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commfcu/S16-OS",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Online Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://netbank.communityfirst.com.au/cf-OpenBanking/cds-au/v1/banking/products/S16-OS",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S18-JS": {
+   "bank_id": "commfcu",
+   "bank_name": "CommFCU",
+   "bank_page": "https://communityfirst.com.au/products/wildlife-saver-account/",
+   "bank_terms_page": "https://communityfirst.com.au/support/important-information/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "10000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0365",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "10000.01",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Community First Credit Union",
+   "cdr_product_id": "S18-JS",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "420af4fee4c5becb",
+   "customer_type": "personal",
+   "effective_from": "2026-11-26T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0365",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commfcu/S18-JS",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 17,
+   "min_age": null,
+   "name": "Wildlife Saver account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://netbank.communityfirst.com.au/cf-OpenBanking/cds-au/v1/banking/products/S18-JS",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S25-CS": {
+   "bank_id": "commfcu",
+   "bank_name": "CommFCU",
+   "bank_page": "https://communityfirst.com.au/products/christmas-saver-account",
+   "bank_terms_page": "https://communityfirst.com.au/support/important-information/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": "Interest payable on balances up to $30,000",
+     "max": "30000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0525",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest payable on balances up to $30,000",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "30000.01",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Community First Credit Union",
+   "cdr_product_id": "S25-CS",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "2ac0e5eb7238daf5",
+   "customer_type": "personal",
+   "effective_from": "2026-11-26T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0525",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commfcu/S25-CS",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Santa Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://netbank.communityfirst.com.au/cf-OpenBanking/cds-au/v1/banking/products/S25-CS",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S29-GS": {
+   "bank_id": "commfcu",
+   "bank_name": "CommFCU",
+   "bank_page": "https://communityfirst.com.au/products/goal-saver",
+   "bank_terms_page": "https://communityfirst.com.au/support/important-information/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "7000000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "7000000.01",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "A savings account that earns you bonus interest when you make at least one deposit of $50 each month, maintain a credit balance and make no withdrawals."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "To be eligible for Bonus Interest, no withdrawals can be made on the account in that month",
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": "A minimum deposit of $50 must be made each month to be eligible for bonus interest.",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $50 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "50"
+      },
+      {
+       "bank_wording": "To be eligible for Bonus Interest, the account balance must be zero or in credit.",
+       "cdr_type": "OTHER",
+       "kind": "unknown",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "FREE_TEXT_CONDITION"
+     ],
+     "key": "b-5e7db310",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "50"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "7000000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0475",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "7000000.01",
+       "rate": "0",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "Community First Credit Union",
+   "cdr_product_id": "S29-GS",
+   "checklist_status": "needs_override",
+   "content_hash": "5f1c5a250f909fe5",
+   "customer_type": "personal",
+   "effective_from": "2026-12-01T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.0475",
+    "total_rate": "0.048",
+    "total_withheld_reason": null
+   },
+   "id": "commfcu/S29-GS",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Goal Saver",
+   "other_rates": [],
+   "review_flags": [
+    "FREE_TEXT_CONDITION"
+   ],
+   "source_url": "https://netbank.communityfirst.com.au/cf-OpenBanking/cds-au/v1/banking/products/S29-GS",
+   "terms_hash": "3fa8345cfa36b77b"
+  },
+  "S99-FBOS": {
+   "bank_id": "commfcu",
+   "bank_name": "CommFCU",
+   "bank_page": "https://www.communityfirst.com.au/products/firstbiz-online-saver",
+   "bank_terms_page": "https://communityfirst.com.au/support/important-information/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.0275",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Community First Credit Union",
+   "cdr_product_id": "S99-FBOS",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "dd7aad276a11cd65",
+   "customer_type": "business",
+   "effective_from": "2026-11-26T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0375",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "commfcu/S99-FBOS",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "FIRSTBIZ ONLINE SAVER",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://netbank.communityfirst.com.au/cf-OpenBanking/cds-au/v1/banking/products/S99-FBOS",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

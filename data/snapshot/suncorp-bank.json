@@ -1,0 +1,413 @@
+{
+ "bank_name": "Suncorp Bank",
+ "normaliser_version": 1,
+ "products": {
+  "BPA": {
+   "bank_id": "suncorp-bank",
+   "bank_name": "Suncorp Bank",
+   "bank_page": "https://www.suncorpbank.com.au/business-banking/bank-accounts/business-premium-account.html",
+   "bank_terms_page": "https://www.suncorpbank.com.au/content/dam/suncorp/bank/documents/product-information/business-deposit-accounts.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Business Premium Variable Interest calculated daily and paid monthly on a tiered basis.",
+     "max": "19999",
+     "method": "PER_TIER",
+     "min": "1",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Business Premium Variable Interest calculated daily and paid monthly on a tiered basis. No interest is paid when account is operating in offset mode.",
+     "max": "49999",
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Business Premium Variable Interest calculated daily and paid monthly on a tiered basis. No interest is paid when account is operating in offset mode.",
+     "max": "99999",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Business Premium Variable Interest calculated daily and paid monthly on a tiered basis. No interest is paid when account is operating in offset mode.",
+     "max": "249999",
+     "method": "PER_TIER",
+     "min": "100000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Business Premium Variable Interest calculated daily and paid monthly on a tiered basis. No interest is paid when account is operating in offset mode.",
+     "max": "499999",
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Business Premium Variable Interest calculated daily and paid monthly on a tiered basis. No interest is paid when account is operating in offset mode.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "500000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Suncorp Bank",
+   "cdr_product_id": "BPA",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "3b01ac249191bc08",
+   "customer_type": "business",
+   "effective_from": "2020-04-30T14:00:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "suncorp-bank/BPA",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Premium Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://id-ob.suncorpbank.com.au/cds-au/v1/banking/products/BPA",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "BSA": {
+   "bank_id": "suncorp-bank",
+   "bank_name": "Suncorp Bank",
+   "bank_page": "https://www.suncorpbank.com.au/business-banking/bank-accounts/business-savings-account.html",
+   "bank_terms_page": "https://www.suncorpbank.com.au/content/dam/suncorp/bank/documents/product-information/business-deposit-accounts.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Business Saver Variable interest rate. Interest is calculated daily and paid monthly.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.024",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Suncorp Bank",
+   "cdr_product_id": "BSA",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "401b11c16e64bda2",
+   "customer_type": "business",
+   "effective_from": "2020-04-30T14:00:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.024",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "suncorp-bank/BSA",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Saver Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://id-ob.suncorpbank.com.au/cds-au/v1/banking/products/BSA",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "EDO": {
+   "bank_id": "suncorp-bank",
+   "bank_name": "Suncorp Bank",
+   "bank_page": "https://www.suncorpbank.com.au/bank-and-save/everyday-accounts/options.html",
+   "bank_terms_page": "https://www.suncorpbank.com.au/content/dam/suncorp/bank/documents/product-information/personal-deposit-account-pid.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Standard Interest on optional sub-accounts calculated daily and paid monthly. No interest is paid when account is operating in offset mode",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Interest on main account calculated daily and paid 6 monthly. . No interest is paid when account is operating in offset mode.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Suncorp Bank",
+   "cdr_product_id": "EDO",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "8d80fb2d10be21df",
+   "customer_type": "personal",
+   "effective_from": "2020-04-30T14:00:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "suncorp-bank/EDO",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 11,
+   "name": "Everyday Options Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://id-ob.suncorpbank.com.au/cds-au/v1/banking/products/EDO",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "FMDAatcall": {
+   "bank_id": "suncorp-bank",
+   "bank_name": "Suncorp Bank",
+   "bank_page": "https://www.suncorpbank.com.au/business-banking/bank-accounts/farm-management.html",
+   "bank_terms_page": "https://www.suncorpbank.com.au/content/dam/suncorp/bank/documents/product-information/farm-management-deposit-account-pid.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "FMDA Variable Interest is calculated daily and paid anually into the nominated account (not into the Farm Management Deposit Account) on the anniversary of account opening. Calculated on the credit balance.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Suncorp Bank",
+   "cdr_product_id": "FMDAatcall",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "4a3fe90bdae27864",
+   "customer_type": "business",
+   "effective_from": "2021-06-24T14:00:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.02",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "suncorp-bank/FMDAatcall",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Farm Management Deposit Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://id-ob.suncorpbank.com.au/cds-au/v1/banking/products/FMDAatcall",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "GS": {
+   "bank_id": "suncorp-bank",
+   "bank_name": "Suncorp Bank",
+   "bank_page": "https://www.suncorpbank.com.au/bank-and-save/savings-accounts/growth-saver.html",
+   "bank_terms_page": "https://www.suncorpbank.com.au/content/dam/suncorp/bank/documents/product-information/personal-deposit-account-pid.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Standard Interest calculated daily and paid monthly. If you do not meet the Bonus Conditions in a calendar month you still earn Standard Interest on daily balances.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Earn Bonus Interest when you grow your net balance by $200 (excluding interest) and make no more than 1 withdrawal in the calendar month."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Minimum balance increase per month of $200",
+       "cdr_type": "DEPOSIT_BALANCE_INCREASED",
+       "kind": "monthly",
+       "label": "Grow your balance by at least $200 in the month, not counting interest",
+       "source": "cdr",
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "unit": "AUD",
+       "value": "200"
+      },
+      {
+       "bank_wording": "Maximum of 1 withdrawal per month",
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no more than 1 withdrawal in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "1"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-83597508",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.055",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Closing balance on the last day of the month (excl. interest) at least $200 greater than the closing balance on the last day of the previous month and no more than 1 withdrawal in the month.",
+      "Bonus Interest - conditions must be met for bonus interest to be paid."
+     ]
+    }
+   ],
+   "brand_label": "Suncorp Bank",
+   "cdr_product_id": "GS",
+   "checklist_status": "structured",
+   "content_hash": "7c545181f7b08ef2",
+   "customer_type": "personal",
+   "effective_from": "2020-04-30T14:00:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.055",
+    "total_rate": "0.056",
+    "total_withheld_reason": null
+   },
+   "id": "suncorp-bank/GS",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 11,
+   "name": "Growth Saver Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://id-ob.suncorpbank.com.au/cds-au/v1/banking/products/GS",
+   "terms_hash": "9aa90d5ebfc1997a"
+  },
+  "KS": {
+   "bank_id": "suncorp-bank",
+   "bank_name": "Suncorp Bank",
+   "bank_page": "https://www.suncorpbank.com.au/bank-and-save/kids-bank-accounts/kids-savings-account.html",
+   "bank_terms_page": "https://www.suncorpbank.com.au/content/dam/suncorp/bank/documents/product-information/personal-deposit-account-pid.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Standard Interest calculated daily and paid monthly. If you do not meet the Bonus Conditions in a calendar month you still earn Standard Interest on daily balances.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Earn Bonus Interest when you deposit at least $20 each month and make no more than 1 withdrawal in the calendar month."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Maximum of 1 withdrawal per month",
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no more than 1 withdrawal in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "1"
+      },
+      {
+       "bank_wording": "Minimum deposit of $20 per month",
+       "cdr_type": "MIN_DEPOSITS",
+       "kind": "monthly",
+       "label": "Make at least 20 deposits in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSITS",
+       "unit": "COUNT",
+       "value": "20"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITION_VALUE_UNUSUAL"
+     ],
+     "key": "b-12b75afc",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "20"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "1"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0445",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus interest is paid when you deposit at least $20 each month and make no more than 1 withdrawal in the month.",
+      "Bonus interest - conditions must be met for bonus interest to be paid."
+     ]
+    }
+   ],
+   "brand_label": "Suncorp Bank",
+   "cdr_product_id": "KS",
+   "checklist_status": "needs_override",
+   "content_hash": "b89fe6ef51275852",
+   "customer_type": "personal",
+   "effective_from": "2020-04-30T14:00:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0035",
+    "bonus_rate": "0.0445",
+    "total_rate": "0.048",
+    "total_withheld_reason": null
+   },
+   "id": "suncorp-bank/KS",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 18,
+   "min_age": null,
+   "name": "Kids Savings",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITION_VALUE_UNUSUAL"
+   ],
+   "source_url": "https://id-ob.suncorpbank.com.au/cds-au/v1/banking/products/KS",
+   "terms_hash": "9c4f7094d3295fa7"
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "bank_name": "Easy Street",
+ "normaliser_version": 1,
+ "products": {
+  "S37-FS": {
+   "bank_id": "easy-street",
+   "bank_name": "Easy Street",
+   "bank_page": "https://easystreet.com.au/products/flex-saver-account",
+   "bank_terms_page": "https://easystreet.com.au/support/important-information-disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest calculated daily, paid monthly",
+     "max": "3000000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0555",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest calculated daily, paid monthly",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "3000000.01",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Easystreet",
+   "cdr_product_id": "S37-FS",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "36a4d8ceac931eb8",
+   "customer_type": "personal",
+   "effective_from": "2026-11-19T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0555",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "easy-street/S37-FS",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Flex Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ebranch.easystreet.com.au/es-OpenBanking/cds-au/v1/banking/products/S37-FS",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

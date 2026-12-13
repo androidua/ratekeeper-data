@@ -1,0 +1,88 @@
+{
+ "bank_name": "RSL Money",
+ "normaliser_version": 1,
+ "products": {
+  "4007302f-9762-4f5e-8054-5cb2116e0f37": {
+   "bank_id": "rsl-money",
+   "bank_name": "RSL Money",
+   "bank_page": "https://www.rslmoney.com.au/products/rsl-money-sub-branch-account",
+   "bank_terms_page": "https://www.rslmoney.com.au/disclosuredocuments",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.021",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "RSL Money Prod",
+   "cdr_product_id": "4007302f-9762-4f5e-8054-5cb2116e0f37",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "cc72dc7005f1754e",
+   "customer_type": "business",
+   "effective_from": "2024-04-23T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.021",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "rsl-money/4007302f-9762-4f5e-8054-5cb2116e0f37",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Sub Branch Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.open.rslmoney.com.au/cds-au/v1/banking/products/4007302f-9762-4f5e-8054-5cb2116e0f37",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "53173a06-7fd8-4fc3-bdce-871dcd373830": {
+   "bank_id": "rsl-money",
+   "bank_name": "RSL Money",
+   "bank_page": "https://www.rslmoney.com.au/products/rsl-money-everyday-account",
+   "bank_terms_page": "https://www.rslmoney.com.au/disclosuredocuments",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "RSL Money Prod",
+   "cdr_product_id": "53173a06-7fd8-4fc3-bdce-871dcd373830",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "32147e77770622d1",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "rsl-money/53173a06-7fd8-4fc3-bdce-871dcd373830",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "RSL Everyday Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.open.rslmoney.com.au/cds-au/v1/banking/products/53173a06-7fd8-4fc3-bdce-871dcd373830",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

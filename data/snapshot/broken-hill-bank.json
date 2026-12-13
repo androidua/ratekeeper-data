@@ -1,0 +1,307 @@
+{
+ "bank_name": "Broken Hill Bank",
+ "normaliser_version": 1,
+ "products": {
+  "20": {
+   "bank_id": "broken-hill-bank",
+   "bank_name": "Broken Hill Bank",
+   "bank_page": "https://brokenhill.bank/savings",
+   "bank_terms_page": "https://brokenhill.bank/savings",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "PER_TIER",
+     "min": "1000",
+     "rate": "0.017",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0235",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.0255",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "500000",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Broken Hill Bank",
+   "cdr_product_id": "20",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "9f2cd21aea44569e",
+   "customer_type": "personal",
+   "effective_from": "2007-05-31T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.015",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "broken-hill-bank/20",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "eCall Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.bhccu.com.au/cds-au/v1/banking/products/20",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "21": {
+   "bank_id": "broken-hill-bank",
+   "bank_name": "Broken Hill Bank",
+   "bank_page": "https://brokenhill.bank/savings",
+   "bank_terms_page": "https://brokenhill.bank/savings",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0175",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Broken Hill Bank",
+   "cdr_product_id": "21",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "0c27f6696fbc3656",
+   "customer_type": "personal",
+   "effective_from": "2001-07-02T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0175",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "broken-hill-bank/21",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Santa Saver Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.bhccu.com.au/cds-au/v1/banking/products/21",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "45": {
+   "bank_id": "broken-hill-bank",
+   "bank_name": "Broken Hill Bank",
+   "bank_page": "https://brokenhill.bank/youth-and-kids",
+   "bank_terms_page": "https://brokenhill.bank/youth-and-kids",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.0075",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Broken Hill Bank",
+   "cdr_product_id": "45",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "26212e78073706bf",
+   "customer_type": "personal",
+   "effective_from": "2001-07-02T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.03",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "broken-hill-bank/45",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 12,
+   "min_age": null,
+   "name": "Busy Bee Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.bhccu.com.au/cds-au/v1/banking/products/45",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "46": {
+   "bank_id": "broken-hill-bank",
+   "bank_name": "Broken Hill Bank",
+   "bank_page": "https://brokenhill.bank/youth-and-kids",
+   "bank_terms_page": "https://brokenhill.bank/youth-and-kids",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.0075",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Broken Hill Bank",
+   "cdr_product_id": "46",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "f501f56c1f04522e",
+   "customer_type": "personal",
+   "effective_from": "2001-07-02T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.03",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "broken-hill-bank/46",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 18,
+   "min_age": 12,
+   "name": "Super Youth Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.bhccu.com.au/cds-au/v1/banking/products/46",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "50": {
+   "bank_id": "broken-hill-bank",
+   "bank_name": "Broken Hill Bank",
+   "bank_page": "https://brokenhill.bank/access",
+   "bank_terms_page": "https://brokenhill.bank/access",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "1000",
+     "rate": "0.0115",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.014",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.016",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "500000",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Broken Hill Bank",
+   "cdr_product_id": "50",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "c667fdc50000041a",
+   "customer_type": "personal",
+   "effective_from": "2001-07-02T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0115",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "broken-hill-bank/50",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "OTC Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.bhccu.com.au/cds-au/v1/banking/products/50",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

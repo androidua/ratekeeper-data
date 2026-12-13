@@ -1,0 +1,449 @@
+{
+ "bank_name": "Bendigo Bank",
+ "normaliser_version": 1,
+ "products": {
+  "127b2ef2-a72c-4d51-bb46-cafe5f9bef42": {
+   "bank_id": "bendigo-bank",
+   "bank_name": "Bendigo Bank",
+   "bank_page": "https://www.bendigobank.com.au/personal/transaction-accounts/easy-retirement-account/",
+   "bank_terms_page": "https://www.bendigobank.com.au/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.022",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.027",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bendigo Bank",
+   "cdr_product_id": "127b2ef2-a72c-4d51-bb46-cafe5f9bef42",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "864d431c05d2017f",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0035",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bendigo-bank/127b2ef2-a72c-4d51-bb46-cafe5f9bef42",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 55,
+   "name": "Bendigo Easy Retirement Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.cdr.bendigobank.com.au/cds-au/v1/banking/products/127b2ef2-a72c-4d51-bb46-cafe5f9bef42",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "1c7fb67a-446b-4dc5-94e5-9e5f716a87bb": {
+   "bank_id": "bendigo-bank",
+   "bank_name": "Bendigo Bank",
+   "bank_page": "https://www.bendigobank.com.au/personal/transaction-accounts/student-account/",
+   "bank_terms_page": "https://www.bendigobank.com.au/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "250",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "2000",
+     "method": "WHOLE_BALANCE",
+     "min": "250",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "5000",
+     "method": "WHOLE_BALANCE",
+     "min": "2000",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bendigo Bank",
+   "cdr_product_id": "1c7fb67a-446b-4dc5-94e5-9e5f716a87bb",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "3731df0db39e9440",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bendigo-bank/1c7fb67a-446b-4dc5-94e5-9e5f716a87bb",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 12,
+   "name": "Bendigo Student Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.cdr.bendigobank.com.au/cds-au/v1/banking/products/1c7fb67a-446b-4dc5-94e5-9e5f716a87bb",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "65294c0f-0db3-47b0-b556-e24fd7e83849": {
+   "bank_id": "bendigo-bank",
+   "bank_name": "Bendigo Bank",
+   "bank_page": "https://www.bendigobank.com.au/business/accounts/farm-management-deposit/",
+   "bank_terms_page": "https://www.bendigobank.com.au/globalassets/documents/disclosures/bendigo-business-accounts-and-facilities.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "1000",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "800000",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bendigo Bank",
+   "cdr_product_id": "65294c0f-0db3-47b0-b556-e24fd7e83849",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "95b929184d730681",
+   "customer_type": "business",
+   "effective_from": "2025-02-09T14:00:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bendigo-bank/65294c0f-0db3-47b0-b556-e24fd7e83849",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Variable Rate Farm Management Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.cdr.bendigobank.com.au/cds-au/v1/banking/products/65294c0f-0db3-47b0-b556-e24fd7e83849",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "6d6b4d2d-55b4-48ef-afeb-b5d4a6d0cae4": {
+   "bank_id": "bendigo-bank",
+   "bank_name": "Bendigo Bank",
+   "bank_page": "https://www.bendigobank.com.au/business/business-savings-accounts/",
+   "bank_terms_page": "https://www.bendigobank.com.au/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.017",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bendigo Bank",
+   "cdr_product_id": "6d6b4d2d-55b4-48ef-afeb-b5d4a6d0cae4",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "6a45e0709368ada7",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.017",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bendigo-bank/6d6b4d2d-55b4-48ef-afeb-b5d4a6d0cae4",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bendigo Business EasySaver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.cdr.bendigobank.com.au/cds-au/v1/banking/products/6d6b4d2d-55b4-48ef-afeb-b5d4a6d0cae4",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "c2044188-1f73-46d9-95e6-5852f3fb4d92": {
+   "bank_id": "bendigo-bank",
+   "bank_name": "Bendigo Bank",
+   "bank_page": "https://www.bendigobank.com.au/personal/savings-accounts/easysaver-account/",
+   "bank_terms_page": "https://www.bendigobank.com.au/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0405",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bendigo Bank",
+   "cdr_product_id": "c2044188-1f73-46d9-95e6-5852f3fb4d92",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "5bc1567cc80d7330",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0405",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bendigo-bank/c2044188-1f73-46d9-95e6-5852f3fb4d92",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bendigo EasySaver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.cdr.bendigobank.com.au/cds-au/v1/banking/products/c2044188-1f73-46d9-95e6-5852f3fb4d92",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "cb6f3716-4e76-4e5b-b79d-0720756a21ac": {
+   "bank_id": "bendigo-bank",
+   "bank_name": "Bendigo Bank",
+   "bank_page": "https://www.bendigobank.com.au/personal/savings-accounts/reward-saver/",
+   "bank_terms_page": "https://www.bendigobank.com.au/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Bonus interest rate available when you grow your balance each month."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "In addition to interest paid by us.",
+       "cdr_type": "DEPOSIT_BALANCE_INCREASED",
+       "kind": "monthly",
+       "label": "Have a higher balance at the end of the month, not counting interest",
+       "source": "cdr",
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "unit": "AUD",
+       "value": "0.01"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "DIFFERS_BY_AGE"
+     ],
+     "key": "b-f31e714a",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "value": "0.01"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0515",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "For customers 31 years old or older Subject to eligibility criteria being met",
+      "Bonus Rate in addition to variable (Base) rate where criteria is met When you grow your balance every month* Watch your savings grow without worrying about monthly service fees",
+      "For customers 30 years old or younger, subject to eligibility criteria being met",
+      "Bonus Rate in addition to variable (Base) rate where criteria is met. When you grow your balance every month* Watch your savings grow without worrying about monthly service fees"
+     ]
+    }
+   ],
+   "brand_label": "Bendigo Bank",
+   "cdr_product_id": "cb6f3716-4e76-4e5b-b79d-0720756a21ac",
+   "checklist_status": "needs_override",
+   "content_hash": "98f8c2ed78fbc83d",
+   "customer_type": "personal",
+   "effective_from": "2021-03-09T13:00:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.0515",
+    "total_rate": "0.0525",
+    "total_withheld_reason": null
+   },
+   "id": "bendigo-bank/cb6f3716-4e76-4e5b-b79d-0720756a21ac",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bendigo Reward Saver",
+   "other_rates": [],
+   "review_flags": [
+    "DIFFERS_BY_AGE"
+   ],
+   "source_url": "https://api.cdr.bendigobank.com.au/cds-au/v1/banking/products/cb6f3716-4e76-4e5b-b79d-0720756a21ac",
+   "terms_hash": "ef4ecf5985ef1e33"
+  },
+  "d898056d-054a-4a1b-b78f-54875584191d": {
+   "bank_id": "bendigo-bank",
+   "bank_name": "Bendigo Bank",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.01",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bendigo Bank",
+   "cdr_product_id": "d898056d-054a-4a1b-b78f-54875584191d",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d13fb68a3b4b0089",
+   "customer_type": "personal",
+   "effective_from": "2025-08-08T02:01:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.01",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bendigo-bank/d898056d-054a-4a1b-b78f-54875584191d",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bendigo Cash Management Account (CMA)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.cdr.bendigobank.com.au/cds-au/v1/banking/products/d898056d-054a-4a1b-b78f-54875584191d",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "e7e9fe9a-f9e9-4316-a78f-8f00a1850daf": {
+   "bank_id": "bendigo-bank",
+   "bank_name": "Bendigo Bank",
+   "bank_page": "https://www.bendigobank.com.au/personal/savings-accounts/piggysaver-account/",
+   "bank_terms_page": "https://www.bendigobank.com.au/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0405",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bendigo Bank",
+   "cdr_product_id": "e7e9fe9a-f9e9-4316-a78f-8f00a1850daf",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "efee06c87e64c8b6",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0405",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bendigo-bank/e7e9fe9a-f9e9-4316-a78f-8f00a1850daf",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 12,
+   "min_age": null,
+   "name": "Bendigo PiggySaver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.cdr.bendigobank.com.au/cds-au/v1/banking/products/e7e9fe9a-f9e9-4316-a78f-8f00a1850daf",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

@@ -1,0 +1,397 @@
+{
+ "bank_name": "NATIONAL AUSTRALIA BANK",
+ "normaliser_version": 1,
+ "products": {
+  "11662a88-dfad-489a-b1c0-d837ff49ea27": {
+   "bank_id": "national-australia-bank",
+   "bank_name": "NATIONAL AUSTRALIA BANK",
+   "bank_page": "https://www.nab.com.au/personal/accounts/transaction-accounts/nab-retirement-account",
+   "bank_terms_page": "https://www.nab.com.au/personal/help-and-guidance/terms-and-conditions-for-personal-products/personal-transaction-and-savings-products",
+   "base_rates": [
+    {
+     "bank_wording": "$1 - $9,999",
+     "max": "9999",
+     "method": "PER_TIER",
+     "min": "1",
+     "rate": "0.0015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "$10,000 - $49,999",
+     "max": "49999",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.0195",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "$50,000 - $249,999",
+     "max": "249999",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0245",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "$250,000 plus",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.026",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "NAB",
+   "cdr_product_id": "11662a88-dfad-489a-b1c0-d837ff49ea27",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "45dd6bd866a1a20c",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0015",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "national-australia-bank/11662a88-dfad-489a-b1c0-d837ff49ea27",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 55,
+   "name": "NAB Retirement Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.api.nab.com.au/cds-au/v1/banking/products/11662a88-dfad-489a-b1c0-d837ff49ea27",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "24873cd3-7660-42b4-8e05-92b2c846a052": {
+   "bank_id": "national-australia-bank",
+   "bank_name": "NATIONAL AUSTRALIA BANK",
+   "bank_page": "https://www.nab.com.au/business/accounts/transaction-accounts/nab-business-interest-account",
+   "bank_terms_page": "https://www.nab.com.au/business/tools/forms-and-documents/nab-business-products",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "1",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.012",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0135",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "NAB",
+   "cdr_product_id": "24873cd3-7660-42b4-8e05-92b2c846a052",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "944195d35dd6355a",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "national-australia-bank/24873cd3-7660-42b4-8e05-92b2c846a052",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "NAB Business Interest Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.api.nab.com.au/cds-au/v1/banking/products/24873cd3-7660-42b4-8e05-92b2c846a052",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "2d188a0a-4e27-4c0f-9a6c-2eccdf534f91": {
+   "bank_id": "national-australia-bank",
+   "bank_name": "NATIONAL AUSTRALIA BANK",
+   "bank_page": "https://www.nab.com.au/personal/accounts/savings-accounts/nab-reward-saver",
+   "bank_terms_page": "https://www.nab.com.au/personal/help-and-guidance/terms-and-conditions-for-personal-products/personal-transaction-and-savings-products",
+   "base_rates": [
+    {
+     "bank_wording": "Earn the base interest rate even if you withdraw your savings",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Grow your savings faster with bonus interest for regular deposits and no withdrawals.",
+    "Earn the base interest rate even if you withdraw your savings. Earn bonus interest for each month that you make at least one deposit on or before the second last banking day of that month and no withdrawals during that month"
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "To receive bonus interest for the month, customer must make at least one deposit on or before the second last banking day and no withdrawals.",
+       "cdr_type": "OTHER",
+       "kind": "monthly",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "deadline": "second_last_business_day",
+     "deadline_source": "bank_wording",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT",
+      "DEADLINE_IN_TEXT"
+     ],
+     "key": "b-88eb5b20",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSITS",
+       "value": "1"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0549",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Earn bonus interest for each month that you make at least one deposit before the second last banking day of that month and no withdrawals during that month"
+     ]
+    }
+   ],
+   "brand_label": "NAB",
+   "cdr_product_id": "2d188a0a-4e27-4c0f-9a6c-2eccdf534f91",
+   "checklist_status": "needs_override",
+   "content_hash": "339c52f8d8d6e096",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": "0.0549",
+    "total_rate": "0.055",
+    "total_withheld_reason": null
+   },
+   "id": "national-australia-bank/2d188a0a-4e27-4c0f-9a6c-2eccdf534f91",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "NAB Reward Saver",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT",
+    "DEADLINE_IN_TEXT"
+   ],
+   "source_url": "https://openbank.api.nab.com.au/cds-au/v1/banking/products/2d188a0a-4e27-4c0f-9a6c-2eccdf534f91",
+   "terms_hash": "0fa57ae86ff1630c"
+  },
+  "a97fad3e-9d44-4b4e-8279-3722edefae52": {
+   "bank_id": "national-australia-bank",
+   "bank_name": "NATIONAL AUSTRALIA BANK",
+   "bank_page": "https://www.nab.com.au/personal/accounts/savings-accounts/nab-isaver",
+   "bank_terms_page": "https://www.nab.com.au/personal/help-and-guidance/terms-and-conditions-for-personal-products/personal-transaction-and-savings-products",
+   "base_rates": [
+    {
+     "bank_wording": "At a minimum, you'll get this rate (subject to change) on your balance, regardless of how many transactions you make.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0185",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "NAB",
+   "cdr_product_id": "a97fad3e-9d44-4b4e-8279-3722edefae52",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "90371d22e93420a0",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0185",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "national-australia-bank/a97fad3e-9d44-4b4e-8279-3722edefae52",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [
+      "20000000"
+     ],
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Introductory bonus margin is only available for a period of 4 months to customers who have not held a NAB iSaver in the last 12 months (on balances up to $20 million).",
+       "cdr_type": "OTHER",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": null,
+     "flags": [
+      "INTRO_LENGTH_ONLY_IN_TEXT",
+      "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+     ],
+     "key": "b-3956616c",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.039",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "In addition, you'll also get this for the first four months after opening your first NAB iSaver account for balances up to $20 million."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "NAB iSaver",
+   "other_rates": [],
+   "review_flags": [
+    "INTRO_LENGTH_ONLY_IN_TEXT",
+    "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+   ],
+   "source_url": "https://openbank.api.nab.com.au/cds-au/v1/banking/products/a97fad3e-9d44-4b4e-8279-3722edefae52",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "afa21411-ef95-470e-9053-83d8cd33ddc6": {
+   "bank_id": "national-australia-bank",
+   "bank_name": "NATIONAL AUSTRALIA BANK",
+   "bank_page": "https://www.nab.com.au/personal/accounts/savings-accounts/nab-cash-manager",
+   "bank_terms_page": "https://www.nab.com.au/personal/help-and-guidance/nab-cash-manager-terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "NAB",
+   "cdr_product_id": "afa21411-ef95-470e-9053-83d8cd33ddc6",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "74075e5a944d4ce1",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "national-australia-bank/afa21411-ef95-470e-9053-83d8cd33ddc6",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "NAB Cash Manager",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.api.nab.com.au/cds-au/v1/banking/products/afa21411-ef95-470e-9053-83d8cd33ddc6",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "b15d3e39-a110-4da6-b2f6-d634bbc99b82": {
+   "bank_id": "national-australia-bank",
+   "bank_name": "NATIONAL AUSTRALIA BANK",
+   "bank_page": "https://www.nab.com.au/business/accounts/savings-and-deposit-accounts/nab-business-cash-maximiser-account",
+   "bank_terms_page": "https://www.nab.com.au/business/tools/forms-and-documents/nab-business-products",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Yes (only if balance of account is $10,000 or more)",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.0175",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "NAB",
+   "cdr_product_id": "b15d3e39-a110-4da6-b2f6-d634bbc99b82",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "0a7290cf3c2b657e",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "national-australia-bank/b15d3e39-a110-4da6-b2f6-d634bbc99b82",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "NAB Business Cash Maximiser",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.api.nab.com.au/cds-au/v1/banking/products/b15d3e39-a110-4da6-b2f6-d634bbc99b82",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

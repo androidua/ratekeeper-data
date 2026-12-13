@@ -1,0 +1,265 @@
+{
+ "bank_name": "Regional Australia Bank",
+ "normaliser_version": 1,
+ "products": {
+  "0a5b3d7e-dd00-4b7c-b557-91450356730a": {
+   "bank_id": "regional-australia-bank",
+   "bank_name": "Regional Australia Bank",
+   "bank_page": "https://www.regionalaustraliabank.com.au/personal/products/everyday-accounts/freedom-retirement",
+   "bank_terms_page": "https://www.regionalaustraliabank.com.au/about-us/corporate-documents/product-terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is per annum (p.a.). Rate applies to account balances up to $2,000.",
+     "max": "1999.99",
+     "method": "PER_TIER",
+     "min": "1",
+     "rate": "0.0075",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is per annum (p.a.). Rate applies to portion $2,000 to $50,000",
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "2000",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is per annum (p.a.). Rate applies to balances between $50,000.00 and $249,999.99",
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is per annum (p.a.). Rate applies to balances greater than $250,000.00",
+     "max": "999999.99",
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Regional Australia Bank",
+   "cdr_product_id": "0a5b3d7e-dd00-4b7c-b557-91450356730a",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "54101fb9cd92dfdf",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0075",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "regional-australia-bank/0a5b3d7e-dd00-4b7c-b557-91450356730a",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 55,
+   "name": "Freedom Retirement Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public-data.cdr.regaustbank.io/cds-au/v1/banking/products/0a5b3d7e-dd00-4b7c-b557-91450356730a",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "2093f291-11bf-4890-9d21-463b567dc19e": {
+   "bank_id": "regional-australia-bank",
+   "bank_name": "Regional Australia Bank",
+   "bank_page": "https://www.regionalaustraliabank.com.au/personal/products/savings-accounts/internet-maximiser",
+   "bank_terms_page": "https://www.regionalaustraliabank.com.au/about-us/corporate-documents/product-terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is per annum (p.a.). A standard interest rate applies to all balances. Interest is calculated on the daily balance and paid to the account monthly.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Regional Australia Bank",
+   "cdr_product_id": "2093f291-11bf-4890-9d21-463b567dc19e",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "2fbe15fea1a33899",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0375",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "regional-australia-bank/2093f291-11bf-4890-9d21-463b567dc19e",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Internet Maximiser Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public-data.cdr.regaustbank.io/cds-au/v1/banking/products/2093f291-11bf-4890-9d21-463b567dc19e",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "26fbc357-1a90-433a-87ea-f968ec09da06": {
+   "bank_id": "regional-australia-bank",
+   "bank_name": "Regional Australia Bank",
+   "bank_page": "https://www.regionalaustraliabank.com.au/personal/products/savings-accounts/savings-booster",
+   "bank_terms_page": "https://www.regionalaustraliabank.com.au/about-us/corporate-documents/product-terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": "Base Interest Rate is 0.00% pa. Interest payable reverts to Base Interest if interest conditions are not met.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "MAX_WITHDRAWAL_AMOUNT",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $100 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "100"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-90f8c299",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "1",
+       "rate": "0.055",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Deposit at least $100 and don’t make any withdrawals through the month to receive boosted interest for that month.",
+      "Interest is per annum. Deposit at least $100 and don’t make any withdrawals through the month to receive boosted interest for that month. Bonus interest paid on portion of account balance up to $250,000. Interest payable reverts to Base Interest if interest conditions are not met. Base Interest applies on the whole balance."
+     ]
+    }
+   ],
+   "brand_label": "Regional Australia Bank",
+   "cdr_product_id": "26fbc357-1a90-433a-87ea-f968ec09da06",
+   "checklist_status": "structured",
+   "content_hash": "009eb2ba45eaf5b6",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": "0.055",
+    "total_rate": "0.055",
+    "total_withheld_reason": null
+   },
+   "id": "regional-australia-bank/26fbc357-1a90-433a-87ea-f968ec09da06",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Savings Booster Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public-data.cdr.regaustbank.io/cds-au/v1/banking/products/26fbc357-1a90-433a-87ea-f968ec09da06",
+   "terms_hash": "1413b3d382542e17"
+  },
+  "8fa9fb51-9f4d-4d3f-b586-f9b48c25287d": {
+   "bank_id": "regional-australia-bank",
+   "bank_name": "Regional Australia Bank",
+   "bank_page": null,
+   "bank_terms_page": "https://www.regionalaustraliabank.com.au/about-us/corporate-documents",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is per annum (p.a.). Interest payable reverts to Base Interest if interest after Introductory period of 90 days.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Regional Australia Bank",
+   "cdr_product_id": "8fa9fb51-9f4d-4d3f-b586-f9b48c25287d",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "19a9ab5f131f03c6",
+   "customer_type": "personal",
+   "effective_from": "2024-12-10T13:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0375",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "regional-australia-bank/8fa9fb51-9f4d-4d3f-b586-f9b48c25287d",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [],
+     "duration": "P3M",
+     "flags": [],
+     "key": "b-907c8b7c",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.022",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Interest is per annum (p.a.). Introductory Variable Interest Rate for the period of 90 days of the first 90 days within opening account."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public-data.cdr.regaustbank.io/cds-au/v1/banking/products/8fa9fb51-9f4d-4d3f-b586-f9b48c25287d",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

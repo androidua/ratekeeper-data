@@ -1,0 +1,135 @@
+{
+ "bank_name": "Ubank",
+ "normaliser_version": 1,
+ "products": {
+  "1": {
+   "bank_id": "ubank",
+   "bank_name": "Ubank",
+   "bank_page": "https://www.ubank.com.au/banking/savings-account",
+   "bank_terms_page": "https://www.ubank.com.au/general-terms",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT",
+      "OTHER_ACCOUNT_INVOLVED"
+     ],
+     "key": "b-0e23e9ba",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "value": "1"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "100000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.056",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "100000.01",
+       "rate": "0.056",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "1000000",
+       "method": "PER_TIER",
+       "min": "250000.01",
+       "rate": "0.056",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Customer must grow their total Save account balances by at least $1 each month, excluding interest credits. Does not include accounts that are linked as offsets at the end of the month.",
+      "Everyday Bonus Rate"
+     ]
+    }
+   ],
+   "brand_label": "ubank",
+   "cdr_product_id": "1",
+   "checklist_status": "needs_override",
+   "content_hash": "7980f2fd644b7e76",
+   "customer_type": "personal",
+   "effective_from": "2017-11-30T13:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": "0.056",
+    "total_rate": null,
+    "total_withheld_reason": "no_base_rate_published"
+   },
+   "id": "ubank/1",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [],
+     "duration": "P4M",
+     "flags": [],
+     "key": "b-c6449862",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": "100000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.009",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "100000.01",
+       "rate": "0.009",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "1000000",
+       "method": "PER_TIER",
+       "min": "250000.01",
+       "rate": "0.009",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "1000000.01",
+       "rate": "0",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Welcome Bonus for eligible new customers. Only paid when Bonus Interest criteria is met. Rates on Shared accounts may be different."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "Save account",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT",
+    "NO_BASE_RATE_PUBLISHED",
+    "OTHER_ACCOUNT_INVOLVED"
+   ],
+   "source_url": "https://public.cdr-api.86400.com.au/cds-au/v1/banking/products/1",
+   "terms_hash": "8ac965643c8f04be"
+  }
+ }
+}

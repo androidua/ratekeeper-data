@@ -1,0 +1,516 @@
+{
+ "bank_name": "Newcastle Permanent",
+ "normaliser_version": 1,
+ "products": {
+  "AC_everyday": {
+   "bank_id": "newcastle-permanent",
+   "bank_name": "Newcastle Permanent",
+   "bank_page": "https://www.newcastlepermanent.com.au/personal/everyday-banking/everyday-account",
+   "bank_terms_page": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": "Credit interest you earn is worked out as tiered interest using the annual rate divided by 365 on the daily opening balance and paid six monthly to the account on the last day of June and December.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Newcastle Permanent",
+   "cdr_product_id": "AC_everyday",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "0c1ba9a219c2cc3e",
+   "customer_type": "personal",
+   "effective_from": "2011-03-15T00:00:00+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "newcastle-permanent/AC_everyday",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Everyday Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.newcastlepermanent.com.au/cds-au/v1/banking/products/AC_everyday",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "AC_everydayoffsetpartial": {
+   "bank_id": "newcastle-permanent",
+   "bank_name": "Newcastle Permanent",
+   "bank_page": "https://www.newcastlepermanent.com.au/personal/everyday-banking/everyday-account",
+   "bank_terms_page": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": "For portion not offset against loan",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Newcastle Permanent",
+   "cdr_product_id": "AC_everydayoffsetpartial",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "7dd85e111448ca17",
+   "customer_type": "personal",
+   "effective_from": "2011-03-15T00:00:00+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "newcastle-permanent/AC_everydayoffsetpartial",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Everyday Account with partial interest offset",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.newcastlepermanent.com.au/cds-au/v1/banking/products/AC_everydayoffsetpartial",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "AC_onlinesavings": {
+   "bank_id": "newcastle-permanent",
+   "bank_name": "Newcastle Permanent",
+   "bank_page": "https://www.newcastlepermanent.com.au/personal/saving-accounts/online-savings-account",
+   "bank_terms_page": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.01",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Newcastle Permanent",
+   "cdr_product_id": "AC_onlinesavings",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "f929329c15e371eb",
+   "customer_type": "personal",
+   "effective_from": "2011-03-15T00:00:00+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.01",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "newcastle-permanent/AC_onlinesavings",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [],
+     "duration": "P3M",
+     "flags": [],
+     "key": "b-3f25023f",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.045",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Online Savings Account (including Intro)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.newcastlepermanent.com.au/cds-au/v1/banking/products/AC_onlinesavings",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "AC_smartsaver": {
+   "bank_id": "newcastle-permanent",
+   "bank_name": "Newcastle Permanent",
+   "bank_page": "https://www.newcastlepermanent.com.au/personal/saving-accounts/smart-saver-account",
+   "bank_terms_page": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": "Standard interest is earned every calendar month that your smart saver account has maintained a positive balance. The standard variable rate applies to your entire balance, regardless of if the bonus conditions are met.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-ae5e995b",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "value": "0.01"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "2"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "50000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0555",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "100000",
+       "method": "PER_TIER",
+       "min": "50000",
+       "rate": "0.0495",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "100000",
+       "rate": "0.0495",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "250000",
+       "rate": "0.0495",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Grow balance and 2 or less withdrawals per month",
+      "Bonus interest is paid on each portion of your balance within each strata (tier). This means that different rates of interest apply to different parts of your account balance. To qualify for bonus interest, you must grow your balance by any amount (excluding interest earned) from the first to the last day of the month and make no more than 2 withdrawals within the calendar month. If an account is closed, no bonus interest will be payable for the month of closure."
+     ]
+    }
+   ],
+   "brand_label": "Newcastle Permanent",
+   "cdr_product_id": "AC_smartsaver",
+   "checklist_status": "needs_override",
+   "content_hash": "67704f8fea1149d0",
+   "customer_type": "personal",
+   "effective_from": "2017-02-26T00:00:00+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.0555",
+    "total_rate": "0.056",
+    "total_withheld_reason": null
+   },
+   "id": "newcastle-permanent/AC_smartsaver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 25,
+   "name": "Smart Saver Account",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://openbank.newcastlepermanent.com.au/cds-au/v1/banking/products/AC_smartsaver",
+   "terms_hash": "7df8b56729f8e182"
+  },
+  "AC_smartsaveryouth": {
+   "bank_id": "newcastle-permanent",
+   "bank_name": "Newcastle Permanent",
+   "bank_page": "https://www.newcastlepermanent.com.au/personal/saving-accounts/smart-saver-for-under-25s-account",
+   "bank_terms_page": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": "Standard interest is earned every calendar month that your smart saver account has maintained a positive balance. The standard variable rate applies to your entire balance, regardless of if the bonus conditions are met.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-ae5e995b",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "value": "0.01"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "2"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "50000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.062",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "100000",
+       "method": "PER_TIER",
+       "min": "50000",
+       "rate": "0.0545",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "100000",
+       "rate": "0.0545",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "250000",
+       "rate": "0.052",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Grow balance and 2 or less withdrawals per month",
+      "Bonus interest is paid on each portion of your balance within each strata (tier). This means that different rates of interest apply to different parts of your account balance. To qualify for bonus interest, you must grow your balance by any amount (excluding interest earned) from the first to the last day of the month and make no more than 2 withdrawals within the calendar month. If an account is closed, no bonus interest will be payable for the month of closure."
+     ]
+    }
+   ],
+   "brand_label": "Newcastle Permanent",
+   "cdr_product_id": "AC_smartsaveryouth",
+   "checklist_status": "needs_override",
+   "content_hash": "4fd4fedc237622a6",
+   "customer_type": "personal",
+   "effective_from": "2017-02-26T00:00:00+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.062",
+    "total_rate": "0.0625",
+    "total_withheld_reason": null
+   },
+   "id": "newcastle-permanent/AC_smartsaveryouth",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 24,
+   "min_age": null,
+   "name": "Smart Saver Account (under 25)",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://openbank.newcastlepermanent.com.au/cds-au/v1/banking/products/AC_smartsaveryouth",
+   "terms_hash": "7df8b56729f8e182"
+  },
+  "AC_specialmonthlyinterest": {
+   "bank_id": "newcastle-permanent",
+   "bank_name": "Newcastle Permanent",
+   "bank_page": "https://www.newcastlepermanent.com.au/personal/everyday-banking/special-monthly-interest-account",
+   "bank_terms_page": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": "Credit interest you earn is worked out as strata interest at the annual rate divided by 365 on the portion of the balance within each strata. It is paid to the account on the last day of each calendar month.",
+     "max": "10000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Credit interest you earn is worked out as strata interest at the annual rate divided by 365 on the portion of the balance within each strata. It is paid to the account on the last day of each calendar month.",
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Credit interest you earn is worked out as strata interest at the annual rate divided by 365 on the portion of the balance within each strata. It is paid to the account on the last day of each calendar month.",
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0205",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Credit interest you earn is worked out as strata interest at the annual rate divided by 365 on the portion of the balance within each strata. It is paid to the account on the last day of each calendar month.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.0205",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Newcastle Permanent",
+   "cdr_product_id": "AC_specialmonthlyinterest",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "f2436a42567d93ce",
+   "customer_type": "personal",
+   "effective_from": "1996-06-22T00:00:00+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "newcastle-permanent/AC_specialmonthlyinterest",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Special Monthly Interest",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.newcastlepermanent.com.au/cds-au/v1/banking/products/AC_specialmonthlyinterest",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "BC_buscashmanagement": {
+   "bank_id": "newcastle-permanent",
+   "bank_name": "Newcastle Permanent",
+   "bank_page": "https://www.newcastlepermanent.com.au/business/everyday-banking/business-cash-management-account",
+   "bank_terms_page": "https://www.newcastlepermanent.com.au/tools-and-services/terms-and-conditions#business",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.014",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.014",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.014",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999",
+     "method": "PER_TIER",
+     "min": "100000",
+     "rate": "0.014",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999",
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.014",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "999999",
+     "method": "PER_TIER",
+     "min": "500000",
+     "rate": "0.014",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "1000000",
+     "rate": "0.014",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Newcastle Permanent",
+   "cdr_product_id": "BC_buscashmanagement",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "b7daa102169a6961",
+   "customer_type": "business",
+   "effective_from": "2007-04-18T00:00:00+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "newcastle-permanent/BC_buscashmanagement",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Cash Management Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.newcastlepermanent.com.au/cds-au/v1/banking/products/BC_buscashmanagement",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

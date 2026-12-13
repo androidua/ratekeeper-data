@@ -1,0 +1,243 @@
+{
+ "bank_name": "Cairns bank",
+ "normaliser_version": 1,
+ "products": {
+  "S16": {
+   "bank_id": "cairns-bank",
+   "bank_name": "Cairns bank",
+   "bank_page": "https://cairnsbank.com.au/banking/savings-accounts/kids-saver/",
+   "bank_terms_page": "https://cairnsbank.com.au/information-and-support/disclosure/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "2000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.032",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "2000.01",
+     "rate": "0.006",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Cairns Bank",
+   "cdr_product_id": "S16",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "207a16284c46de7f",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.032",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "cairns-bank/S16",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 18,
+   "min_age": null,
+   "name": "Childrens saver account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.cairnsbank.com.au/OpenBanking/cds-au/v1/banking/products/S16",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S5": {
+   "bank_id": "cairns-bank",
+   "bank_name": "Cairns bank",
+   "bank_page": "https://cairnsbank.com.au/banking/transaction-accounts/pensioner-account/",
+   "bank_terms_page": "https://cairnsbank.com.au/information-and-support/disclosure/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "10000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "10000.01",
+     "rate": "0.017",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Cairns Bank",
+   "cdr_product_id": "S5",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "4bbac220f5735877",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "cairns-bank/S5",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Pensioner Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.cairnsbank.com.au/OpenBanking/cds-au/v1/banking/products/S5",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S6": {
+   "bank_id": "cairns-bank",
+   "bank_name": "Cairns bank",
+   "bank_page": "https://cairnsbank.com.au/banking/savings-accounts/christmas-saver/",
+   "bank_terms_page": "https://cairnsbank.com.au/information-and-support/disclosure/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Cairns Bank",
+   "cdr_product_id": "S6",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "6549fc86236ff243",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0225",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "cairns-bank/S6",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Christmas Saver Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.cairnsbank.com.au/OpenBanking/cds-au/v1/banking/products/S6",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S7": {
+   "bank_id": "cairns-bank",
+   "bank_name": "Cairns bank",
+   "bank_page": "https://cairnsbank.com.au/banking/savings-accounts/online-saver/",
+   "bank_terms_page": "https://cairnsbank.com.au/information-and-support/disclosure/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "2000",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Cairns Bank",
+   "cdr_product_id": "S7",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "9d38e2002d4cecff",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "cairns-bank/S7",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Online Saver account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.cairnsbank.com.au/OpenBanking/cds-au/v1/banking/products/S7",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S8": {
+   "bank_id": "cairns-bank",
+   "bank_name": "Cairns bank",
+   "bank_page": "https://cairnsbank.com.au/banking/business-banking/business-account/",
+   "bank_terms_page": "https://cairnsbank.com.au/information-and-support/disclosure/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Cairns Bank",
+   "cdr_product_id": "S8",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "c7c7aedab356a67d",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "cairns-bank/S8",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.cairnsbank.com.au/OpenBanking/cds-au/v1/banking/products/S8",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

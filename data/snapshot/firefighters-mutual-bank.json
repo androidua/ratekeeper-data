@@ -1,0 +1,394 @@
+{
+ "bank_name": "Firefighters Mutual Bank",
+ "normaliser_version": 1,
+ "products": {
+  "1117eb64-3f4e-415a-8ed5-904d15457a68": {
+   "bank_id": "firefighters-mutual-bank",
+   "bank_name": "Firefighters Mutual Bank",
+   "bank_page": "https://www.fmbank.com.au/banking/essential-saver",
+   "bank_terms_page": "https://www.fmbank.com.au/content/dam/documents/collateral/conditions-of-use.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "500000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "500000.01",
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "5000000",
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000000.01",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Firefighters Mutual Bank",
+   "cdr_product_id": "1117eb64-3f4e-415a-8ed5-904d15457a68",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "cc3589425f69b8bc",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.055",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "firefighters-mutual-bank/1117eb64-3f4e-415a-8ed5-904d15457a68",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Essential Saver account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ob.tmbl.com.au/fmbank/cds-au/v1/banking/products/1117eb64-3f4e-415a-8ed5-904d15457a68",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "2b387f74-8a4e-4b01-b1d1-4f9285efa16c": {
+   "bank_id": "firefighters-mutual-bank",
+   "bank_name": "Firefighters Mutual Bank",
+   "bank_page": "https://www.fmbank.com.au/banking/pension-advantage",
+   "bank_terms_page": "https://www.fmbank.com.au/content/dam/documents/collateral/conditions-of-use.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Firefighters Mutual Bank",
+   "cdr_product_id": "2b387f74-8a4e-4b01-b1d1-4f9285efa16c",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "1fdd7410e82b5444",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.035",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "firefighters-mutual-bank/2b387f74-8a4e-4b01-b1d1-4f9285efa16c",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Pension Advantage account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ob.tmbl.com.au/fmbank/cds-au/v1/banking/products/2b387f74-8a4e-4b01-b1d1-4f9285efa16c",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "3ee63c64-8000-4297-862a-9bd0b002cf27": {
+   "bank_id": "firefighters-mutual-bank",
+   "bank_name": "Firefighters Mutual Bank",
+   "bank_page": "https://www.fmbank.com.au/banking/starter-saver",
+   "bank_terms_page": "https://www.fmbank.com.au/content/dam/documents/collateral/conditions-of-use.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "The product pays members a higher rate of interest on balances up to $20,000.00, with a stepped down rate for balances $20,000.01 and over. Members have funds available at call, with flexibility to access their funds without forfeiting interest within a calendar month.",
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0575",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The product pays members a higher rate of interest on balances up to $20,000.00, with a stepped down rate for balances $20,000.01 and over. Members have funds available at call, with flexibility to access their funds without forfeiting interest within a calendar month.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.0475",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Firefighters Mutual Bank",
+   "cdr_product_id": "3ee63c64-8000-4297-862a-9bd0b002cf27",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "340d7d8ecf6867dc",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0575",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "firefighters-mutual-bank/3ee63c64-8000-4297-862a-9bd0b002cf27",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 29,
+   "min_age": null,
+   "name": "Starter Saver account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ob.tmbl.com.au/fmbank/cds-au/v1/banking/products/3ee63c64-8000-4297-862a-9bd0b002cf27",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "505df462-6b43-11f0-b446-325096b39f47": {
+   "bank_id": "firefighters-mutual-bank",
+   "bank_name": "Firefighters Mutual Bank",
+   "bank_page": "https://www.fmbank.com.au/banking/momentum-saver",
+   "bank_terms_page": "https://www.fmbank.com.au/forms/membership?product_tparam=momentum-saver",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "500000.01",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "1000000.01",
+     "method": "PER_TIER",
+     "min": "500000.02",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "1000000.02",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "The Momentum Saver account rewards savers with an ongoing bonus interest rate when you deposit a minimum of $100 and make no withdrawals during the month.",
+    "Bonus interest earned for each month you deposit a minimum of $100, make no withdrawals during the month and the account has a credit balance at all times during that month."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $100 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "100"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-90f8c299",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.055",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "500000.01",
+       "method": "PER_TIER",
+       "min": "250000.01",
+       "rate": "0.054",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "1000000.01",
+       "method": "PER_TIER",
+       "min": "500000.02",
+       "rate": "0.054",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "1000000.02",
+       "rate": "0.0515",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus interest earned for each month you deposit a miniumum of $100, make no withdrawals during the month and the account has a credit balance at all times during the month."
+     ]
+    }
+   ],
+   "brand_label": "Firefighters Mutual Bank",
+   "cdr_product_id": "505df462-6b43-11f0-b446-325096b39f47",
+   "checklist_status": "structured",
+   "content_hash": "9fce16c0a7837a22",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.055",
+    "total_rate": "0.056",
+    "total_withheld_reason": null
+   },
+   "id": "firefighters-mutual-bank/505df462-6b43-11f0-b446-325096b39f47",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "MOMENTUM SAVER",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ob.tmbl.com.au/fmbank/cds-au/v1/banking/products/505df462-6b43-11f0-b446-325096b39f47",
+   "terms_hash": "06cf0cf22d7726bf"
+  },
+  "cf6eba94-7f0a-4302-9d15-79400f066fa7": {
+   "bank_id": "firefighters-mutual-bank",
+   "bank_name": "Firefighters Mutual Bank",
+   "bank_page": "https://www.fmbank.com.au/banking/edvest-cash-management-account",
+   "bank_terms_page": "https://www.fmbank.com.au/content/dam/documents/collateral/conditions-of-use.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Firefighters Mutual Bank",
+   "cdr_product_id": "cf6eba94-7f0a-4302-9d15-79400f066fa7",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "4b32b54d6251a88a",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.015",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "firefighters-mutual-bank/cf6eba94-7f0a-4302-9d15-79400f066fa7",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Edvest Cash Management account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ob.tmbl.com.au/fmbank/cds-au/v1/banking/products/cf6eba94-7f0a-4302-9d15-79400f066fa7",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

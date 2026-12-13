@@ -1,0 +1,170 @@
+{
+ "bank_name": "BOQ Specialist",
+ "normaliser_version": 1,
+ "products": {
+  "06186288-5c03-ee11-8f6e-00224814dce7": {
+   "bank_id": "boq-specialist",
+   "bank_name": "BOQ Specialist",
+   "bank_page": "https://www.boqspecialist.com.au/personal-banking/bank-accounts/one-account",
+   "bank_terms_page": "https://www.boqspecialist.com.au/content/dam/boq-specialist/files/products/bank-accounts/one-account/terms-and-conditions/BOQS001377-Transaction-and-savings-accounts-overdraft-facility-terms-and-conditions.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Interest paid monthly",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BOQ Specialist",
+   "cdr_product_id": "06186288-5c03-ee11-8f6e-00224814dce7",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "cc488677cd8b7d88",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "boq-specialist/06186288-5c03-ee11-8f6e-00224814dce7",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "One Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.cds.boqspecialist.com.au/cds-au/v1/banking/products/06186288-5c03-ee11-8f6e-00224814dce7",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "0c186288-5c03-ee11-8f6e-00224814dce7": {
+   "bank_id": "boq-specialist",
+   "bank_name": "BOQ Specialist",
+   "bank_page": "https://www.boqspecialist.com.au/personal-banking/savings-accounts/notice-account",
+   "bank_terms_page": "https://www.boqspecialist.com.au/content/dam/boq-specialist/files/products/bank-accounts/one-account/terms-and-conditions/BOQS001377-Transaction-and-savings-accounts-overdraft-facility-terms-and-conditions.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Interest paid monthly",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0425",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BOQ Specialist",
+   "cdr_product_id": "0c186288-5c03-ee11-8f6e-00224814dce7",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "40996850a7608f44",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0425",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "boq-specialist/0c186288-5c03-ee11-8f6e-00224814dce7",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "32 Day Notice Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.cds.boqspecialist.com.au/cds-au/v1/banking/products/0c186288-5c03-ee11-8f6e-00224814dce7",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "20186288-5c03-ee11-8f6e-00224814dce7": {
+   "bank_id": "boq-specialist",
+   "bank_name": "BOQ Specialist",
+   "bank_page": "https://www.boqspecialist.com.au/practice-finance/business-banking/one-account-business",
+   "bank_terms_page": "https://www.boqspecialist.com.au/content/dam/boq-specialist/files/products/bank-accounts/one-account/terms-and-conditions/BOQS001377-Transaction-and-savings-accounts-overdraft-facility-terms-and-conditions.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Interest paid monthly",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BOQ Specialist",
+   "cdr_product_id": "20186288-5c03-ee11-8f6e-00224814dce7",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "602cf96f6c2cf3b2",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "boq-specialist/20186288-5c03-ee11-8f6e-00224814dce7",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "One Account for Business",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.cds.boqspecialist.com.au/cds-au/v1/banking/products/20186288-5c03-ee11-8f6e-00224814dce7",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "81906e88-5c03-ee11-8f6e-00224814d330": {
+   "bank_id": "boq-specialist",
+   "bank_name": "BOQ Specialist",
+   "bank_page": "https://www.boqspecialist.com.au/personal-banking/savings-accounts/private-access",
+   "bank_terms_page": "https://www.boqspecialist.com.au/content/dam/boq-specialist/files/products/bank-accounts/one-account/terms-and-conditions/BOQS001377-Transaction-and-savings-accounts-overdraft-facility-terms-and-conditions.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Interest paid monthly",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BOQ Specialist",
+   "cdr_product_id": "81906e88-5c03-ee11-8f6e-00224814d330",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "bc741a1625bbf465",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0375",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "boq-specialist/81906e88-5c03-ee11-8f6e-00224814d330",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Private Access Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.cds.boqspecialist.com.au/cds-au/v1/banking/products/81906e88-5c03-ee11-8f6e-00224814d330",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

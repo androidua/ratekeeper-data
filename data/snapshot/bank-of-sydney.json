@@ -1,0 +1,136 @@
+{
+ "bank_name": "Bank of Sydney",
+ "normaliser_version": 1,
+ "products": {
+  "bos_saver_account": {
+   "bank_id": "bank-of-sydney",
+   "bank_name": "Bank of Sydney",
+   "bank_page": "https://www.banksyd.com.au/bos-saver",
+   "bank_terms_page": "https://www.banksyd.com.au/important-product-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.054",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "5000000",
+     "method": "PER_TIER",
+     "min": "1000001",
+     "rate": "0.054",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of Sydney",
+   "cdr_product_id": "bos_saver_account",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "496de17c12908cdc",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.054",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-sydney/bos_saver_account",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "BOS Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.api.banksyd.com.au/cds-au/v1/banking/products/bos_saver_account",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "business_saver": {
+   "bank_id": "bank-of-sydney",
+   "bank_name": "Bank of Sydney",
+   "bank_page": "https://www.banksyd.com.au/business-saver-account",
+   "bank_terms_page": "https://www.banksyd.com.au/business-saver-account",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.019",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "24999.99",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.046",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "25000",
+     "rate": "0.046",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.046",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "999999.99",
+     "method": "PER_TIER",
+     "min": "500000",
+     "rate": "0.046",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0.046",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of Sydney",
+   "cdr_product_id": "business_saver",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "e75e0ee3427a14b6",
+   "customer_type": "business",
+   "effective_from": "2023-12-01T01:04:30Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.019",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-sydney/business_saver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbank.api.banksyd.com.au/cds-au/v1/banking/products/business_saver",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

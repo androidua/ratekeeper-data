@@ -1,0 +1,440 @@
+{
+ "bank_name": "Bank of us",
+ "normaliser_version": 1,
+ "products": {
+  "BusinessiCash": {
+   "bank_id": "bank-of-us",
+   "bank_name": "Bank of us",
+   "bank_page": "https://bankofus.com.au/bank-accounts",
+   "bank_terms_page": "https://bankofus.com.au/source-assets/documents/compliance/Summary-of-Accounts-Availability-of-Access-Facilities-and-Transaction-Limits-15-July-2024.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0105",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.013",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.014",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of us",
+   "cdr_product_id": "BusinessiCash",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "0f78258809303b39",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-us/BusinessiCash",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "BUSINESS iCASH",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.bankofus.com.au/OpenBanking/cds-au/v1/banking/products/BusinessiCash",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Pension_Advantage": {
+   "bank_id": "bank-of-us",
+   "bank_name": "Bank of us",
+   "bank_page": "https://bankofus.com.au/bank-accounts",
+   "bank_terms_page": "https://bankofus.com.au/source-assets/documents/compliance/Summary-of-Accounts-Availability-of-Access-Facilities-and-Transaction-Limits-15-July-2024.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "39399.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000",
+     "rate": "0.0195",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "39400",
+     "rate": "0.0245",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of us",
+   "cdr_product_id": "Pension_Advantage",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d65b8531019d1c65",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-us/Pension_Advantage",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Pension Advantage",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.bankofus.com.au/OpenBanking/cds-au/v1/banking/products/Pension_Advantage",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Save_up": {
+   "bank_id": "bank-of-us",
+   "bank_name": "Bank of us",
+   "bank_page": "https://bankofus.com.au/bank-accounts",
+   "bank_terms_page": "https://bankofus.com.au/source-assets/documents/compliance/Summary-of-Accounts-Availability-of-Access-Facilities-and-Transaction-Limits-15-July-2024.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.004",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "To obtain the Bonus rate, you need to deposit a minimum of $50 into the account during the month and make no withdrawals or transfers from the account."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "50"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0515",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "Bank of us",
+   "cdr_product_id": "Save_up",
+   "checklist_status": "needs_override",
+   "content_hash": "20b310644200cdb9",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.004",
+    "bonus_rate": "0.0515",
+    "total_rate": "0.0555",
+    "total_withheld_reason": null
+   },
+   "id": "bank-of-us/Save_up",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Save up",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://api.bankofus.com.au/OpenBanking/cds-au/v1/banking/products/Save_up",
+   "terms_hash": "ffc5b6caa1714654"
+  },
+  "SpringLoad": {
+   "bank_id": "bank-of-us",
+   "bank_name": "Bank of us",
+   "bank_page": "https://bankofus.com.au/bank-accounts",
+   "bank_terms_page": "https://bankofus.com.au/source-assets/documents/compliance/Summary-of-Accounts-Availability-of-Access-Facilities-and-Transaction-Limits-15-July-2024.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "24999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "25000",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "24999.99",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.0275",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "49999.99",
+       "method": "WHOLE_BALANCE",
+       "min": "25000",
+       "rate": "0.0575",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "50000",
+       "rate": "0.0575",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "Bank of us",
+   "cdr_product_id": "SpringLoad",
+   "checklist_status": "needs_override",
+   "content_hash": "08427a552c38714b",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": "0.0275",
+    "total_rate": "0.0275",
+    "total_withheld_reason": null
+   },
+   "id": "bank-of-us/SpringLoad",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Spring Load",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://api.bankofus.com.au/OpenBanking/cds-au/v1/banking/products/SpringLoad",
+   "terms_hash": "b2a4387c1b9ea6df"
+  },
+  "Stash_n_Splash": {
+   "bank_id": "bank-of-us",
+   "bank_name": "Bank of us",
+   "bank_page": "https://bankofus.com.au/bank-accounts",
+   "bank_terms_page": "https://bankofus.com.au/source-assets/documents/compliance/Summary-of-Accounts-Availability-of-Access-Facilities-and-Transaction-Limits-15-July-2024.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "24999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "25000",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "24999.99",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.0275",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "25000",
+       "rate": "0.035",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "Bank of us",
+   "cdr_product_id": "Stash_n_Splash",
+   "checklist_status": "needs_override",
+   "content_hash": "91ae030ef57f082c",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": "0.0275",
+    "total_rate": "0.0275",
+    "total_withheld_reason": null
+   },
+   "id": "bank-of-us/Stash_n_Splash",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Stash n Splash",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://api.bankofus.com.au/OpenBanking/cds-au/v1/banking/products/Stash_n_Splash",
+   "terms_hash": "b2a4387c1b9ea6df"
+  },
+  "SuperAdv": {
+   "bank_id": "bank-of-us",
+   "bank_name": "Bank of us",
+   "bank_page": "https://bankofus.com.au/bank-accounts",
+   "bank_terms_page": "https://bankofus.com.au/source-assets/documents/compliance/Summary-of-Accounts-Availability-of-Access-Facilities-and-Transaction-Limits-15-July-2024.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of us",
+   "cdr_product_id": "SuperAdv",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "b1b3a37132baa5af",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.02",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-us/SuperAdv",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "SUPER ADVANTAGE",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.bankofus.com.au/OpenBanking/cds-au/v1/banking/products/SuperAdv",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

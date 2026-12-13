@@ -1,0 +1,800 @@
+{
+ "bank_name": "Queensland Country Bank",
+ "normaliser_version": 1,
+ "products": {
+  "1": {
+   "bank_id": "queensland-country-bank",
+   "bank_name": "Queensland Country Bank",
+   "bank_page": "https://www.queenslandcountry.bank/banking/transaction-accounts/all-access/",
+   "bank_terms_page": "https://www.queenslandcountry.bank/siteassets/documents/brochures/brochure_account-access-facility.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Queensland Country Bank",
+   "cdr_product_id": "1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "a5476d847db6bdbb",
+   "customer_type": "personal",
+   "effective_from": "2015-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "queensland-country-bank/1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 13,
+   "name": "All Access",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.queenslandcountry.bank/cds-au/v1/banking/products/1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "10": {
+   "bank_id": "queensland-country-bank",
+   "bank_name": "Queensland Country Bank",
+   "bank_page": "https://www.queenslandcountry.bank/banking/savings-accounts/future-start/",
+   "bank_terms_page": "https://www.queenslandcountry.bank/siteassets/documents/brochures/brochure_account-access-facility.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0015",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Encouraging savings for our Students and Apprentices with a bonus interest rate once the minimum $5 monthly deposit is made and no more than one withdrawal in the same month",
+    "Bonus Interest is paid when at least $5 is deposited into the account for that calendar month and no more than one withdrawal is made in the same month"
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no more than 1 withdrawal in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "1"
+      },
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $5 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "5"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-86394ed6",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0465",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "To achieve the bonus rate of interest you must deposit at least $5 in a calendar month and make no more than one withdrawal in the same month."
+     ]
+    }
+   ],
+   "brand_label": "Queensland Country Bank",
+   "cdr_product_id": "10",
+   "checklist_status": "structured",
+   "content_hash": "a0900adb849e6ade",
+   "customer_type": "personal",
+   "effective_from": "2015-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0015",
+    "bonus_rate": "0.0465",
+    "total_rate": "0.048",
+    "total_withheld_reason": null
+   },
+   "id": "queensland-country-bank/10",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 23,
+   "min_age": 18,
+   "name": "Future Start Savings",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.queenslandcountry.bank/cds-au/v1/banking/products/10",
+   "terms_hash": "099a3f0dc8776dd6"
+  },
+  "11": {
+   "bank_id": "queensland-country-bank",
+   "bank_name": "Queensland Country Bank",
+   "bank_page": "https://www.queenslandcountry.bank/banking/savings-accounts/star-saver/",
+   "bank_terms_page": "https://www.queenslandcountry.bank/siteassets/documents/brochures/brochure_account-access-facility.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "5000",
+     "method": "PER_TIER",
+     "min": "1",
+     "rate": "0.044",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000.01",
+     "rate": "0.034",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Queensland Country Bank",
+   "cdr_product_id": "11",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "7c8b3b60a5038b13",
+   "customer_type": "personal",
+   "effective_from": "2017-07-24T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.044",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "queensland-country-bank/11",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 13,
+   "min_age": null,
+   "name": "Star Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.queenslandcountry.bank/cds-au/v1/banking/products/11",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "2": {
+   "bank_id": "queensland-country-bank",
+   "bank_name": "Queensland Country Bank",
+   "bank_page": "https://www.queenslandcountry.bank/banking/transaction-accounts/learners-earners/",
+   "bank_terms_page": "https://www.queenslandcountry.bank/siteassets/documents/brochures/brochure_account-access-facility.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Queensland Country Bank",
+   "cdr_product_id": "2",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "27c73caace022f93",
+   "customer_type": "personal",
+   "effective_from": "2015-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "queensland-country-bank/2",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 23,
+   "min_age": 18,
+   "name": "Learners & Earners All Access",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.queenslandcountry.bank/cds-au/v1/banking/products/2",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "21": {
+   "bank_id": "queensland-country-bank",
+   "bank_name": "Queensland Country Bank",
+   "bank_page": "https://www.queenslandcountry.bank/business-banking/business-accounts/business-platinum-account/",
+   "bank_terms_page": "https://www.queenslandcountry.bank/siteassets/documents/brochures/brochure_account-access-facility.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Queensland Country Bank",
+   "cdr_product_id": "21",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "f053808952b8d7dd",
+   "customer_type": "business",
+   "effective_from": "2015-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "queensland-country-bank/21",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Platinum",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.queenslandcountry.bank/cds-au/v1/banking/products/21",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "22": {
+   "bank_id": "queensland-country-bank",
+   "bank_name": "Queensland Country Bank",
+   "bank_page": "https://www.queenslandcountry.bank/business-banking/business-accounts/business-basic/",
+   "bank_terms_page": "https://www.queenslandcountry.bank/siteassets/documents/brochures/brochure_account-access-facility.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Queensland Country Bank",
+   "cdr_product_id": "22",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "a6b355bdd33fe14d",
+   "customer_type": "business",
+   "effective_from": "2015-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "queensland-country-bank/22",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Basic",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.queenslandcountry.bank/cds-au/v1/banking/products/22",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "23": {
+   "bank_id": "queensland-country-bank",
+   "bank_name": "Queensland Country Bank",
+   "bank_page": "https://www.queenslandcountry.bank/business-banking/business-accounts/business-online-saver/",
+   "bank_terms_page": "https://www.queenslandcountry.bank/siteassets/documents/brochures/brochure_account-access-facility.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Queensland Country Bank",
+   "cdr_product_id": "23",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "a1145001704edd9f",
+   "customer_type": "business",
+   "effective_from": "2015-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0325",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "queensland-country-bank/23",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Online Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.queenslandcountry.bank/cds-au/v1/banking/products/23",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "24": {
+   "bank_id": "queensland-country-bank",
+   "bank_name": "Queensland Country Bank",
+   "bank_page": "https://www.queenslandcountry.bank/Banking/budgeting-tools/smartbudget/",
+   "bank_terms_page": "https://www.queenslandcountry.bank/siteassets/documents/brochures/terms_conditions_smartbudget.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Queensland Country Bank",
+   "cdr_product_id": "24",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "5cd8ce03e82bcc03",
+   "customer_type": "personal",
+   "effective_from": "2015-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "queensland-country-bank/24",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 17,
+   "name": "SmartBudget",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.queenslandcountry.bank/cds-au/v1/banking/products/24",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "4": {
+   "bank_id": "queensland-country-bank",
+   "bank_name": "Queensland Country Bank",
+   "bank_page": "https://www.queenslandcountry.bank/banking/transaction-accounts/pension-plus/",
+   "bank_terms_page": "https://www.queenslandcountry.bank/siteassets/documents/brochures/brochure_account-access-facility.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Queensland Country Bank",
+   "cdr_product_id": "4",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "e2c630afe0396240",
+   "customer_type": "personal",
+   "effective_from": "2015-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.035",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "queensland-country-bank/4",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 65,
+   "name": "Pension Plus",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.queenslandcountry.bank/cds-au/v1/banking/products/4",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "6": {
+   "bank_id": "queensland-country-bank",
+   "bank_name": "Queensland Country Bank",
+   "bank_page": "https://www.queenslandcountry.bank/banking/savings-accounts/online-saver/",
+   "bank_terms_page": "https://www.queenslandcountry.bank/siteassets/documents/brochures/brochure_account-access-facility.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Queensland Country Bank",
+   "cdr_product_id": "6",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "1a3edf83e93b098d",
+   "customer_type": "personal",
+   "effective_from": "2015-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0325",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "queensland-country-bank/6",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Online Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.queenslandcountry.bank/cds-au/v1/banking/products/6",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "7": {
+   "bank_id": "queensland-country-bank",
+   "bank_name": "Queensland Country Bank",
+   "bank_page": "https://www.queenslandcountry.bank/banking/savings-accounts/bonus-saver/",
+   "bank_terms_page": "https://www.queenslandcountry.bank/siteassets/documents/brochures/brochure_account-access-facility.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0015",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Bonus Interest is paid when at least $20 is deposited into the Bonus Saver and no withdrawals are conducted in a calendar month"
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $20 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "20"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-4336de66",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0465",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "To achieve the bonus rate of interest you must deposit at least $20 in a calendar month and make no withdrawals in the same calendar month."
+     ]
+    }
+   ],
+   "brand_label": "Queensland Country Bank",
+   "cdr_product_id": "7",
+   "checklist_status": "structured",
+   "content_hash": "d38d1b2f144b5b23",
+   "customer_type": "personal",
+   "effective_from": "2015-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0015",
+    "bonus_rate": "0.0465",
+    "total_rate": "0.048",
+    "total_withheld_reason": null
+   },
+   "id": "queensland-country-bank/7",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Bonus Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.queenslandcountry.bank/cds-au/v1/banking/products/7",
+   "terms_hash": "79b711d6a63ccdb5"
+  },
+  "8": {
+   "bank_id": "queensland-country-bank",
+   "bank_name": "Queensland Country Bank",
+   "bank_page": "https://www.queenslandcountry.bank/banking/savings-accounts/christmas-club/",
+   "bank_terms_page": "https://www.queenslandcountry.bank/siteassets/documents/brochures/brochure_account-access-facility.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Queensland Country Bank",
+   "cdr_product_id": "8",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "1f1a0f579690dc56",
+   "customer_type": "business",
+   "effective_from": "2015-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0295",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "queensland-country-bank/8",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 13,
+   "name": "Christmas Club",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.queenslandcountry.bank/cds-au/v1/banking/products/8",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "9": {
+   "bank_id": "queensland-country-bank",
+   "bank_name": "Queensland Country Bank",
+   "bank_page": "https://www.queenslandcountry.bank/banking/savings-accounts/student-money-saver/",
+   "bank_terms_page": "https://www.queenslandcountry.bank/siteassets/documents/brochures/brochure_account-access-facility.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0015",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Actively rewards our youngest members with a bonus interest rate, once the minimum $5 monthly deposit is made and no more than one withdrawal in the same month",
+    "Bonus Interest is paid when at least $5 is deposited into the account for that calendar month and no more than one withdrawal is made in the same month"
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no more than 1 withdrawal in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "1"
+      },
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $5 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "5"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-86394ed6",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0465",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "To achieve the bonus rate of interest you must deposit at least $5 in a calendar month and make no more than one withdrawal in the same month."
+     ]
+    }
+   ],
+   "brand_label": "Queensland Country Bank",
+   "cdr_product_id": "9",
+   "checklist_status": "structured",
+   "content_hash": "f8b316db26aa92a6",
+   "customer_type": "personal",
+   "effective_from": "2015-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0015",
+    "bonus_rate": "0.0465",
+    "total_rate": "0.048",
+    "total_withheld_reason": null
+   },
+   "id": "queensland-country-bank/9",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 18,
+   "min_age": null,
+   "name": "Student Money Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.queenslandcountry.bank/cds-au/v1/banking/products/9",
+   "terms_hash": "0e41767304d2e2af"
+  }
+ }
+}

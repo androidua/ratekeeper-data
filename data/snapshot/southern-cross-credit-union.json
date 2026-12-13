@@ -1,0 +1,360 @@
+{
+ "bank_name": "Southern Cross Credit Union",
+ "normaliser_version": 1,
+ "products": {
+  "BUSINESS_STAR_SAVER": {
+   "bank_id": "southern-cross-credit-union",
+   "bank_name": "Southern Cross Credit Union",
+   "bank_page": "https://www.sccu.com.au/business-banking/business-star-saver/",
+   "bank_terms_page": "https://www.sccu.com.au/product-disclosures/",
+   "base_rates": [
+    {
+     "bank_wording": "Bonus interest paid on balance up to $2Mil subject to no withdrawals in the calendar month. Standard rate of interest paid on balance over $2 Mil or on the full balance of account when a withdrawal is made.",
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.01",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Bonus interest paid on balance up to $2Mil subject to no withdrawals in the calendar month. Standard rate of interest paid on balance over $2 Mil or on the full balance of account when a withdrawal is made.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.01",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-3446edd0",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "2000000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0445",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "BONUS INTEREST",
+      "Bonus interest paid on balance up to $2Mil subject to no withdrawals in the calendar month. Standard rate of interest paid on balance over $2 Mil or on the full balance of account when a withdrawal is made."
+     ]
+    }
+   ],
+   "brand_label": "SCCU",
+   "cdr_product_id": "BUSINESS_STAR_SAVER",
+   "checklist_status": "needs_override",
+   "content_hash": "da7bb15c6d6c1672",
+   "customer_type": "business",
+   "effective_from": "2023-08-08T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.01",
+    "bonus_rate": "0.0445",
+    "total_rate": "0.0545",
+    "total_withheld_reason": null
+   },
+   "id": "southern-cross-credit-union/BUSINESS_STAR_SAVER",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "BUSINESS STAR SAVER",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://cdr.sccu.com.au/openbanking/cds-au/v1/banking/products/BUSINESS_STAR_SAVER",
+   "terms_hash": "86e85d2e2576cbfc"
+  },
+  "EASY_ACCESS_50_PLUS": {
+   "bank_id": "southern-cross-credit-union",
+   "bank_name": "Southern Cross Credit Union",
+   "bank_page": "https://www.sccu.com.au/transaction-accounts/easy-access-50/",
+   "bank_terms_page": "https://www.sccu.com.au/product-disclosures/",
+   "base_rates": [
+    {
+     "bank_wording": "Tiered rate based on balance thresholds",
+     "max": "9999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Tiered rate based on balance thresholds",
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.009",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Tiered rate based on balance thresholds",
+     "max": "199999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.027",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Tiered rate based on balance thresholds",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "200000",
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "SCCU",
+   "cdr_product_id": "EASY_ACCESS_50_PLUS",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "cba0776d5362d4b9",
+   "customer_type": "personal",
+   "effective_from": "2024-10-01T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "southern-cross-credit-union/EASY_ACCESS_50_PLUS",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "EASY ACCESS 50+",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://cdr.sccu.com.au/openbanking/cds-au/v1/banking/products/EASY_ACCESS_50_PLUS",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "LITTLE_STAR_SAVER": {
+   "bank_id": "southern-cross-credit-union",
+   "bank_name": "Southern Cross Credit Union",
+   "bank_page": "https://www.sccu.com.au/savings-accounts/little-star-saver/",
+   "bank_terms_page": "https://www.sccu.com.au/product-disclosures/",
+   "base_rates": [
+    {
+     "bank_wording": "Tiered rate based on different balance thresholds and bonus interest subject to no withdrawals",
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.01",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Tiered rate based on different balance thresholds and bonus interest subject to no withdrawals",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.01",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Savings account for customers under 14yrs. Bonus Interest paid on balance up to $50k subject to no withdrawals made."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-0a085bde",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "50000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0445",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Tiered rate based on different balance thresholds and bonus interest subject to no withdrawals"
+     ]
+    }
+   ],
+   "brand_label": "SCCU",
+   "cdr_product_id": "LITTLE_STAR_SAVER",
+   "checklist_status": "needs_override",
+   "content_hash": "7cb49eb3486b9227",
+   "customer_type": "personal",
+   "effective_from": "2022-12-23T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.01",
+    "bonus_rate": "0.0445",
+    "total_rate": "0.0545",
+    "total_withheld_reason": null
+   },
+   "id": "southern-cross-credit-union/LITTLE_STAR_SAVER",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "LITTLE STAR SAVER",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://cdr.sccu.com.au/openbanking/cds-au/v1/banking/products/LITTLE_STAR_SAVER",
+   "terms_hash": "9dd43a7a3b01a4f7"
+  },
+  "STAR_SAVER": {
+   "bank_id": "southern-cross-credit-union",
+   "bank_name": "Southern Cross Credit Union",
+   "bank_page": "https://www.sccu.com.au/savings-accounts/star-saver/",
+   "bank_terms_page": "https://www.sccu.com.au/product-disclosures/",
+   "base_rates": [
+    {
+     "bank_wording": "Bonus interest paid when a minimum balance increase of $100 is achieved for the calendar month",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.01",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-038267c7",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "value": "100"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0445",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "BONUS INTEREST",
+      "Bonus interest paid when a minimum balance increase of $100 is achieved for the calendar month"
+     ]
+    }
+   ],
+   "brand_label": "SCCU",
+   "cdr_product_id": "STAR_SAVER",
+   "checklist_status": "needs_override",
+   "content_hash": "d54e259d103087ab",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.01",
+    "bonus_rate": "0.0445",
+    "total_rate": "0.0545",
+    "total_withheld_reason": null
+   },
+   "id": "southern-cross-credit-union/STAR_SAVER",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "STAR SAVER",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://cdr.sccu.com.au/openbanking/cds-au/v1/banking/products/STAR_SAVER",
+   "terms_hash": "d9749c2f456349bd"
+  },
+  "STAR_SAVER_CMA": {
+   "bank_id": "southern-cross-credit-union",
+   "bank_name": "Southern Cross Credit Union",
+   "bank_page": "https://www.sccu.com.au/savings-accounts/star-saver-cma/",
+   "bank_terms_page": "https://www.sccu.com.au/product-disclosures/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.026",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "SCCU",
+   "cdr_product_id": "STAR_SAVER_CMA",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "7f95f85cbf33f604",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.026",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "southern-cross-credit-union/STAR_SAVER_CMA",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "STAR SAVER CONTROLLED MONEY ACCOUNT (SOLICITORS ONLY)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://cdr.sccu.com.au/openbanking/cds-au/v1/banking/products/STAR_SAVER_CMA",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

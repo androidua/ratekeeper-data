@@ -1,0 +1,47 @@
+{
+ "bank_name": "Alex.Bank",
+ "normaliser_version": 1,
+ "products": {
+  "086e30f2-dbbb-4252-a3a6-73848456b2cb": {
+   "bank_id": "alex-bank",
+   "bank_name": "Alex.Bank",
+   "bank_page": "https://www.alex.bank/save/",
+   "bank_terms_page": "https://www.alex.com.au/legal/terms-conditions-savings/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Alex Bank",
+   "cdr_product_id": "086e30f2-dbbb-4252-a3a6-73848456b2cb",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "254312e6c5448a4b",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.045",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "alex-bank/086e30f2-dbbb-4252-a3a6-73848456b2cb",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Savings",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.alex.com.au/cds-au/v1/banking/products/086e30f2-dbbb-4252-a3a6-73848456b2cb",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

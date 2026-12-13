@@ -1,0 +1,249 @@
+{
+ "bank_name": "Judo Bank",
+ "normaliser_version": 1,
+ "products": {
+  "09e5a9e5-f73c-434a-1021-f6f1574e4554": {
+   "bank_id": "judo-bank",
+   "bank_name": "Judo Bank",
+   "bank_page": "https://www.judo.bank/savings-accounts/business-savings-account",
+   "bank_terms_page": "https://www.judo.bank/savings-account-terms-and-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily and paid monthly on your balance at a tiered interest rate.",
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "1",
+     "rate": "0.0535",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily and paid monthly on your balance at a tiered interest rate.",
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "250001",
+     "rate": "0.0465",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily and paid monthly on your balance at a tiered interest rate.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "2000001",
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Judo Bank",
+   "cdr_product_id": "09e5a9e5-f73c-434a-1021-f6f1574e4554",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "f68e4569eefdfd51",
+   "customer_type": "business",
+   "effective_from": "2026-02-24T00:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0535",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "judo-bank/09e5a9e5-f73c-434a-1021-f6f1574e4554",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Business Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.open.judo.bank/cds-au/v1/banking/products/09e5a9e5-f73c-434a-1021-f6f1574e4554",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "63e5a9e5-f73c-434a-1021-f6f1574e4554": {
+   "bank_id": "judo-bank",
+   "bank_name": "Judo Bank",
+   "bank_page": "https://www.judo.bank/savings-accounts/smsf-savings-account",
+   "bank_terms_page": "https://www.judo.bank/savings-account-terms-and-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily and paid monthly on your balance at a tiered interest rate.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "To trigger the bonus rate, simply deposit $500 or more into the account each calendar month. This suits funds in accumulation phase or those holding cash buffers.",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $500 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "500"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-3c09698b",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "1",
+       "rate": "0.0556",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "2000000",
+       "method": "PER_TIER",
+       "min": "250001",
+       "rate": "0.0481",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "2000001",
+       "rate": "0.0431",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Deposit $500 within the month.",
+      "Interest is calculated daily and paid monthly on your balance at a tiered interest rate."
+     ]
+    }
+   ],
+   "brand_label": "Judo Bank",
+   "cdr_product_id": "63e5a9e5-f73c-434a-1021-f6f1574e4554",
+   "checklist_status": "structured",
+   "content_hash": "91a239845ce7cdfe",
+   "customer_type": "business",
+   "effective_from": "2026-02-24T00:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.0556",
+    "total_rate": "0.0561",
+    "total_withheld_reason": null
+   },
+   "id": "judo-bank/63e5a9e5-f73c-434a-1021-f6f1574e4554",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "SMSF Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.open.judo.bank/cds-au/v1/banking/products/63e5a9e5-f73c-434a-1021-f6f1574e4554",
+   "terms_hash": "d49087a5d7b236af"
+  },
+  "63e5a9e5-f73c-434a-9221-f6f1574e4554": {
+   "bank_id": "judo-bank",
+   "bank_name": "Judo Bank",
+   "bank_page": "https://www.judo.bank/savings-accounts/personal-savings-account",
+   "bank_terms_page": "https://www.judo.bank/savings-account-terms-and-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily and paid monthly on your balance at a tiered interest rate.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "To trigger the bonus rate, simply deposit $300 or more into your savings account each calendar month.",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $300 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "300"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-7875b35d",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "1",
+       "rate": "0.057",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "2000000",
+       "method": "PER_TIER",
+       "min": "250001",
+       "rate": "0.052",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "2000001",
+       "rate": "0",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Deposit $300 within the month.",
+      "Interest is calculated daily and paid monthly on your balance at a tiered interest rate."
+     ]
+    }
+   ],
+   "brand_label": "Judo Bank",
+   "cdr_product_id": "63e5a9e5-f73c-434a-9221-f6f1574e4554",
+   "checklist_status": "structured",
+   "content_hash": "3a52536e4059beb6",
+   "customer_type": "personal",
+   "effective_from": "2026-02-24T00:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.057",
+    "total_rate": "0.0575",
+    "total_withheld_reason": null
+   },
+   "id": "judo-bank/63e5a9e5-f73c-434a-9221-f6f1574e4554",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Personal Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.open.judo.bank/cds-au/v1/banking/products/63e5a9e5-f73c-434a-9221-f6f1574e4554",
+   "terms_hash": "ad4d755042e413e8"
+  }
+ }
+}

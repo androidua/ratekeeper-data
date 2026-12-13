@@ -1,0 +1,552 @@
+{
+ "bank_name": "Maitland Mutual Limited",
+ "normaliser_version": 1,
+ "products": {
+  "Bonus_Saver": {
+   "bank_id": "maitland-mutual-limited",
+   "bank_name": "Maitland Mutual Limited",
+   "bank_page": "https://www.themutual.com.au/everyday-banking/savings-investment-accounts/bonus-saver/",
+   "bank_terms_page": "https://www.themutual.com.au/help-support/important-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-b4cdec48",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSITS",
+       "value": "1"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.045",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Interest will be paid if there has been at least one deposit and no withdrawals during the calendar month. Interest credits do not constitute a deposit. If conditions not met no interest will be paid."
+     ]
+    }
+   ],
+   "brand_label": "The Mutual Bank",
+   "cdr_product_id": "Bonus_Saver",
+   "checklist_status": "needs_override",
+   "content_hash": "51f4e32c25b48ffc",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": "0.045",
+    "total_rate": "0.045",
+    "total_withheld_reason": null
+   },
+   "id": "maitland-mutual-limited/Bonus_Saver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 12,
+   "name": "Bonus Saver",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://openbanking.themutual.com.au/OpenBanking/cds-au/v1/banking/products/Bonus_Saver",
+   "terms_hash": "4e87cf5487dfeb11"
+  },
+  "Cash_Management": {
+   "bank_id": "maitland-mutual-limited",
+   "bank_name": "Maitland Mutual Limited",
+   "bank_page": "https://www.themutual.com.au/everyday-banking/savings-investment-accounts/cash-management/",
+   "bank_terms_page": "https://www.themutual.com.au/help-support/important-documents/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate applicable to the daily balance to the entire balance and paid three monthly on 31 March, 30 June, 30 September and 31 December.",
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate applicable to the daily balance to the entire balance and paid three monthly on 31 March, 30 June, 30 September and 31 December.",
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate applicable to the daily balance to the entire balance and paid three monthly on 31 March, 30 June, 30 September and 31 December.",
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate applicable to the daily balance to the entire balance and paid three monthly on 31 March, 30 June, 30 September and 31 December.",
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate applicable to the daily balance to the entire balance and paid three monthly on 31 March, 30 June, 30 September and 31 December.",
+     "max": "199999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate applicable to the daily balance to the entire balance and paid three monthly on 31 March, 30 June, 30 September and 31 December.",
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "200000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate applicable to the daily balance to the entire balance and paid three monthly on 31 March, 30 June, 30 September and 31 December.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "The Mutual Bank",
+   "cdr_product_id": "Cash_Management",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "a16e4bbc251c3d72",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "maitland-mutual-limited/Cash_Management",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 12,
+   "name": "Cash Management",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.themutual.com.au/OpenBanking/cds-au/v1/banking/products/Cash_Management",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Christmas_Club": {
+   "bank_id": "maitland-mutual-limited",
+   "bank_name": "Maitland Mutual Limited",
+   "bank_page": "https://www.themutual.com.au/everyday-banking/savings-investment-accounts/christmas-club/",
+   "bank_terms_page": "https://www.themutual.com.au/help-support/important-documents/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is paid 6 monthly on 30 June and 31 December.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.01",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "The Mutual Bank",
+   "cdr_product_id": "Christmas_Club",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "817c9b2d320b4094",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.01",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "maitland-mutual-limited/Christmas_Club",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 12,
+   "name": "Christmas Club",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.themutual.com.au/OpenBanking/cds-au/v1/banking/products/Christmas_Club",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Everyday_Account": {
+   "bank_id": "maitland-mutual-limited",
+   "bank_name": "Maitland Mutual Limited",
+   "bank_page": "https://www.themutual.com.au/everyday-banking/transaction-accounts/everyday-account/",
+   "bank_terms_page": "https://www.themutual.com.au/help-support/important-documents/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate to the different portions of the daily balance and paid 6 monthly on 30 June and 31 December.",
+     "max": "2000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate to the different portions of the daily balance and paid 6 monthly on 30 June and 31 December.",
+     "max": "5000",
+     "method": "PER_TIER",
+     "min": "2000.01",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate to the different portions of the daily balance and paid 6 monthly on 30 June and 31 December.",
+     "max": "20000",
+     "method": "PER_TIER",
+     "min": "5000.01",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate to the different portions of the daily balance and paid 6 monthly on 30 June and 31 December.",
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "20000.01",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate to the different portions of the daily balance and paid 6 monthly on 30 June and 31 December.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "The Mutual Bank",
+   "cdr_product_id": "Everyday_Account",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "0726d3bc693c37a6",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "maitland-mutual-limited/Everyday_Account",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 12,
+   "name": "Everyday Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.themutual.com.au/OpenBanking/cds-au/v1/banking/products/Everyday_Account",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Internet_Saver_-_Business": {
+   "bank_id": "maitland-mutual-limited",
+   "bank_name": "Maitland Mutual Limited",
+   "bank_page": "https://www.themutual.com.au/business-banking/savings-investment-accounts/internet-saver-business/",
+   "bank_terms_page": "https://www.themutual.com.au/help-support/important-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0275",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0275",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1000000",
+     "rate": "0.0275",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "The Mutual Bank",
+   "cdr_product_id": "Internet_Saver_-_Business",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "fea5c27d11e23738",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0275",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "maitland-mutual-limited/Internet_Saver_-_Business",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Internet Saver Business",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.themutual.com.au/OpenBanking/cds-au/v1/banking/products/Internet_Saver_-_Business",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Internet_Saver_S1": {
+   "bank_id": "maitland-mutual-limited",
+   "bank_name": "Maitland Mutual Limited",
+   "bank_page": "https://www.themutual.com.au/everyday-banking/savings-investment-accounts/internet-saver/",
+   "bank_terms_page": "https://www.themutual.com.au/help-support/important-documents/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate to the different portions of the daily balance and paid monthly on the last day of each month.",
+     "max": "25000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate to the different portions of the daily balance and paid monthly on the last day of each month.",
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "25000.01",
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate to the different portions of the daily balance and paid monthly on the last day of each month.",
+     "max": "100000",
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate to the different portions of the daily balance and paid monthly on the last day of each month.",
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "100000.01",
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate to the different portions of the daily balance and paid monthly on the last day of each month.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "The Mutual Bank",
+   "cdr_product_id": "Internet_Saver_S1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "45dcf045b9436590",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0375",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "maitland-mutual-limited/Internet_Saver_S1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 12,
+   "name": "Internet Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.themutual.com.au/OpenBanking/cds-au/v1/banking/products/Internet_Saver_S1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Mighty_Mutual": {
+   "bank_id": "maitland-mutual-limited",
+   "bank_name": "Maitland Mutual Limited",
+   "bank_page": "https://www.themutual.com.au/bank-save/savings-accounts/mighty-mutual/",
+   "bank_terms_page": "https://www.themutual.com.au/help-support/important-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0475",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-28208909",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0045",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus interest is payable if there are no withdrawals for the month."
+     ]
+    }
+   ],
+   "brand_label": "The Mutual Bank",
+   "cdr_product_id": "Mighty_Mutual",
+   "checklist_status": "needs_override",
+   "content_hash": "d54745b924c2d8b2",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0475",
+    "bonus_rate": "0.0045",
+    "total_rate": "0.052",
+    "total_withheld_reason": null
+   },
+   "id": "maitland-mutual-limited/Mighty_Mutual",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 18,
+   "min_age": null,
+   "name": "Mighty Mutual Account",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://openbanking.themutual.com.au/OpenBanking/cds-au/v1/banking/products/Mighty_Mutual",
+   "terms_hash": "b285f5a18cf2ba99"
+  },
+  "Retirement": {
+   "bank_id": "maitland-mutual-limited",
+   "bank_name": "Maitland Mutual Limited",
+   "bank_page": "https://www.themutual.com.au/everyday-banking/transaction-accounts/retirement/",
+   "bank_terms_page": "https://www.themutual.com.au/help-support/important-documents/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate to the different portions of the daily balance and paid monthly on the last day of each month.",
+     "max": "25000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate to the different portions of the daily balance and paid monthly on the last day of each month.",
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "25000.01",
+     "rate": "0.04",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated by applying the daily percentage rate to the different portions of the daily balance and paid monthly on the last day of each month.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.0245",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "The Mutual Bank",
+   "cdr_product_id": "Retirement",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "949a36df1ffae8c4",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0025",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "maitland-mutual-limited/Retirement",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 55,
+   "name": "Retirement Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.themutual.com.au/OpenBanking/cds-au/v1/banking/products/Retirement",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

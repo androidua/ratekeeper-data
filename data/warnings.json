@@ -1,0 +1,896 @@
+[
+ {
+  "brand": "aussie-home-loans",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 404",
+  "product": ""
+ },
+ {
+  "brand": "bank-of-china",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 502 after 4 attempts",
+  "product": ""
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 10000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 25000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 5000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 500000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 1000",
+  "product": "Farm Management Deposit Account"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 100000",
+  "product": "Farm Management Deposit Account"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 20000",
+  "product": "Farm Management Deposit Account"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Farm Management Deposit Account"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Incentive Saver"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 100000",
+  "product": "Incentive Saver"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 20000",
+  "product": "Incentive Saver"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Incentive Saver"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 500000",
+  "product": "Incentive Saver"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 10000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 100000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 20000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 5000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 500000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Maxi Saver"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 5000000",
+  "product": "Maxi Saver"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 10000",
+  "product": "Retirement Access Account"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Retirement Access Account"
+ },
+ {
+  "brand": "bank-of-melbourne",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Retirement Access Account"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 10000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 25000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 5000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 500000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 1000",
+  "product": "Farm Management Deposit Account"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 100000",
+  "product": "Farm Management Deposit Account"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 20000",
+  "product": "Farm Management Deposit Account"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Farm Management Deposit Account"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Incentive Saver"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 100000",
+  "product": "Incentive Saver"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 20000",
+  "product": "Incentive Saver"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Incentive Saver"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 500000",
+  "product": "Incentive Saver"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 10000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 100000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 20000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 5000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 500000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Maxi Saver"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 5000000",
+  "product": "Maxi Saver"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 10000",
+  "product": "Retirement Access Account"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Retirement Access Account"
+ },
+ {
+  "brand": "banksa",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Retirement Access Account"
+ },
+ {
+  "brand": "bankvic",
+  "code": "NEGLIGIBLE_BONUS_IGNORED",
+  "detail": "0.0001",
+  "product": "Bonus Saver"
+ },
+ {
+  "brand": "beyond-bank-australia",
+  "code": "NEGLIGIBLE_BONUS_IGNORED",
+  "detail": "0.0001",
+  "product": "Purple Bonus Saver"
+ },
+ {
+  "brand": "central-murray-bank",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 404",
+  "product": ""
+ },
+ {
+  "brand": "central-west-cul",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 502 after 4 attempts",
+  "product": ""
+ },
+ {
+  "brand": "credit-union-sa",
+  "code": "NON_STANDARD_CONDITION_TYPE",
+  "detail": "ProductRateCondition",
+  "product": "55+ Account"
+ },
+ {
+  "brand": "mystate-bank",
+  "code": "NON_STANDARD_CONDITION_TYPE",
+  "detail": "None",
+  "product": "Hello Saver account"
+ },
+ {
+  "brand": "mystate-bank",
+  "code": "OBJECT_WHERE_LIST_EXPECTED",
+  "detail": "tier conditions",
+  "product": "Hello Saver account"
+ },
+ {
+  "brand": "orange-credit-union-ltd",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 404",
+  "product": ""
+ },
+ {
+  "brand": "qbank",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 502 after 4 attempts",
+  "product": ""
+ },
+ {
+  "brand": "royal-automobile-club-of-queensland-racq",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "ConnectError after 4 attempts",
+  "product": ""
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 10000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 25000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 5000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 500000",
+  "product": "Business Access Saver"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 1000",
+  "product": "Farm Management Deposit Account"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 100000",
+  "product": "Farm Management Deposit Account"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 20000",
+  "product": "Farm Management Deposit Account"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Farm Management Deposit Account"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Incentive Saver"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 100000",
+  "product": "Incentive Saver"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 20000",
+  "product": "Incentive Saver"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Incentive Saver"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 500000",
+  "product": "Incentive Saver"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 10000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 100000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 20000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 5000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 500000",
+  "product": "Investment Cash Accounts"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Maxi Saver"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 5000000",
+  "product": "Maxi Saver"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 10000",
+  "product": "Retirement Access Account"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Retirement Access Account"
+ },
+ {
+  "brand": "st-george-bank",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Retirement Access Account"
+ },
+ {
+  "brand": "suncorp-bank",
+  "code": "AGE_NOT_A_NUMBER",
+  "detail": "11-18",
+  "product": "Kids Savings"
+ },
+ {
+  "brand": "thriday",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "ConnectError after 4 attempts",
+  "product": ""
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "0.01",
+  "product": "S1 Everyday Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "2.00",
+  "product": "S1 Everyday Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "0.01",
+  "product": "S2 Budget Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "2.00",
+  "product": "S2 Budget Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "0.01",
+  "product": "S24 Business Transaction Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "0.25",
+  "product": "S24 Business Transaction Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "0.50",
+  "product": "S24 Business Transaction Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "1.00",
+  "product": "S24 Business Transaction Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "2.00",
+  "product": "S24 Business Transaction Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "2.25",
+  "product": "S24 Business Transaction Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": ".25",
+  "product": "S28 Benevolent Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": ".50",
+  "product": "S28 Benevolent Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "0.01",
+  "product": "S28 Benevolent Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "1",
+  "product": "S28 Benevolent Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "2",
+  "product": "S28 Benevolent Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "2.25",
+  "product": "S28 Benevolent Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "1.00",
+  "product": "S3 Christmas Club Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "2.25",
+  "product": "S3 Christmas Club Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "0.01",
+  "product": "S4 Family/Clan/Group Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "2.25",
+  "product": "S4 Family/Clan/Group Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "0.01",
+  "product": "S6 Student Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "2.00",
+  "product": "S6 Student Account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "0.01",
+  "product": "S9 Child account"
+ },
+ {
+  "brand": "traditional-credit-union",
+  "code": "RATES_PUBLISHED_AS_PERCENTAGES",
+  "detail": "2.00",
+  "product": "S9 Child account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Business Cash Reserve Savings"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 10000",
+  "product": "Business Cash Reserve Savings"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 25000",
+  "product": "Business Cash Reserve Savings"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Business Cash Reserve Savings"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 5000",
+  "product": "Business Cash Reserve Savings"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Business Cash Reserve Savings"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 500000",
+  "product": "Business Cash Reserve Savings"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Business Premium Cash Reserve"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 10000",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 100000",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 1000000",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 20000",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 500000",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 5000000",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Community Solutions Cash Reserve"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 10000",
+  "product": "Community Solutions Cash Reserve"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 25000",
+  "product": "Community Solutions Cash Reserve"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Community Solutions Cash Reserve"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 5000",
+  "product": "Community Solutions Cash Reserve"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Community Solutions Cash Reserve"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 500000",
+  "product": "Community Solutions Cash Reserve"
+ }
+]

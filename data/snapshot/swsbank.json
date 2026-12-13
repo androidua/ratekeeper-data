@@ -1,0 +1,375 @@
+{
+ "bank_name": "SWSbank",
+ "normaliser_version": 1,
+ "products": {
+  "S11_OS": {
+   "bank_id": "swsbank",
+   "bank_name": "SWSbank",
+   "bank_page": "https://www.swsbank.com.au/accounts/savings-accounts/online-saver-account/",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "South West Slopes Credit Union Ltd trading as SWSbank",
+   "cdr_product_id": "S11_OS",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "edaa35903eee52e7",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.02",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "swsbank/S11_OS",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 10,
+   "name": "Online Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://online.swsbank.com.au/openbanking/cds-au/v1/banking/products/S11_OS",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S1_GS": {
+   "bank_id": "swsbank",
+   "bank_name": "SWSbank",
+   "bank_page": "https://www.swsbank.com.au/accounts/everyday-accounts/everyday-account/",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "South West Slopes Credit Union Ltd trading as SWSbank",
+   "cdr_product_id": "S1_GS",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "a993bd091f51c84e",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "swsbank/S1_GS",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Everyday Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://online.swsbank.com.au/openbanking/cds-au/v1/banking/products/S1_GS",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S2_Sav": {
+   "bank_id": "swsbank",
+   "bank_name": "SWSbank",
+   "bank_page": "https://www.swsbank.com.au/accounts/everyday-accounts/card-free-account/",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "South West Slopes Credit Union Ltd trading as SWSbank",
+   "cdr_product_id": "S2_Sav",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "632cc8cd1a133f3a",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "swsbank/S2_Sav",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 13,
+   "name": "Card Free Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://online.swsbank.com.au/openbanking/cds-au/v1/banking/products/S2_Sav",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S4_BSav": {
+   "bank_id": "swsbank",
+   "bank_name": "SWSbank",
+   "bank_page": "https://www.swsbank.com.au/accounts/everyday-accounts/budget-account/",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "South West Slopes Credit Union Ltd trading as SWSbank",
+   "cdr_product_id": "S4_BSav",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "87dd25926510fc66",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "swsbank/S4_BSav",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 13,
+   "name": "Budget Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://online.swsbank.com.au/openbanking/cds-au/v1/banking/products/S4_BSav",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S5_Xmas": {
+   "bank_id": "swsbank",
+   "bank_name": "SWSbank",
+   "bank_page": "https://www.swsbank.com.au/accounts/savings-accounts/christmas-club/",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": "Interest calculated daily, paid on 30 November. Funds available on 30 November",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0075",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "South West Slopes Credit Union Ltd trading as SWSbank",
+   "cdr_product_id": "S5_Xmas",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "4eaa54e57acb6ed6",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0075",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "swsbank/S5_Xmas",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 13,
+   "name": "Christmas Club",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://online.swsbank.com.au/openbanking/cds-au/v1/banking/products/S5_Xmas",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S6_Teen": {
+   "bank_id": "swsbank",
+   "bank_name": "SWSbank",
+   "bank_page": "https://www.swsbank.com.au/accounts/junior-accounts/teenager-account/",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "South West Slopes Credit Union Ltd trading as SWSbank",
+   "cdr_product_id": "S6_Teen",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "cf5087d4ebcd6a8c",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.02",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "swsbank/S6_Teen",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 13,
+   "name": "Teenager Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://online.swsbank.com.au/openbanking/cds-au/v1/banking/products/S6_Teen",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S7_7DN": {
+   "bank_id": "swsbank",
+   "bank_name": "SWSbank",
+   "bank_page": "https://www.swsbank.com.au/accounts/everyday-accounts/goal-account/",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "South West Slopes Credit Union Ltd trading as SWSbank",
+   "cdr_product_id": "S7_7DN",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "1601a9c5920e3b87",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0025",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "swsbank/S7_7DN",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 13,
+   "name": "Goal Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://online.swsbank.com.au/openbanking/cds-au/v1/banking/products/S7_7DN",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S8_SSav": {
+   "bank_id": "swsbank",
+   "bank_name": "SWSbank",
+   "bank_page": "https://www.swsbank.com.au/accounts/junior-accounts/junior-account/",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "South West Slopes Credit Union Ltd trading as SWSbank",
+   "cdr_product_id": "S8_SSav",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "b281343723b90dbe",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.015",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "swsbank/S8_SSav",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 13,
+   "min_age": 10,
+   "name": "Junior Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://online.swsbank.com.au/openbanking/cds-au/v1/banking/products/S8_SSav",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S9_SMF": {
+   "bank_id": "swsbank",
+   "bank_name": "SWSbank",
+   "bank_page": "https://www.swsbank.com.au/accounts/savings-accounts/superannuation-account/",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "South West Slopes Credit Union Ltd trading as SWSbank",
+   "cdr_product_id": "S9_SMF",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "b57ea2428f9d990b",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.02",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "swsbank/S9_SMF",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "SMF Superannuation",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://online.swsbank.com.au/openbanking/cds-au/v1/banking/products/S9_SMF",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

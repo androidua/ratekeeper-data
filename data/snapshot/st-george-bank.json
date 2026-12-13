@@ -1,0 +1,657 @@
+{
+ "bank_name": "St.George Bank",
+ "normaliser_version": 1,
+ "products": {
+  "STGFarmManagementDeposit": {
+   "bank_id": "st-george-bank",
+   "bank_name": "St.George Bank",
+   "bank_page": "https://www.stgeorge.com.au/business/agribusiness/farm-management-deposit",
+   "bank_terms_page": "https://www.stgeorge.com.au/content/dam/stg/downloads/business/stg-fmd-termsandconditions.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "19999",
+     "method": "WHOLE_BALANCE",
+     "min": "1000",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "800000",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "St. George Bank",
+   "cdr_product_id": "STGFarmManagementDeposit",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "0fc2207a3619e45d",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0125",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "st-george-bank/STGFarmManagementDeposit",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Farm Management Deposit Account",
+   "other_rates": [
+    {
+     "bank_wording": null,
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0475"
+    },
+    {
+     "bank_wording": null,
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0475"
+    },
+    {
+     "bank_wording": null,
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0475"
+    },
+    {
+     "bank_wording": null,
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0475"
+    },
+    {
+     "bank_wording": null,
+     "cdr_rate_type": "FIXED",
+     "rate": "0.045"
+    },
+    {
+     "bank_wording": null,
+     "cdr_rate_type": "FIXED",
+     "rate": "0.045"
+    },
+    {
+     "bank_wording": null,
+     "cdr_rate_type": "FIXED",
+     "rate": "0.045"
+    },
+    {
+     "bank_wording": null,
+     "cdr_rate_type": "FIXED",
+     "rate": "0.045"
+    }
+   ],
+   "review_flags": [],
+   "source_url": "https://digital-api.stgeorge.com.au/cds-au/v1/banking/products/STGFarmManagementDeposit",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "STGInvestmentCashAccounts": {
+   "bank_id": "st-george-bank",
+   "bank_name": "St.George Bank",
+   "bank_page": "https://www.stgeorge.com.au/personal/bank-accounts/savings-accounts/investment-cash-account",
+   "bank_terms_page": "https://www.stgeorge.com.au/content/dam/stg/downloads/personal/bank-accounts/SavInvesTransAccounts_Terms.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily using a tiered interest rate, meaning the particular interest rate that applies to you will depend on the daily closing balance of your Cash Investment Account.",
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily using a tiered interest rate, meaning the particular interest rate that applies to you will depend on the daily closing balance of your Cash Investment Account.",
+     "max": "9999.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily using a tiered interest rate, meaning the particular interest rate that applies to you will depend on the daily closing balance of your Cash Investment Account.",
+     "max": "19999.99",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily using a tiered interest rate, meaning the particular interest rate that applies to you will depend on the daily closing balance of your Cash Investment Account.",
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily using a tiered interest rate, meaning the particular interest rate that applies to you will depend on the daily closing balance of your Cash Investment Account.",
+     "max": "99999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily using a tiered interest rate, meaning the particular interest rate that applies to you will depend on the daily closing balance of your Cash Investment Account.",
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "100000",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily using a tiered interest rate, meaning the particular interest rate that applies to you will depend on the daily closing balance of your Cash Investment Account.",
+     "max": "499999.99",
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily using a tiered interest rate, meaning the particular interest rate that applies to you will depend on the daily closing balance of your Cash Investment Account.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "500000",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "St. George Bank",
+   "cdr_product_id": "STGInvestmentCashAccounts",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "c61d2db2f04a8184",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "st-george-bank/STGInvestmentCashAccounts",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Investment Cash Accounts",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://digital-api.stgeorge.com.au/cds-au/v1/banking/products/STGInvestmentCashAccounts",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "STGSavBusBusinessAccessSaver": {
+   "bank_id": "st-george-bank",
+   "bank_name": "St.George Bank",
+   "bank_page": "https://www.stgeorge.com.au/business/bank-accounts/business-access-saver",
+   "bank_terms_page": "https://www.stgeorge.com.au/content/dam/stg/downloads/business/bank-accounts/business_accounts_terms.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0065",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0065",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "24999",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.0065",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "25000",
+     "rate": "0.0065",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0095",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "999999",
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1000001",
+     "rate": "0.0165",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "St. George Bank",
+   "cdr_product_id": "STGSavBusBusinessAccessSaver",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "487010025ebfa1be",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0065",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "st-george-bank/STGSavBusBusinessAccessSaver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Business Access Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://digital-api.stgeorge.com.au/cds-au/v1/banking/products/STGSavBusBusinessAccessSaver",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "STGSavIncentiveSaver": {
+   "bank_id": "st-george-bank",
+   "bank_name": "St.George Bank",
+   "bank_page": "https://www.stgeorge.com.au/personal/bank-accounts/savings-accounts/incentive-saver",
+   "bank_terms_page": "https://www.stgeorge.com.au/content/dam/stg/downloads/personal/bank-accounts/SavInvesTransAccounts_Terms.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Standard variable rate",
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard variable rate",
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard variable rate",
+     "max": "249999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard variable rate",
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard variable rate",
+     "max": "1000000",
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard variable rate",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1000001",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "To earn Bonus interest rates, grow your account by at least $50 a month for customers 21 or over and keep your balance above $0.",
+       "cdr_type": "DEPOSIT_BALANCE_INCREASED",
+       "kind": "monthly",
+       "label": "Grow your balance by at least $50 in the month, not counting interest",
+       "source": "cdr",
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "unit": "AUD",
+       "value": "50"
+      },
+      {
+       "bank_wording": "To earn Bonus interest rates, grow your account by at least $0.01 a month for customers under 21 and keep your balance above $0.",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $0.01 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "0.01"
+      }
+     ],
+     "deadline": "last_business_day",
+     "deadline_source": "bank_wording",
+     "duration": "P1M",
+     "flags": [
+      "DEADLINE_IN_TEXT",
+      "DIFFERS_BY_AGE"
+     ],
+     "key": "b-618f0736",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "value": "50"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "19999.99",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.0564",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "99999.99",
+       "method": "WHOLE_BALANCE",
+       "min": "20000",
+       "rate": "0.0564",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "249999.99",
+       "method": "WHOLE_BALANCE",
+       "min": "100000",
+       "rate": "0.0564",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "499999.99",
+       "method": "WHOLE_BALANCE",
+       "min": "250000",
+       "rate": "0.0564",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "1000000",
+       "method": "WHOLE_BALANCE",
+       "min": "500000",
+       "rate": "0.0564",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "1000001",
+       "rate": "0.0564",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Add money to your account (interest payments don't count). Grow your balance before the last business day of the month"
+     ]
+    }
+   ],
+   "brand_label": "St. George Bank",
+   "cdr_product_id": "STGSavIncentiveSaver",
+   "checklist_status": "needs_override",
+   "content_hash": "3d11f288384a9693",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": "0.0564",
+    "total_rate": "0.0565",
+    "total_withheld_reason": null
+   },
+   "id": "st-george-bank/STGSavIncentiveSaver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Incentive Saver",
+   "other_rates": [],
+   "review_flags": [
+    "DEADLINE_IN_TEXT",
+    "DIFFERS_BY_AGE"
+   ],
+   "source_url": "https://digital-api.stgeorge.com.au/cds-au/v1/banking/products/STGSavIncentiveSaver",
+   "terms_hash": "e9fd1af00c52fa83"
+  },
+  "STGSavMaxiSaver": {
+   "bank_id": "st-george-bank",
+   "bank_name": "St.George Bank",
+   "bank_page": "https://www.stgeorge.com.au/personal/bank-accounts/savings-accounts/maxi-saver",
+   "bank_terms_page": "https://www.stgeorge.com.au/content/dam/stg/downloads/personal/bank-accounts/SavInvesTransAccounts_Terms.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Standard variable rate after the first 3 months. All variable rates are subject to change.",
+     "max": "4999999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard variable rate after the first 3 months. All variable rates are subject to change.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "5000000",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "St. George Bank",
+   "cdr_product_id": "STGSavMaxiSaver",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "eef0a9a2d5113bec",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0125",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "st-george-bank/STGSavMaxiSaver",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [],
+     "duration": "P3M",
+     "flags": [],
+     "key": "b-2dc91ce8",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": "4999999",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.0415",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "5000000",
+       "rate": "0.0415",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "The introductory bonus rate for the first 3 months as a new Maxi Saver customer."
+     ]
+    },
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "duration": "P3M",
+     "flags": [
+      "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+     ],
+     "key": "b-0c4567ce",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": "4999999",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.0045",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "5000000",
+       "rate": "0.0045",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Open an account online and earning an extra online bonus rate for the first 3 months. For a limited time only. New Maxi Saver customers only. Offer may be varied or withdrawn at any time."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Maxi Saver",
+   "other_rates": [],
+   "review_flags": [
+    "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+   ],
+   "source_url": "https://digital-api.stgeorge.com.au/cds-au/v1/banking/products/STGSavMaxiSaver",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "STGTrRetirementAccess": {
+   "bank_id": "st-george-bank",
+   "bank_name": "St.George Bank",
+   "bank_page": "https://www.stgeorge.com.au/personal/bank-accounts/transaction-accounts/retirement-access-plus",
+   "bank_terms_page": "https://www.stgeorge.com.au/content/dam/stg/downloads/personal/bank-accounts/SavInvesTransAccounts_Terms.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "10000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.0215",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.031",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "St. George Bank",
+   "cdr_product_id": "STGTrRetirementAccess",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "845191367aba08b3",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "st-george-bank/STGTrRetirementAccess",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 55,
+   "name": "Retirement Access Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://digital-api.stgeorge.com.au/cds-au/v1/banking/products/STGTrRetirementAccess",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

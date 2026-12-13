@@ -1,0 +1,427 @@
+{
+ "bank_name": "Gateway Bank",
+ "normaliser_version": 1,
+ "products": {
+  "1": {
+   "bank_id": "gateway-bank",
+   "bank_name": "Gateway Bank",
+   "bank_page": "https://www.gatewaybank.com.au/banking/bank-accounts/everyday-savings-account/",
+   "bank_terms_page": "https://www.gatewaybank.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "2499.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2500",
+     "rate": "0.0015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "24999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.0015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "25000",
+     "rate": "0.0015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Gateway Bank",
+   "cdr_product_id": "1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "2c87665924a961ea",
+   "customer_type": "personal",
+   "effective_from": "2006-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "gateway-bank/1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.gatewaybank.com.au/cds-au/v1/banking/products/1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "199": {
+   "bank_id": "gateway-bank",
+   "bank_name": "Gateway Bank",
+   "bank_page": "https://www.gatewaybank.com.au/banking/savings-accounts/goal-saver-account/",
+   "bank_terms_page": "https://www.gatewaybank.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Balance needs to increase $250 over the month prior.",
+       "cdr_type": "DEPOSIT_BALANCE_INCREASED",
+       "kind": "monthly",
+       "label": "Grow your balance by at least $250 in the month, not counting interest",
+       "source": "cdr",
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "unit": "AUD",
+       "value": "250"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-ab354f0c",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0475",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus interest"
+     ]
+    }
+   ],
+   "brand_label": "Gateway Bank",
+   "cdr_product_id": "199",
+   "checklist_status": "structured",
+   "content_hash": "2195278ca6408704",
+   "customer_type": "personal",
+   "effective_from": "2023-11-28T13:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.0475",
+    "total_rate": "0.0485",
+    "total_withheld_reason": null
+   },
+   "id": "gateway-bank/199",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Goal Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.gatewaybank.com.au/cds-au/v1/banking/products/199",
+   "terms_hash": "d815cb30395718b0"
+  },
+  "2": {
+   "bank_id": "gateway-bank",
+   "bank_name": "Gateway Bank",
+   "bank_page": "https://www.gatewaybank.com.au/banking/savings-accounts/emax-saver/",
+   "bank_terms_page": "https://www.gatewaybank.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0085",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1000",
+     "rate": "0.0445",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Gateway Bank",
+   "cdr_product_id": "2",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "25624fe2147c9c64",
+   "customer_type": "personal",
+   "effective_from": "2006-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0085",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "gateway-bank/2",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "eMax Saver Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.gatewaybank.com.au/cds-au/v1/banking/products/2",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "213": {
+   "bank_id": "gateway-bank",
+   "bank_name": "Gateway Bank",
+   "bank_page": "https://www.gatewaybank.com.au/banking/savings-accounts/community-transaction-account/",
+   "bank_terms_page": "https://www.gatewaybank.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "2000000",
+     "rate": "0.0135",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Gateway Bank",
+   "cdr_product_id": "213",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "505a2eea780618ab",
+   "customer_type": "business",
+   "effective_from": "2025-03-20T13:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.035",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "gateway-bank/213",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Community Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.gatewaybank.com.au/cds-au/v1/banking/products/213",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "214": {
+   "bank_id": "gateway-bank",
+   "bank_name": "Gateway Bank",
+   "bank_page": "https://www.gatewaybank.com.au/banking/savings-accounts/smsf-transaction-account/",
+   "bank_terms_page": "https://www.gatewaybank.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1000000",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.049",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1000000",
+     "rate": "0.0405",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Gateway Bank",
+   "cdr_product_id": "214",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "2a73873992abfef9",
+   "customer_type": "business",
+   "effective_from": "2025-03-20T13:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.049",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "gateway-bank/214",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "SMSF Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.gatewaybank.com.au/cds-au/v1/banking/products/214",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "227": {
+   "bank_id": "gateway-bank",
+   "bank_name": "Gateway Bank",
+   "bank_page": "https://www.gatewaybank.com.au/banking/transaction-accounts/eco-advantage-transaction-account/",
+   "bank_terms_page": "https://www.gatewaybank.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Gateway Bank",
+   "cdr_product_id": "227",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "28c9a113da45f85b",
+   "customer_type": "personal",
+   "effective_from": "2026-05-28T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.02",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "gateway-bank/227",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Eco Advantage Transaction Acct",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.gatewaybank.com.au/cds-au/v1/banking/products/227",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "4": {
+   "bank_id": "gateway-bank",
+   "bank_name": "Gateway Bank",
+   "bank_page": "https://www.gatewaybank.com.au/banking/savings-accounts/christmas-club/",
+   "bank_terms_page": "https://www.gatewaybank.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Gateway Bank",
+   "cdr_product_id": "4",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "63f826201f9ac1a8",
+   "customer_type": "business",
+   "effective_from": "2006-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.035",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "gateway-bank/4",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Christmas Club",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.gatewaybank.com.au/cds-au/v1/banking/products/4",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "5": {
+   "bank_id": "gateway-bank",
+   "bank_name": "Gateway Bank",
+   "bank_page": "https://www.gatewaybank.com.au/banking/kids-banking/dollaroo-kids-account/",
+   "bank_terms_page": "https://www.gatewaybank.com.au/important-information",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0425",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Gateway Bank",
+   "cdr_product_id": "5",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "077e492884d3bdd5",
+   "customer_type": "personal",
+   "effective_from": "2006-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0425",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "gateway-bank/5",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 16,
+   "min_age": null,
+   "name": "Dollaroo Junior Savers",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.gatewaybank.com.au/cds-au/v1/banking/products/5",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

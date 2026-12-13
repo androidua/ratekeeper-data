@@ -1,0 +1,719 @@
+{
+ "bank_name": "Horizon Bank",
+ "normaliser_version": 1,
+ "products": {
+  "S10_S100001": {
+   "bank_id": "horizon-bank",
+   "bank_name": "Horizon Bank",
+   "bank_page": "https://horizonbank.com.au/savings/savings-accounts/popular-savings-accounts/",
+   "bank_terms_page": "https://horizonbank.com.au/more/important-info/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HORIZON BANK",
+   "cdr_product_id": "S10_S100001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "f3cf50ed8bb4bf96",
+   "customer_type": "personal",
+   "effective_from": "2020-10-01T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0375",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "horizon-bank/S10_S100001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "HORIZON DIRECT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.horizonbank.com.au/openbanking/cds-au/v1/banking/products/S10_S100001",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S11_S110001": {
+   "bank_id": "horizon-bank",
+   "bank_name": "Horizon Bank",
+   "bank_page": "https://horizonbank.com.au/more/business-banking/",
+   "bank_terms_page": "https://horizonbank.com.au/more/important-info/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HORIZON BANK",
+   "cdr_product_id": "S11_S110001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "b0e4eb8cfe21b40e",
+   "customer_type": "business",
+   "effective_from": "2020-10-01T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "horizon-bank/S11_S110001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "BUSINESS SAVINGS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.horizonbank.com.au/openbanking/cds-au/v1/banking/products/S11_S110001",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S15_S150001": {
+   "bank_id": "horizon-bank",
+   "bank_name": "Horizon Bank",
+   "bank_page": "https://horizonbank.com.au/savings/youth-accounts/super-saver/",
+   "bank_terms_page": "https://horizonbank.com.au/more/important-info/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0275",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Earn bonus interest when a total of $2 or more is deposited and no withdrawals are made in each calendar month."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "2"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.03",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "HORIZON BANK",
+   "cdr_product_id": "S15_S150001",
+   "checklist_status": "needs_override",
+   "content_hash": "3586cf70c00d1b42",
+   "customer_type": "personal",
+   "effective_from": "2020-10-01T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0275",
+    "bonus_rate": "0.03",
+    "total_rate": "0.0575",
+    "total_withheld_reason": null
+   },
+   "id": "horizon-bank/S15_S150001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 12,
+   "min_age": null,
+   "name": "SUPER SAVERS",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://onlinebanking.horizonbank.com.au/openbanking/cds-au/v1/banking/products/S15_S150001",
+   "terms_hash": "50ad47b208e22e29"
+  },
+  "S17_S170001": {
+   "bank_id": "horizon-bank",
+   "bank_name": "Horizon Bank",
+   "bank_page": "https://horizonbank.com.au/savings/youth-accounts/youth-reward-saver/",
+   "bank_terms_page": "https://horizonbank.com.au/more/important-info/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0275",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Bonus interest if deposit >$10/Mth and no withdrawals"
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "10"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.03",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "HORIZON BANK",
+   "cdr_product_id": "S17_S170001",
+   "checklist_status": "needs_override",
+   "content_hash": "a5a1ace2f9afa205",
+   "customer_type": "personal",
+   "effective_from": "2020-10-01T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0275",
+    "bonus_rate": "0.03",
+    "total_rate": "0.0575",
+    "total_withheld_reason": null
+   },
+   "id": "horizon-bank/S17_S170001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 17,
+   "min_age": 13,
+   "name": "YOUTH REWARD SAVER",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://onlinebanking.horizonbank.com.au/openbanking/cds-au/v1/banking/products/S17_S170001",
+   "terms_hash": "08969b94de1ad42d"
+  },
+  "S18_S180001": {
+   "bank_id": "horizon-bank",
+   "bank_name": "Horizon Bank",
+   "bank_page": "https://horizonbank.com.au/savings/youth-accounts/teen-saver/",
+   "bank_terms_page": "https://horizonbank.com.au/more/important-info/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HORIZON BANK",
+   "cdr_product_id": "S18_S180001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "4f2fdd58ee718f37",
+   "customer_type": "personal",
+   "effective_from": "2020-10-01T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.045",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "horizon-bank/S18_S180001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 18,
+   "min_age": 13,
+   "name": "TEEN ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.horizonbank.com.au/openbanking/cds-au/v1/banking/products/S18_S180001",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S1_S1001": {
+   "bank_id": "horizon-bank",
+   "bank_name": "Horizon Bank",
+   "bank_page": "https://horizonbank.com.au/savings/everyday-accounts/redisavings/",
+   "bank_terms_page": "https://horizonbank.com.au/more/important-info/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HORIZON BANK",
+   "cdr_product_id": "S1_S1001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "18a604180ef260b8",
+   "customer_type": "personal",
+   "effective_from": "2020-10-01T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "horizon-bank/S1_S1001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "REDISAVINGS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.horizonbank.com.au/openbanking/cds-au/v1/banking/products/S1_S1001",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S2_S2_S20001": {
+   "bank_id": "horizon-bank",
+   "bank_name": "Horizon Bank",
+   "bank_page": "https://horizonbank.com.au/savings/everyday-accounts/special-purpose-savings/",
+   "bank_terms_page": "https://horizonbank.com.au/more/important-info/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HORIZON BANK",
+   "cdr_product_id": "S2_S2_S20001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "de195f86d98496ef",
+   "customer_type": "personal",
+   "effective_from": "2020-10-01T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "horizon-bank/S2_S2_S20001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "CALL SAVINGS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.horizonbank.com.au/openbanking/cds-au/v1/banking/products/S2_S2_S20001",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S4_S4_S40001": {
+   "bank_id": "horizon-bank",
+   "bank_name": "Horizon Bank",
+   "bank_page": "https://horizonbank.com.au/savings/everyday-accounts/special-purpose-savings/",
+   "bank_terms_page": "https://horizonbank.com.au/more/important-info/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HORIZON BANK",
+   "cdr_product_id": "S4_S4_S40001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "de195f86d98496ef",
+   "customer_type": "personal",
+   "effective_from": "2020-10-01T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "horizon-bank/S4_S4_S40001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "CALL SAVINGS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.horizonbank.com.au/openbanking/cds-au/v1/banking/products/S4_S4_S40001",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S55_S550001": {
+   "bank_id": "horizon-bank",
+   "bank_name": "Horizon Bank",
+   "bank_page": "https://horizonbank.com.au/savings/everyday-accounts/advantage-55/",
+   "bank_terms_page": "https://horizonbank.com.au/more/important-info/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.022",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0245",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HORIZON BANK",
+   "cdr_product_id": "S55_S550001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "eb0d2a7815873ce3",
+   "customer_type": "personal",
+   "effective_from": "2020-10-01T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "horizon-bank/S55_S550001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 55,
+   "name": "ADVANTAGE 55",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.horizonbank.com.au/openbanking/cds-au/v1/banking/products/S55_S550001",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S5_S5_S50001": {
+   "bank_id": "horizon-bank",
+   "bank_name": "Horizon Bank",
+   "bank_page": "https://horizonbank.com.au/savings/everyday-accounts/special-purpose-savings/",
+   "bank_terms_page": "https://horizonbank.com.au/more/important-info/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HORIZON BANK",
+   "cdr_product_id": "S5_S5_S50001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "5f6893db4ee768e0",
+   "customer_type": "personal",
+   "effective_from": "2020-10-01T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "horizon-bank/S5_S5_S50001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "INSURANCE SAVINGS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.horizonbank.com.au/openbanking/cds-au/v1/banking/products/S5_S5_S50001",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S6_S60001": {
+   "bank_id": "horizon-bank",
+   "bank_name": "Horizon Bank",
+   "bank_page": "https://horizonbank.com.au/savings/savings-accounts/cash-management/",
+   "bank_terms_page": "https://horizonbank.com.au/more/important-info/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HORIZON BANK",
+   "cdr_product_id": "S6_S60001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "34e232d96f42c9f0",
+   "customer_type": "personal",
+   "effective_from": "2021-07-01T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "horizon-bank/S6_S60001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "CASH MANAGEMENT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.horizonbank.com.au/openbanking/cds-au/v1/banking/products/S6_S60001",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S77_S770001": {
+   "bank_id": "horizon-bank",
+   "bank_name": "Horizon Bank",
+   "bank_page": "https://horizonbank.com.au/savings/savings-accounts/self-managed-super-fund-saver/",
+   "bank_terms_page": "https://horizonbank.com.au/more/important-info/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HORIZON BANK",
+   "cdr_product_id": "S77_S770001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "fed880c539695e22",
+   "customer_type": "business",
+   "effective_from": "2020-10-01T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.035",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "horizon-bank/S77_S770001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "SMSF SAVER",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.horizonbank.com.au/openbanking/cds-au/v1/banking/products/S77_S770001",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S7_S7001": {
+   "bank_id": "horizon-bank",
+   "bank_name": "Horizon Bank",
+   "bank_page": "https://horizonbank.com.au/savings/savings-accounts/reward-saver/",
+   "bank_terms_page": "https://horizonbank.com.au/more/important-info/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HORIZON BANK",
+   "cdr_product_id": "S7_S7001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "fbe6fd286d626bc2",
+   "customer_type": "personal",
+   "effective_from": "2020-10-01T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "horizon-bank/S7_S7001",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [],
+     "duration": "P3M",
+     "flags": [],
+     "key": "b-3f25023f",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.005",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "REWARD SAVER",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.horizonbank.com.au/openbanking/cds-au/v1/banking/products/S7_S7001",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S8_S80001": {
+   "bank_id": "horizon-bank",
+   "bank_name": "Horizon Bank",
+   "bank_page": "https://horizonbank.com.au/savings/savings-accounts/christmas-club/",
+   "bank_terms_page": "https://horizonbank.com.au/more/important-info/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.025",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HORIZON BANK",
+   "cdr_product_id": "S8_S80001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "58d69e06616c74f7",
+   "customer_type": "business",
+   "effective_from": "2020-10-01T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.025",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "horizon-bank/S8_S80001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "CHRISTMAS CLUB",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.horizonbank.com.au/openbanking/cds-au/v1/banking/products/S8_S80001",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

@@ -1,0 +1,576 @@
+{
+ "bank_name": "Darling Downs Bank",
+ "normaliser_version": 1,
+ "products": {
+  "S1": {
+   "bank_id": "darling-downs-bank",
+   "bank_name": "Darling Downs Bank",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.002",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.003",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0085",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "WARWICK CREDIT UNION",
+   "cdr_product_id": "S1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "f5399504b8882102",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.002",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "darling-downs-bank/S1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "WORKINGS SAVINGS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibanking.ddbank.com.au/OpenBanking/cds-au/v1/banking/products/S1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S10": {
+   "bank_id": "darling-downs-bank",
+   "bank_name": "Darling Downs Bank",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0055",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "46601",
+     "method": "PER_TIER",
+     "min": "2000",
+     "rate": "0.014",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "46601.01",
+     "rate": "0.019",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "WARWICK CREDIT UNION",
+   "cdr_product_id": "S10",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "a0bea105f2c081f3",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0055",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "darling-downs-bank/S10",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "PENSIONER CHOICE",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibanking.ddbank.com.au/OpenBanking/cds-au/v1/banking/products/S10",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S21": {
+   "bank_id": "darling-downs-bank",
+   "bank_name": "Darling Downs Bank",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.003",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "WARWICK CREDIT UNION",
+   "cdr_product_id": "S21",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "fc19f07f592ec68d",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.003",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "darling-downs-bank/S21",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "GYMPIE SAVINGS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibanking.ddbank.com.au/OpenBanking/cds-au/v1/banking/products/S21",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S3": {
+   "bank_id": "darling-downs-bank",
+   "bank_name": "Darling Downs Bank",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.009",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000",
+     "rate": "0.01",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.012",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.012",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.017",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.0265",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "WARWICK CREDIT UNION",
+   "cdr_product_id": "S3",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "782d96dcb94dbf61",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.009",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "darling-downs-bank/S3",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "CASH MANAGER PLUS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibanking.ddbank.com.au/OpenBanking/cds-au/v1/banking/products/S3",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S4": {
+   "bank_id": "darling-downs-bank",
+   "bank_name": "Darling Downs Bank",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.012",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "2000",
+     "rate": "0.0355",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "WARWICK CREDIT UNION",
+   "cdr_product_id": "S4",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "90901dcc7bf87060",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.012",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "darling-downs-bank/S4",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "CASH MANAGER ONLINE",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibanking.ddbank.com.au/OpenBanking/cds-au/v1/banking/products/S4",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S5": {
+   "bank_id": "darling-downs-bank",
+   "bank_name": "Darling Downs Bank",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.01",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "WARWICK CREDIT UNION",
+   "cdr_product_id": "S5",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "88986b38d18a1230",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.01",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "darling-downs-bank/S5",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "EDUCATION SAVER",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibanking.ddbank.com.au/OpenBanking/cds-au/v1/banking/products/S5",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S6": {
+   "bank_id": "darling-downs-bank",
+   "bank_name": "Darling Downs Bank",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.002",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.006",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.006",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.0065",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "WARWICK CREDIT UNION",
+   "cdr_product_id": "S6",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "22ae45d76ec1b9e3",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.002",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "darling-downs-bank/S6",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "CHOICE ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibanking.ddbank.com.au/OpenBanking/cds-au/v1/banking/products/S6",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S7": {
+   "bank_id": "darling-downs-bank",
+   "bank_name": "Darling Downs Bank",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.004",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.007",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.009",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0095",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "100000",
+     "rate": "0.014",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "WARWICK CREDIT UNION",
+   "cdr_product_id": "S7",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "27755b069010c1e1",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.004",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "darling-downs-bank/S7",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "PASSBOOK ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibanking.ddbank.com.au/OpenBanking/cds-au/v1/banking/products/S7",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S8": {
+   "bank_id": "darling-downs-bank",
+   "bank_name": "Darling Downs Bank",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.009",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "WARWICK CREDIT UNION",
+   "cdr_product_id": "S8",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "c43261e08d6226e2",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.009",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "darling-downs-bank/S8",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "SMART SAVERS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibanking.ddbank.com.au/OpenBanking/cds-au/v1/banking/products/S8",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S9": {
+   "bank_id": "darling-downs-bank",
+   "bank_name": "Darling Downs Bank",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0135",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "WARWICK CREDIT UNION",
+   "cdr_product_id": "S9",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "8bd98475f09804f8",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0135",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "darling-downs-bank/S9",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "CHRISTMAS CLUB",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibanking.ddbank.com.au/OpenBanking/cds-au/v1/banking/products/S9",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

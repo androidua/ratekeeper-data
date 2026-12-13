@@ -1,0 +1,1104 @@
+{
+ "afg-home-loans-alpha": {
+  "bank_name": "AFG Home Loans Alpha",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "alex-bank": {
+  "bank_name": "Alex.Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "amp-bank-go": {
+  "bank_name": "AMP Bank GO",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "amp-my-amp": {
+  "bank_name": "AMP - My AMP",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "anz": {
+  "bank_name": "ANZ",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "anz-plus": {
+  "bank_name": "ANZ Plus",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "arab-bank-australia-limited": {
+  "bank_name": "Arab Bank Australia Limited",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "aussie-elevate": {
+  "bank_name": "Aussie Elevate",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "aussie-home-loans": {
+  "bank_name": "Aussie Home Loans",
+  "error": "HTTP 404",
+  "last_success": null,
+  "older_products": {}
+ },
+ "australian-military-bank": {
+  "bank_name": "Australian Military Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "australian-mutual-bank-ltd": {
+  "bank_name": "Australian Mutual Bank LTD",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "auswide-bank-ltd": {
+  "bank_name": "Auswide Bank Ltd",
+  "detail_versions": [
+   "7",
+   "asked for 7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "bank-australia": {
+  "bank_name": "Bank Australia",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "bank-first": {
+  "bank_name": "Bank First",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "bank-of-china": {
+  "bank_name": "Bank of China",
+  "error": "HTTP 502 after 4 attempts",
+  "last_success": null,
+  "older_products": {}
+ },
+ "bank-of-melbourne": {
+  "bank_name": "Bank of Melbourne",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "bank-of-queensland-limited": {
+  "bank_name": "Bank of Queensland Limited",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "bank-of-sydney": {
+  "bank_name": "Bank of Sydney",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "bank-of-us": {
+  "bank_name": "Bank of us",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "banksa": {
+  "bank_name": "BankSA",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "bankvic": {
+  "bank_name": "BankVic",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "bankwaw": {
+  "bank_name": "bankWAW",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "bankwest": {
+  "bank_name": "Bankwest",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "bcu-bank": {
+  "bank_name": "BCU Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "bendigo-bank": {
+  "bank_name": "Bendigo Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "beyond-bank-australia": {
+  "bank_name": "Beyond Bank Australia",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "bnk-bank-goldfields-money-bchl": {
+  "bank_name": "BNK Bank (Goldfields Money/BCHL)",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "boq-specialist": {
+  "bank_name": "BOQ Specialist",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "border-bank": {
+  "bank_name": "Border Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "broken-hill-bank": {
+  "bank_name": "Broken Hill Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "cairns-bank": {
+  "bank_name": "Cairns bank",
+  "detail_versions": [
+   "6"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "4",
+  "older_products": {}
+ },
+ "cba-commbiz": {
+  "bank_name": "CBA - CommBiz",
+  "detail_versions": [],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "central-murray-bank": {
+  "bank_name": "Central Murray Bank",
+  "error": "HTTP 404",
+  "last_success": null,
+  "older_products": {}
+ },
+ "central-west-cul": {
+  "bank_name": "Central West CUL",
+  "error": "HTTP 502 after 4 attempts",
+  "last_success": null,
+  "older_products": {}
+ },
+ "coastline-bank": {
+  "bank_name": "Coastline Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "coles-credit-cards": {
+  "bank_name": "Coles Credit Cards",
+  "detail_versions": [],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "commbank": {
+  "bank_name": "CommBank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "commfcu": {
+  "bank_name": "CommFCU",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "connective-select": {
+  "bank_name": "Connective Select",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "credit-union-sa": {
+  "bank_name": "Credit Union SA",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "darling-downs-bank": {
+  "bank_name": "Darling Downs Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "ddh-graham": {
+  "bank_name": "DDH Graham",
+  "detail_versions": [],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "defence-bank": {
+  "bank_name": "Defence Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "dnister": {
+  "bank_name": "Dnister",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "easy-street": {
+  "bank_name": "Easy Street",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "fire-service-credit-union": {
+  "bank_name": "Fire Service Credit Union",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "firefighters-mutual-bank": {
+  "bank_name": "Firefighters Mutual Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "first-option-bank": {
+  "bank_name": "First Option Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "gateway-bank": {
+  "bank_name": "Gateway Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "geelong-bank": {
+  "bank_name": "Geelong Bank",
+  "detail_versions": [
+   "7",
+   "asked for 7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "gmcu": {
+  "bank_name": "gmcu",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "great-southern-bank": {
+  "bank_name": "Great Southern Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "great-southern-bank-business": {
+  "bank_name": "Great Southern Bank Business+",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "greater-bank": {
+  "bank_name": "Greater Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "health-professionals-bank": {
+  "bank_name": "Health Professionals Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "heartland": {
+  "bank_name": "Heartland",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "horizon-bank": {
+  "bank_name": "Horizon Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "hsbc": {
+  "bank_name": "HSBC",
+  "detail_versions": [],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "hsbc-bank-australia-limited-wholesale-banking": {
+  "bank_name": "HSBC Bank Australia Limited – Wholesale Banking",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "hume-bank": {
+  "bank_name": "Hume Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "imb-bank": {
+  "bank_name": "IMB Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "ing-bank-australia-ltd": {
+  "bank_name": "ING BANK (Australia) Ltd",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "judo-bank": {
+  "bank_name": "Judo Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "kogan-money-credit-cards": {
+  "bank_name": "Kogan Money Credit Cards",
+  "detail_versions": [],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "laboratories-credit-union": {
+  "bank_name": "Laboratories Credit Union",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "liberty-financial": {
+  "bank_name": "Liberty Financial",
+  "detail_versions": [],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "macquarie-bank-limited": {
+  "bank_name": "Macquarie Bank Limited",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "maitland-mutual-limited": {
+  "bank_name": "Maitland Mutual Limited",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "me-bank-me-go": {
+  "bank_name": "ME Bank - ME Go",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "movebank": {
+  "bank_name": "MoveBank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "mycard": {
+  "bank_name": "MyCard",
+  "detail_versions": [],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "mystate-bank": {
+  "bank_name": "MyState Bank",
+  "detail_versions": [
+   "5"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "national-australia-bank": {
+  "bank_name": "NATIONAL AUSTRALIA BANK",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "newcastle-permanent": {
+  "bank_name": "Newcastle Permanent",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "northern-inland-credit-union-limited": {
+  "bank_name": "Northern Inland Credit Union Limited",
+  "detail_versions": [
+   "6"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "4",
+  "older_products": {}
+ },
+ "nrma-home-loans": {
+  "bank_name": "NRMA Home Loans",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "orange-credit-union-ltd": {
+  "bank_name": "ORANGE CREDIT UNION LTD",
+  "error": "HTTP 404",
+  "last_success": null,
+  "older_products": {}
+ },
+ "p-n-bank": {
+  "bank_name": "P&N Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "paypal-australia": {
+  "bank_name": "PayPal Australia",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "people-first-and-heritage-bank": {
+  "bank_name": "People First and Heritage Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "police-bank": {
+  "bank_name": "Police Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "police-credit-union-ltd": {
+  "bank_name": "Police Credit Union Ltd",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "qantas-money-basic-offset-home-loans": {
+  "bank_name": "Qantas Money Basic/Offset Home Loans",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "qantas-money-credit-cards": {
+  "bank_name": "Qantas Money Credit Cards",
+  "detail_versions": [],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "qbank": {
+  "bank_name": "QBANK",
+  "error": "HTTP 502 after 4 attempts",
+  "last_success": null,
+  "older_products": {}
+ },
+ "qudos-bank": {
+  "bank_name": "Qudos Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "queensland-country-bank": {
+  "bank_name": "Queensland Country Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "rabobank": {
+  "bank_name": "Rabobank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "regional-australia-bank": {
+  "bank_name": "Regional Australia Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "revolut": {
+  "bank_name": "Revolut",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "royal-automobile-club-of-queensland-racq": {
+  "bank_name": "Royal Automobile Club of Queensland (RACQ)",
+  "error": "ConnectError after 4 attempts",
+  "last_success": null,
+  "older_products": {}
+ },
+ "rsl-money": {
+  "bank_name": "RSL Money",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "solo-by-myob": {
+  "bank_name": "Solo by MYOB",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "southern-cross-credit-union": {
+  "bank_name": "Southern Cross Credit Union",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "st-george-bank": {
+  "bank_name": "St.George Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "summerland-bank": {
+  "bank_name": "Summerland Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "suncorp-bank": {
+  "bank_name": "Suncorp Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "swsbank": {
+  "bank_name": "SWSbank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "teachers-mutual-bank": {
+  "bank_name": "Teachers Mutual Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "the-capricornian": {
+  "bank_name": "The Capricornian",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "the-mac": {
+  "bank_name": "The Mac",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "thriday": {
+  "bank_name": "Thriday",
+  "error": "ConnectError after 4 attempts",
+  "last_success": null,
+  "older_products": {}
+ },
+ "tiimely-home": {
+  "bank_name": "Tiimely Home",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "tmcu": {
+  "bank_name": "TMCU",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "traditional-credit-union": {
+  "bank_name": "Traditional Credit Union",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "tyro-banking": {
+  "bank_name": "Tyro Banking",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "tyro-payments": {
+  "bank_name": "Tyro Payments",
+  "detail_versions": [
+   "5"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "3",
+  "older_products": {}
+ },
+ "ubank": {
+  "bank_name": "Ubank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "unibank": {
+  "bank_name": "UniBank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "unity-bank": {
+  "bank_name": "Unity Bank",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "unloan": {
+  "bank_name": "Unloan",
+  "detail_versions": [],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "up": {
+  "bank_name": "Up",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "virgin-money": {
+  "bank_name": "Virgin Money",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "westpac": {
+  "bank_name": "Westpac",
+  "detail_versions": [
+   "7"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "5",
+  "older_products": {}
+ },
+ "woolworths-team-bank": {
+  "bank_name": "Woolworths Team Bank",
+  "detail_versions": [
+   "4"
+  ],
+  "error": null,
+  "last_success": "2026-12-13T10:48:47Z",
+  "list_version": "3",
+  "older_products": {}
+ }
+}

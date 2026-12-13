@@ -1,0 +1,135 @@
+{
+ "bank_name": "Tyro Payments",
+ "normaliser_version": 1,
+ "products": {
+  "93efba95-f852-4455-a965-807c0de3812c": {
+   "bank_id": "tyro-payments",
+   "bank_name": "Tyro Payments",
+   "bank_page": "https://www.tyro.com/solutions/bank-account",
+   "bank_terms_page": "https://www.tyro.com/terms-and-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": "Rate earned on funds in the account up to 30 days.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "BONUS_PURPOSE_UNCLEAR"
+     ],
+     "key": "b-23478446",
+     "kind": "unclear",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0095",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "LONGER THAN 90 DAYS",
+      "Bonus rate earned on funds in the account greater than 90 days."
+     ]
+    },
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "BONUS_PURPOSE_UNCLEAR"
+     ],
+     "key": "b-41d70c87",
+     "kind": "unclear",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.008",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "LONGER THAN 60 DAYS",
+      "Bonus rate earned on funds in the account greater than 60 days."
+     ]
+    },
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "BONUS_PURPOSE_UNCLEAR"
+     ],
+     "key": "b-669c779c",
+     "kind": "unclear",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0065",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "LONGER THAN 30 DAYS",
+      "Bonus rate earned on funds in the account greater than 30 days."
+     ]
+    }
+   ],
+   "brand_label": "Tyro Prod",
+   "cdr_product_id": "93efba95-f852-4455-a965-807c0de3812c",
+   "checklist_status": "needs_override",
+   "content_hash": "9a685bdd1ee9c186",
+   "customer_type": "business",
+   "effective_from": "2015-10-28T13:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "several_bonuses"
+   },
+   "id": "tyro-payments/93efba95-f852-4455-a965-807c0de3812c",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Tyro Bank Account",
+   "other_rates": [],
+   "review_flags": [
+    "BONUS_PURPOSE_UNCLEAR",
+    "SEVERAL_BONUSES"
+   ],
+   "source_url": "https://public.cdr.tyro.com/cds-au/v1/banking/products/93efba95-f852-4455-a965-807c0de3812c",
+   "terms_hash": "eca92166bc44a7a0"
+  }
+ }
+}

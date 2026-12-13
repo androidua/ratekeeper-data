@@ -1,0 +1,1501 @@
+{
+ "bank_name": "Rabobank",
+ "normaliser_version": 1,
+ "products": {
+  "1959ca34-15f6-4937-996b-3f8434129d04": {
+   "bank_id": "rabobank",
+   "bank_name": "Rabobank",
+   "bank_page": "https://www.rabobank.com.au/banking/deposits#cash-management-accounts",
+   "bank_terms_page": "https://www.rabobank.com.au/ctd_tcs.html",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Rabobank",
+   "cdr_product_id": "1959ca34-15f6-4937-996b-3f8434129d04",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "514af9dcf5c9f2e9",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "rabobank/1959ca34-15f6-4937-996b-3f8434129d04",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Cash Management Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.rabobank.com.au/public/cds-au/v1/banking/products/1959ca34-15f6-4937-996b-3f8434129d04",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "23097124-f4ca-4036-81f3-3f11bd2e29ba": {
+   "bank_id": "rabobank",
+   "bank_name": "Rabobank",
+   "bank_page": "https://www.rabobank.com.au/smsf-savings",
+   "bank_terms_page": "https://www.rabobank.com.au/termsandconditions",
+   "base_rates": [
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.008",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.008",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0.008",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": "3000000",
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.008",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "3000000.01",
+     "rate": "0.008",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Balance increased by $200 a month, excluding interest paid",
+       "cdr_type": "DEPOSIT_BALANCE_INCREASED",
+       "kind": "monthly",
+       "label": "Grow your balance by at least $200 in the month, not counting interest",
+       "source": "cdr",
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "unit": "AUD",
+       "value": "200"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-854ac20e",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.043",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "1000000",
+       "method": "PER_TIER",
+       "min": "250000.01",
+       "rate": "0.0315",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "2000000",
+       "method": "PER_TIER",
+       "min": "1000000.01",
+       "rate": "0.0315",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "3000000",
+       "method": "PER_TIER",
+       "min": "2000000.01",
+       "rate": "0.0315",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "3000000.01",
+       "rate": "0.0315",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Balance increased by $200 a month, excluding interest paid",
+      "Bonus Variable Rate"
+     ]
+    }
+   ],
+   "brand_label": "Rabobank",
+   "cdr_product_id": "23097124-f4ca-4036-81f3-3f11bd2e29ba",
+   "checklist_status": "structured",
+   "content_hash": "67f03af8306ef209",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.008",
+    "bonus_rate": "0.043",
+    "total_rate": "0.051",
+    "total_withheld_reason": null
+   },
+   "id": "rabobank/23097124-f4ca-4036-81f3-3f11bd2e29ba",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "PremiumSaver (SMSF)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.rabobank.com.au/public/cds-au/v1/banking/products/23097124-f4ca-4036-81f3-3f11bd2e29ba",
+   "terms_hash": "570ff797e87a7edd"
+  },
+  "3c32089f-10ca-4654-a985-874d12ff1e0d": {
+   "bank_id": "rabobank",
+   "bank_name": "Rabobank",
+   "bank_page": null,
+   "bank_terms_page": "https://www.rabobank.com.au/termsandconditions",
+   "base_rates": [
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "3000000",
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "4000000",
+     "method": "PER_TIER",
+     "min": "3000000.01",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "4000000.01",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Rabobank",
+   "cdr_product_id": "3c32089f-10ca-4654-a985-874d12ff1e0d",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "060547c52c4ea4ba",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0285",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "rabobank/3c32089f-10ca-4654-a985-874d12ff1e0d",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "PurposeSaver (Business)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.rabobank.com.au/public/cds-au/v1/banking/products/3c32089f-10ca-4654-a985-874d12ff1e0d",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "3d5836c9-9fd8-4489-8c1c-2c64fbd0032b": {
+   "bank_id": "rabobank",
+   "bank_name": "Rabobank",
+   "bank_page": null,
+   "bank_terms_page": "https://www.rabobank.com.au/termsandconditions",
+   "base_rates": [
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "3000000",
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "3000000.01",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Rabobank",
+   "cdr_product_id": "3d5836c9-9fd8-4489-8c1c-2c64fbd0032b",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "be7039e9808d4c26",
+   "customer_type": "business",
+   "effective_from": "2026-05-09T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0285",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "rabobank/3d5836c9-9fd8-4489-8c1c-2c64fbd0032b",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "PurposeSaver (Trust)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.rabobank.com.au/public/cds-au/v1/banking/products/3d5836c9-9fd8-4489-8c1c-2c64fbd0032b",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "4d469d2c-520e-49dd-89bb-0613458c4376": {
+   "bank_id": "rabobank",
+   "bank_name": "Rabobank",
+   "bank_page": "https://www.rabobank.com.au/business-banking/deposit-accounts/",
+   "bank_terms_page": "https://www.rabobank.com.au/termsandconditions",
+   "base_rates": [
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.037",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0.032",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "3000000",
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "4000000",
+     "method": "PER_TIER",
+     "min": "3000000.01",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "4000000.01",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Rabobank",
+   "cdr_product_id": "4d469d2c-520e-49dd-89bb-0613458c4376",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "ae1498867fa8fa0c",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.037",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "rabobank/4d469d2c-520e-49dd-89bb-0613458c4376",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [
+      {
+       "bank_wording": "The Introductory Variable Rate is available for new customers for 4 months from the day the account is opened, after which the rate will revert to the Standard Variable Rate. Introductory rate is variable and subject to change at any time. New customers are those who have not owned a High Interest Savings Account within the last 2 years.",
+       "cdr_type": "NEW_CUSTOMER",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P4M",
+     "flags": [],
+     "key": "b-c5a5116a",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": "1000000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.021",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "The Introductory Variable Rate is available for new customers for 4 months from the day the account is opened, after which the rate will revert to the Standard Variable Rate. Introductory rate is variable and subject to change at any time. New customers are those who have not owned a High Interest Savings Account within the last 2 years."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "High Interest Savings Account (Business)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.rabobank.com.au/public/cds-au/v1/banking/products/4d469d2c-520e-49dd-89bb-0613458c4376",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "5715ac80-c738-4b37-9ad1-3735853107aa": {
+   "bank_id": "rabobank",
+   "bank_name": "Rabobank",
+   "bank_page": "https://www.rabobank.com.au/deposits/trust-accounts",
+   "bank_terms_page": "https://www.rabobank.com.au/termsandconditions",
+   "base_rates": [
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.037",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.032",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "3000000",
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "3000000.01",
+     "rate": "0.0285",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Rabobank",
+   "cdr_product_id": "5715ac80-c738-4b37-9ad1-3735853107aa",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "647c3669c1c2b45e",
+   "customer_type": "business",
+   "effective_from": "2026-05-09T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.037",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "rabobank/5715ac80-c738-4b37-9ad1-3735853107aa",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [
+      {
+       "bank_wording": "The Introductory Variable Rate is available for new customers for 4 months from the day the account is opened, after which the rate will revert to the Standard Variable Rate. Introductory rate is variable and subject to change at any time. New customers are those who have not owned a High Interest Savings Account within the last 2 years.",
+       "cdr_type": "NEW_CUSTOMER",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P4M",
+     "flags": [],
+     "key": "b-c5a5116a",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.021",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "The Introductory Variable Rate is available for new customers for 4 months from the day the account is opened, after which the rate will revert to the Standard Variable Rate. Introductory rate is variable and subject to change at any time. New customers are those who have not owned a High Interest Savings Account within the last 2 years."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "High Interest Savings Account (Trust)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.rabobank.com.au/public/cds-au/v1/banking/products/5715ac80-c738-4b37-9ad1-3735853107aa",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "7b954ca5-c93d-448f-82a3-d8f1efb5141a": {
+   "bank_id": "rabobank",
+   "bank_name": "Rabobank",
+   "bank_page": "https://www.rabobank.com.au/business-banking/deposit-accounts/",
+   "bank_terms_page": "https://www.rabobank.com.au/termsandconditions",
+   "base_rates": [
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": "3000000",
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "3000000.01",
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Balance increased by $2000 a month, excluding interest paid",
+       "cdr_type": "DEPOSIT_BALANCE_INCREASED",
+       "kind": "monthly",
+       "label": "Grow your balance by at least $2,000 in the month, not counting interest",
+       "source": "cdr",
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "unit": "AUD",
+       "value": "2000"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-5b655426",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.041",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "1000000",
+       "method": "PER_TIER",
+       "min": "250000.01",
+       "rate": "0.039",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "2000000",
+       "method": "PER_TIER",
+       "min": "1000000.01",
+       "rate": "0.0365",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "3000000",
+       "method": "PER_TIER",
+       "min": "2000000.01",
+       "rate": "0.0365",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "3000000.01",
+       "rate": "0.0365",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Balance increased by $2000 a month, excluding interest paid",
+      "Bonus Variable Rate"
+     ]
+    }
+   ],
+   "brand_label": "Rabobank",
+   "cdr_product_id": "7b954ca5-c93d-448f-82a3-d8f1efb5141a",
+   "checklist_status": "structured",
+   "content_hash": "995c1676a65b69da",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0035",
+    "bonus_rate": "0.041",
+    "total_rate": "0.0445",
+    "total_withheld_reason": null
+   },
+   "id": "rabobank/7b954ca5-c93d-448f-82a3-d8f1efb5141a",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "PremiumSaver (Business)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.rabobank.com.au/public/cds-au/v1/banking/products/7b954ca5-c93d-448f-82a3-d8f1efb5141a",
+   "terms_hash": "8973b147266a7620"
+  },
+  "7d432ded-374d-4c05-98c4-66da8f64aa8c": {
+   "bank_id": "rabobank",
+   "bank_name": "Rabobank",
+   "bank_page": "https://www.rabobank.com.au/smsf-savings",
+   "bank_terms_page": "https://www.rabobank.com.au/termsandconditions",
+   "base_rates": [
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "3000000",
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "3000000.01",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Rabobank",
+   "cdr_product_id": "7d432ded-374d-4c05-98c4-66da8f64aa8c",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "2c19f523310cf2ee",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0375",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "rabobank/7d432ded-374d-4c05-98c4-66da8f64aa8c",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [
+      {
+       "bank_wording": "The Introductory Variable Rate is available for new customers for 4 months from the day the account is opened, after which the rate will revert to the Standard Variable Rate. Introductory rate is variable and subject to change at any time. New customers are those who have not owned a High Interest Savings Account within the last 2 years.",
+       "cdr_type": "NEW_CUSTOMER",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P4M",
+     "flags": [],
+     "key": "b-c5a5116a",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0215",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "The Introductory Variable Rate is available for new customers for 4 months from the day the account is opened, after which the rate will revert to the Standard Variable Rate. Introductory rate is variable and subject to change at any time. New customers are those who have not owned a High Interest Savings Account within the last 2 years."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "High Interest Savings Account (SMSF)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.rabobank.com.au/public/cds-au/v1/banking/products/7d432ded-374d-4c05-98c4-66da8f64aa8c",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "87b11783-3b63-4f59-825e-7d0ecf58c763": {
+   "bank_id": "rabobank",
+   "bank_name": "Rabobank",
+   "bank_page": null,
+   "bank_terms_page": "https://www.rabobank.com.au/termsandconditions",
+   "base_rates": [
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0355",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.0355",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0.0355",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "3000000",
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.0355",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "3000000.01",
+     "rate": "0.0355",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Rabobank",
+   "cdr_product_id": "87b11783-3b63-4f59-825e-7d0ecf58c763",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "f0182c8256176d31",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0355",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "rabobank/87b11783-3b63-4f59-825e-7d0ecf58c763",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "PurposeSaver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.rabobank.com.au/public/cds-au/v1/banking/products/87b11783-3b63-4f59-825e-7d0ecf58c763",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "9ea0c26a-dcd4-42f9-9084-013676d8e6c3": {
+   "bank_id": "rabobank",
+   "bank_name": "Rabobank",
+   "bank_page": null,
+   "bank_terms_page": "https://www.rabobank.com.au/termsandconditions",
+   "base_rates": [
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "3000000",
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "3000000.01",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Rabobank",
+   "cdr_product_id": "9ea0c26a-dcd4-42f9-9084-013676d8e6c3",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "2478aab7bcb6e44b",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0295",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "rabobank/9ea0c26a-dcd4-42f9-9084-013676d8e6c3",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "PurposeSaver (SMSF)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.rabobank.com.au/public/cds-au/v1/banking/products/9ea0c26a-dcd4-42f9-9084-013676d8e6c3",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "a023c7eb-54cc-4919-9683-9d478d34ee3e": {
+   "bank_id": "rabobank",
+   "bank_name": "Rabobank",
+   "bank_page": "https://www.rabobank.com.au/banking/deposits/#call-deposits",
+   "bank_terms_page": "https://www.rabobank.com.au/ctd_tcs.html",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.04",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.04",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.04",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.04",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "For deposits of $500,000+ call 1800 025 484 to talk to a Client Services Representative for a firm quote.",
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.04",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Rabobank",
+   "cdr_product_id": "a023c7eb-54cc-4919-9683-9d478d34ee3e",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "43fca4f093ba73bc",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.04",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "rabobank/a023c7eb-54cc-4919-9683-9d478d34ee3e",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Call Deposit Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.rabobank.com.au/public/cds-au/v1/banking/products/a023c7eb-54cc-4919-9683-9d478d34ee3e",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "a11d6810-6fe5-4d71-8014-d93244f78f53": {
+   "bank_id": "rabobank",
+   "bank_name": "Rabobank",
+   "bank_page": "https://www.rabobank.com.au/banking/deposits#farm-management-deposits",
+   "bank_terms_page": "https://www.rabobank.com.au/ctd_tcs.html",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "1000",
+     "rate": "0.024",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.024",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "800000",
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.024",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Rabobank",
+   "cdr_product_id": "a11d6810-6fe5-4d71-8014-d93244f78f53",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "db11a99b390b4944",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.024",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "rabobank/a11d6810-6fe5-4d71-8014-d93244f78f53",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Rabobank Farm Management Deposit (Variable rate)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.rabobank.com.au/public/cds-au/v1/banking/products/a11d6810-6fe5-4d71-8014-d93244f78f53",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "aa67b2fa-b8fd-4849-9307-f8de38c8ef1a": {
+   "bank_id": "rabobank",
+   "bank_name": "Rabobank",
+   "bank_page": "https://www.rabobank.com.au/deposits/trust-accounts",
+   "bank_terms_page": "https://www.rabobank.com.au/termsandconditions",
+   "base_rates": [
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": "3000000",
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "3000000.01",
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Balance increased by $200 a month, excluding interest paid",
+       "cdr_type": "DEPOSIT_BALANCE_INCREASED",
+       "kind": "monthly",
+       "label": "Grow your balance by at least $200 in the month, not counting interest",
+       "source": "cdr",
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "unit": "AUD",
+       "value": "200"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-854ac20e",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.041",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "1000000",
+       "method": "PER_TIER",
+       "min": "250000.01",
+       "rate": "0.039",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "2000000",
+       "method": "PER_TIER",
+       "min": "1000000.01",
+       "rate": "0.0365",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "3000000",
+       "method": "PER_TIER",
+       "min": "2000000.01",
+       "rate": "0.0365",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "3000000.01",
+       "rate": "0.0365",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Balance increased by $200 a month, excluding interest paid",
+      "Bonus Variable Rate"
+     ]
+    }
+   ],
+   "brand_label": "Rabobank",
+   "cdr_product_id": "aa67b2fa-b8fd-4849-9307-f8de38c8ef1a",
+   "checklist_status": "structured",
+   "content_hash": "753fc66d424cfa3e",
+   "customer_type": "business",
+   "effective_from": "2026-05-09T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0035",
+    "bonus_rate": "0.041",
+    "total_rate": "0.0445",
+    "total_withheld_reason": null
+   },
+   "id": "rabobank/aa67b2fa-b8fd-4849-9307-f8de38c8ef1a",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "PremiumSaver (Trust)",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.rabobank.com.au/public/cds-au/v1/banking/products/aa67b2fa-b8fd-4849-9307-f8de38c8ef1a",
+   "terms_hash": "570ff797e87a7edd"
+  },
+  "c84e2ce6-f927-4783-aa0d-84073bc090f7": {
+   "bank_id": "rabobank",
+   "bank_name": "Rabobank",
+   "bank_page": "https://www.rabobank.com.au/high-interest-savings-account/",
+   "bank_terms_page": "https://www.rabobank.com.au/termsandconditions",
+   "base_rates": [
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.043",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.0355",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0.0355",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": "3000000",
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.0355",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Standard Variable Rate",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "3000000.01",
+     "rate": "0.0355",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Rabobank",
+   "cdr_product_id": "c84e2ce6-f927-4783-aa0d-84073bc090f7",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "a61fb5beef2a65f8",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.043",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "rabobank/c84e2ce6-f927-4783-aa0d-84073bc090f7",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [
+      {
+       "bank_wording": "The Introductory Variable Rate is available for new customers for 4 months from the day the account is opened, after which the rate will revert to the Standard Variable Rate. Introductory rate is variable and subject to change at any time. New customers are those who have not owned a High Interest Savings Account within the last 2 years.",
+       "cdr_type": "NEW_CUSTOMER",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P4M",
+     "flags": [],
+     "key": "b-c5a5116a",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.021",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "The Introductory Variable Rate is available for new customers for 4 months from the day the account is opened, after which the rate will revert to the Standard Variable Rate. Introductory rate is variable and subject to change at any time. New customers are those who have not owned a High Interest Savings Account within the last 2 years."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "High Interest Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.rabobank.com.au/public/cds-au/v1/banking/products/c84e2ce6-f927-4783-aa0d-84073bc090f7",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "f5079e11-c89f-43bf-bd15-91df6602699d": {
+   "bank_id": "rabobank",
+   "bank_name": "Rabobank",
+   "bank_page": "https://www.rabobank.com.au/premiumsaver/",
+   "bank_terms_page": "https://www.rabobank.com.au/termsandconditions",
+   "base_rates": [
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.009",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.009",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0.009",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": "3000000",
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.009",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Minimum Variable Rate",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "3000000.01",
+     "rate": "0.009",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Balance increased by $200 a month, excluding interest paid",
+       "cdr_type": "DEPOSIT_BALANCE_INCREASED",
+       "kind": "monthly",
+       "label": "Grow your balance by at least $200 in the month, not counting interest",
+       "source": "cdr",
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "unit": "AUD",
+       "value": "200"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-854ac20e",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.05",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "1000000",
+       "method": "PER_TIER",
+       "min": "250000.01",
+       "rate": "0.0335",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "2000000",
+       "method": "PER_TIER",
+       "min": "1000000.01",
+       "rate": "0.0335",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "3000000",
+       "method": "PER_TIER",
+       "min": "2000000.01",
+       "rate": "0.0335",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "3000000.01",
+       "rate": "0.0335",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Balance increased by $200 a month, excluding interest paid",
+      "Bonus Variable Rate"
+     ]
+    }
+   ],
+   "brand_label": "Rabobank",
+   "cdr_product_id": "f5079e11-c89f-43bf-bd15-91df6602699d",
+   "checklist_status": "structured",
+   "content_hash": "bac063a4662ade45",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.009",
+    "bonus_rate": "0.05",
+    "total_rate": "0.059",
+    "total_withheld_reason": null
+   },
+   "id": "rabobank/f5079e11-c89f-43bf-bd15-91df6602699d",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "PremiumSaver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.rabobank.com.au/public/cds-au/v1/banking/products/f5079e11-c89f-43bf-bd15-91df6602699d",
+   "terms_hash": "570ff797e87a7edd"
+  }
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "bank_name": "UniBank",
+ "normaliser_version": 1,
+ "products": {
+  "4380bf0d-5531-4497-b1ea-3e5344c6a3f5": {
+   "bank_id": "unibank",
+   "bank_name": "UniBank",
+   "bank_page": "https://www.unibank.com.au/banking/pension-advantage",
+   "bank_terms_page": "https://www.unibank.com.au/content/dam/documents/collateral/conditions-of-use.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "UniBank",
+   "cdr_product_id": "4380bf0d-5531-4497-b1ea-3e5344c6a3f5",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "1fdd7410e82b5444",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.035",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "unibank/4380bf0d-5531-4497-b1ea-3e5344c6a3f5",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Pension Advantage account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ob.tmbl.com.au/unibank/cds-au/v1/banking/products/4380bf0d-5531-4497-b1ea-3e5344c6a3f5",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "7309a297-db38-4ffe-833e-2cc07032988d": {
+   "bank_id": "unibank",
+   "bank_name": "UniBank",
+   "bank_page": "https://www.unibank.com.au/banking/essential-saver",
+   "bank_terms_page": "https://www.unibank.com.au/content/dam/documents/collateral/conditions-of-use.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "500000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "500000.01",
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "5000000",
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000000.01",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "UniBank",
+   "cdr_product_id": "7309a297-db38-4ffe-833e-2cc07032988d",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "cc3589425f69b8bc",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.055",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "unibank/7309a297-db38-4ffe-833e-2cc07032988d",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Essential Saver account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ob.tmbl.com.au/unibank/cds-au/v1/banking/products/7309a297-db38-4ffe-833e-2cc07032988d",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "766e55b7-3942-4df2-a472-f882552543be": {
+   "bank_id": "unibank",
+   "bank_name": "UniBank",
+   "bank_page": "https://www.unibank.com.au/banking/edvest-cash-management-account",
+   "bank_terms_page": "https://www.unibank.com.au/content/dam/documents/collateral/conditions-of-use.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "UniBank",
+   "cdr_product_id": "766e55b7-3942-4df2-a472-f882552543be",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "4b32b54d6251a88a",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.015",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "unibank/766e55b7-3942-4df2-a472-f882552543be",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Edvest Cash Management account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ob.tmbl.com.au/unibank/cds-au/v1/banking/products/766e55b7-3942-4df2-a472-f882552543be",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "8ec0c776-eec2-4dea-8fa3-64602cf50fa3": {
+   "bank_id": "unibank",
+   "bank_name": "UniBank",
+   "bank_page": "https://www.unibank.com.au/banking/starter-saver",
+   "bank_terms_page": "https://www.unibank.com.au/content/dam/documents/collateral/conditions-of-use.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "The product pays members a higher rate of interest on balances up to $20,000.00, with a stepped down rate for balances $20,000.01 and over. Members have funds available at call, with flexibility to access their funds without forfeiting interest within a calendar month.",
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0575",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The product pays members a higher rate of interest on balances up to $20,000.00, with a stepped down rate for balances $20,000.01 and over. Members have funds available at call, with flexibility to access their funds without forfeiting interest within a calendar month.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.0475",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "UniBank",
+   "cdr_product_id": "8ec0c776-eec2-4dea-8fa3-64602cf50fa3",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "340d7d8ecf6867dc",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0575",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "unibank/8ec0c776-eec2-4dea-8fa3-64602cf50fa3",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 29,
+   "min_age": null,
+   "name": "Starter Saver account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ob.tmbl.com.au/unibank/cds-au/v1/banking/products/8ec0c776-eec2-4dea-8fa3-64602cf50fa3",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "c2901370-6c0c-11f0-85f0-325096b39f47": {
+   "bank_id": "unibank",
+   "bank_name": "UniBank",
+   "bank_page": "https://www.unibank.com.au/banking/momentum-saver",
+   "bank_terms_page": "https://www.unibank.com.au/content/dam/documents/collateral/conditions-of-use.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "500000.01",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "1000000.01",
+     "method": "PER_TIER",
+     "min": "500000.02",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "1000000.02",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "The Momentum Saver account rewards savers with an ongoing bonus interest rate when you deposit a minimum of $100 and make no withdrawals during the month.",
+    "Bonus interest earned for each month you deposit a minimum of $100, make no withdrawals during the month and the account has a credit balance at all times during that month."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $100 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "100"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-90f8c299",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.055",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "500000.01",
+       "method": "PER_TIER",
+       "min": "250000.01",
+       "rate": "0.054",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "1000000.01",
+       "method": "PER_TIER",
+       "min": "500000.02",
+       "rate": "0.054",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "1000000.02",
+       "rate": "0.0515",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus interest earned for each month you deposit a miniumum of $100, make no withdrawals during the month and the account has a credit balance at all times during the month."
+     ]
+    }
+   ],
+   "brand_label": "UniBank",
+   "cdr_product_id": "c2901370-6c0c-11f0-85f0-325096b39f47",
+   "checklist_status": "structured",
+   "content_hash": "9fce16c0a7837a22",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.055",
+    "total_rate": "0.056",
+    "total_withheld_reason": null
+   },
+   "id": "unibank/c2901370-6c0c-11f0-85f0-325096b39f47",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "MOMENTUM SAVER",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ob.tmbl.com.au/unibank/cds-au/v1/banking/products/c2901370-6c0c-11f0-85f0-325096b39f47",
+   "terms_hash": "06cf0cf22d7726bf"
+  }
+ }
+}

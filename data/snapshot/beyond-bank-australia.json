@@ -1,0 +1,586 @@
+{
+ "bank_name": "Beyond Bank Australia",
+ "normaliser_version": 1,
+ "products": {
+  "10": {
+   "bank_id": "beyond-bank-australia",
+   "bank_name": "Beyond Bank Australia",
+   "bank_page": "https://www.beyondbank.com.au/community-sector/banking/community-account/",
+   "bank_terms_page": "https://www.beyondbank.com.au/community-sector/banking/community-account/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is paid monthly",
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is paid monthly",
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0085",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is paid monthly",
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0135",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is paid monthly",
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0135",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is paid monthly",
+     "max": "199999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.016",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is paid monthly",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "200000",
+     "rate": "0.016",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Beyond Bank Australia",
+   "cdr_product_id": "10",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "65f1ec076d33d536",
+   "customer_type": "business",
+   "effective_from": "2006-07-11T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "beyond-bank-australia/10",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Community Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.api.beyondbank.com.au/cds-au/v1/banking/products/10",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "2": {
+   "bank_id": "beyond-bank-australia",
+   "bank_name": "Beyond Bank Australia",
+   "bank_page": "https://www.beyondbank.com.au/bank-and-save/accounts/retirement-account/",
+   "bank_terms_page": "https://www.beyondbank.com.au/bank-and-save/accounts/retirement-account/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily on portions of the balance within each tier. Interest is paid on the last day of each month.",
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.018",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily on portions of the balance within each tier. Interest is paid on the last day of each month.",
+     "max": "48599.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily on portions of the balance within each tier. Interest is paid on the last day of each month.",
+     "max": "199999.99",
+     "method": "PER_TIER",
+     "min": "48600",
+     "rate": "0.0245",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily on portions of the balance within each tier. Interest is paid on the last day of each month.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "200000",
+     "rate": "0.0245",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Beyond Bank Australia",
+   "cdr_product_id": "2",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "0252048339e15723",
+   "customer_type": "personal",
+   "effective_from": "2001-07-16T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.018",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "beyond-bank-australia/2",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Retirement Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.api.beyondbank.com.au/cds-au/v1/banking/products/2",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "3": {
+   "bank_id": "beyond-bank-australia",
+   "bank_name": "Beyond Bank Australia",
+   "bank_page": "https://www.beyondbank.com.au/bank-and-save/accounts/savings-accounts/monesaver-internet-savings-account/",
+   "bank_terms_page": "https://www.beyondbank.com.au/bank-and-save/accounts/savings-accounts/monesaver-internet-savings-account/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily on the whole balance and paid on the last day of each month.",
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.026",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily on the whole balance and paid on the last day of each month.",
+     "max": "199999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.029",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily on the whole balance and paid on the last day of each month.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "200000",
+     "rate": "0.0315",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Beyond Bank Australia",
+   "cdr_product_id": "3",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "f58e46a104d27fc1",
+   "customer_type": "personal",
+   "effective_from": "2001-10-26T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.026",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "beyond-bank-australia/3",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "monEsaver Internet Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.api.beyondbank.com.au/cds-au/v1/banking/products/3",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "32": {
+   "bank_id": "beyond-bank-australia",
+   "bank_name": "Beyond Bank Australia",
+   "bank_page": "https://www.beyondbank.com.au/bank-and-save/accounts/savings-accounts/purple-bonus-saver-account/",
+   "bank_terms_page": "https://www.beyondbank.com.au/bank-and-save/accounts/savings-accounts/purple-bonus-saver-account/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is paid monthly. If bonus conditions are not met, the rate of interest will be the base rate.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Deposit at least $50 into the account each month.",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $50 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "50"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "WITHDRAWAL_RULE_ONLY_IN_TEXT"
+     ],
+     "key": "b-071c1213",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "50"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "200000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0514",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "BONUS TIERS",
+      "You will become eligible for bonus interest if you: a) deposit at least $50 during the month; and b) do not make a withdrawal during the same month. Interest is paid monthly."
+     ]
+    }
+   ],
+   "brand_label": "Beyond Bank Australia",
+   "cdr_product_id": "32",
+   "checklist_status": "needs_override",
+   "content_hash": "2819e591f214e35b",
+   "customer_type": "personal",
+   "effective_from": "2016-01-07T13:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": "0.0514",
+    "total_rate": "0.0515",
+    "total_withheld_reason": null
+   },
+   "id": "beyond-bank-australia/32",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Purple Bonus Saver",
+   "other_rates": [],
+   "review_flags": [
+    "WITHDRAWAL_RULE_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://public.cdr.api.beyondbank.com.au/cds-au/v1/banking/products/32",
+   "terms_hash": "4e685785d998b1ac"
+  },
+  "4": {
+   "bank_id": "beyond-bank-australia",
+   "bank_name": "Beyond Bank Australia",
+   "bank_page": "https://www.beyondbank.com.au/bank-and-save/accounts/community-reward-account/",
+   "bank_terms_page": "https://www.beyondbank.com.au/bank-and-save/accounts/community-reward-account/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily and paid on the last day of each month.",
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.042",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily and paid on the last day of each month.",
+     "max": "199999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily and paid on the last day of each month.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "200000",
+     "rate": "0.046",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Beyond Bank Australia",
+   "cdr_product_id": "4",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "9081c2b6e8d4a627",
+   "customer_type": "personal",
+   "effective_from": "2011-03-31T13:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.042",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "beyond-bank-australia/4",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Community Reward Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.api.beyondbank.com.au/cds-au/v1/banking/products/4",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "5": {
+   "bank_id": "beyond-bank-australia",
+   "bank_name": "Beyond Bank Australia",
+   "bank_page": "https://www.beyondbank.com.au/bank-and-save/accounts/youth-accounts/bu-savings-account/",
+   "bank_terms_page": "https://www.beyondbank.com.au/bank-and-save/accounts/youth-accounts/bu-savings-account/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is paid quarterly on 31 March, 30 June, 30 September and 31 December",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0355",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Beyond Bank Australia",
+   "cdr_product_id": "5",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "e5a64cc4b1e0e58c",
+   "customer_type": "personal",
+   "effective_from": "2004-04-04T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0355",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "beyond-bank-australia/5",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 17,
+   "min_age": null,
+   "name": "BU Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.api.beyondbank.com.au/cds-au/v1/banking/products/5",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "6": {
+   "bank_id": "beyond-bank-australia",
+   "bank_name": "Beyond Bank Australia",
+   "bank_page": "https://www.beyondbank.com.au/about-us/corporate-governance/disclosures/disclosure-documents/",
+   "bank_terms_page": "https://www.beyondbank.com.au/about-us/corporate-governance/disclosures/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest paid six monthly on 31 May and 30 November on deposit balances.",
+     "max": "1999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest paid six monthly on 31 May and 30 November on deposit balances.",
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest paid six monthly on 31 May and 30 November on deposit balances.",
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest paid six monthly on 31 May and 30 November on deposit balances.",
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest paid six monthly on 31 May and 30 November on deposit balances.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Beyond Bank Australia",
+   "cdr_product_id": "6",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "271f368ac6622981",
+   "customer_type": "personal",
+   "effective_from": "2001-07-16T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "beyond-bank-australia/6",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Access Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.api.beyondbank.com.au/cds-au/v1/banking/products/6",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "8": {
+   "bank_id": "beyond-bank-australia",
+   "bank_name": "Beyond Bank Australia",
+   "bank_page": "https://www.beyondbank.com.au/business/banking/business-transaction-account/",
+   "bank_terms_page": "https://www.beyondbank.com.au/business/banking/business-transaction-account/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily and paid on the last day of each month.",
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily and paid on the last day of each month.",
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily and paid on the last day of each month.",
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily and paid on the last day of each month.",
+     "max": "249999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily and paid on the last day of each month.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Beyond Bank Australia",
+   "cdr_product_id": "8",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "ae92a4997f134519",
+   "customer_type": "business",
+   "effective_from": "2004-04-04T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "beyond-bank-australia/8",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Transaction Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.api.beyondbank.com.au/cds-au/v1/banking/products/8",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "82": {
+   "bank_id": "beyond-bank-australia",
+   "bank_name": "Beyond Bank Australia",
+   "bank_page": "https://www.beyondbank.com.au/business/lending/bank-guarantee/",
+   "bank_terms_page": "https://www.beyondbank.com.au/business/lending/bank-guarantee/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily and paid on the last day of each month into your linked Business Transaction Account which must be held under the same membership.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0445",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Beyond Bank Australia",
+   "cdr_product_id": "82",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "fbf5411cffd56cc7",
+   "customer_type": "business",
+   "effective_from": "2005-07-19T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0445",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "beyond-bank-australia/82",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bank Guarantee Facility Acct",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.api.beyondbank.com.au/cds-au/v1/banking/products/82",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

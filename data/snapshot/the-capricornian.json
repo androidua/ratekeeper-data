@@ -1,0 +1,288 @@
+{
+ "bank_name": "The Capricornian",
+ "normaliser_version": 1,
+ "products": {
+  "33563233-c746-4110-b19e-2dbe984248fd": {
+   "bank_id": "the-capricornian",
+   "bank_name": "The Capricornian",
+   "bank_page": "https://www.capricornian.com.au/banking/i-saver-banking-account/",
+   "bank_terms_page": "https://www.capricornian.com.au/conditions-of-use/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.006",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "THE CAPRICORNIAN",
+   "cdr_product_id": "33563233-c746-4110-b19e-2dbe984248fd",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "48a57e5ebe6986f5",
+   "customer_type": "personal",
+   "effective_from": "2024-10-31T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "the-capricornian/33563233-c746-4110-b19e-2dbe984248fd",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "iSaver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.onlinebanking.capricornian.com.au/cds-au/v1/banking/products/33563233-c746-4110-b19e-2dbe984248fd",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "56e90b70-9407-4dfe-ada8-d3396fa01c2a": {
+   "bank_id": "the-capricornian",
+   "bank_name": "The Capricornian",
+   "bank_page": "https://www.capricornian.com.au/banking/e-saver-banking-account/",
+   "bank_terms_page": "https://www.capricornian.com.au/conditions-of-use/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "THE CAPRICORNIAN",
+   "cdr_product_id": "56e90b70-9407-4dfe-ada8-d3396fa01c2a",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "349438d445b062c3",
+   "customer_type": "personal",
+   "effective_from": "2024-10-31T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "the-capricornian/56e90b70-9407-4dfe-ada8-d3396fa01c2a",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Everyday Saver Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.onlinebanking.capricornian.com.au/cds-au/v1/banking/products/56e90b70-9407-4dfe-ada8-d3396fa01c2a",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "57f2a9d4-5498-490f-82ea-61dff8720cS3": {
+   "bank_id": "the-capricornian",
+   "bank_name": "The Capricornian",
+   "bank_page": "https://www.capricornian.com.au/banking/bonus-saver-account/",
+   "bank_terms_page": "https://www.capricornian.com.au/about-us/product-rate-fee-disclosures/",
+   "base_rates": [
+    {
+     "bank_wording": "Base interest rate for the Bonus Saver account that is applied to the entirety of the balance of the account regardless of whether or not the Bonus Criteria was met.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-2f923dea",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "100"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "100",
+       "rate": "0.049",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Atleast $100 has to be deposited throughout the month, No Debits/Withdrawals at all on the account during the month, Account to stay open throughout the entire duration of the calendar month.",
+      "0.10% interest is applied to the entirety of the balance regardless of whether or not the bonus criteria is met.",
+      "Bonus Interest is only paid up to $250,000 of the balance of the account."
+     ]
+    }
+   ],
+   "brand_label": "THE CAPRICORNIAN",
+   "cdr_product_id": "57f2a9d4-5498-490f-82ea-61dff8720cS3",
+   "checklist_status": "needs_override",
+   "content_hash": "bbeb6ab2f48b9063",
+   "customer_type": "personal",
+   "effective_from": "2026-06-01T00:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.049",
+    "total_rate": "0.05",
+    "total_withheld_reason": null
+   },
+   "id": "the-capricornian/57f2a9d4-5498-490f-82ea-61dff8720cS3",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bonus Saver Account",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://public.cdr.onlinebanking.capricornian.com.au/cds-au/v1/banking/products/57f2a9d4-5498-490f-82ea-61dff8720cS3",
+   "terms_hash": "e14233101ce70c7d"
+  },
+  "8921bfda-33cd-4dbc-867d-54405ca11e1f": {
+   "bank_id": "the-capricornian",
+   "bank_name": "The Capricornian",
+   "bank_page": "https://www.capricornian.com.au/banking/pensioner-banking-account/",
+   "bank_terms_page": "https://www.capricornian.com.au/documents/conditions-of-use/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "PER_TIER",
+     "min": "1",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.0045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.006",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "THE CAPRICORNIAN",
+   "cdr_product_id": "8921bfda-33cd-4dbc-867d-54405ca11e1f",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "24b60c38daf5750e",
+   "customer_type": "personal",
+   "effective_from": "2023-07-10T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "the-capricornian/8921bfda-33cd-4dbc-867d-54405ca11e1f",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Pension Access Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.onlinebanking.capricornian.com.au/cds-au/v1/banking/products/8921bfda-33cd-4dbc-867d-54405ca11e1f",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "b8cd6f23-27b7-4840-ab9d-2f8bfeda0b4f": {
+   "bank_id": "the-capricornian",
+   "bank_name": "The Capricornian",
+   "bank_page": "https://www.capricornian.com.au/banking/student-youth-banking-account/",
+   "bank_terms_page": "https://www.capricornian.com.au/documents/conditions-of-use/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0.01",
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0175",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "THE CAPRICORNIAN",
+   "cdr_product_id": "b8cd6f23-27b7-4840-ab9d-2f8bfeda0b4f",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "740040436bfbf1d3",
+   "customer_type": "personal",
+   "effective_from": "2023-07-10T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0225",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "the-capricornian/b8cd6f23-27b7-4840-ab9d-2f8bfeda0b4f",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 16,
+   "min_age": null,
+   "name": "Youth Access Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.onlinebanking.capricornian.com.au/cds-au/v1/banking/products/b8cd6f23-27b7-4840-ab9d-2f8bfeda0b4f",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

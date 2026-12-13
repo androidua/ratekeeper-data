@@ -1,0 +1,517 @@
+{
+ "bank_name": "Qudos Bank",
+ "normaliser_version": 1,
+ "products": {
+  "0163af4a-b66d-4b8f-9742-5c6a8a844f55": {
+   "bank_id": "qudos-bank",
+   "bank_name": "Qudos Bank",
+   "bank_page": "https://www.qudosbank.com.au/products/savings-accounts/qsaver",
+   "bank_terms_page": "https://www.qudosbank.com.au/support/legal/new-to-bank-terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0485",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "1999999.99",
+     "method": "PER_TIER",
+     "min": "500000",
+     "rate": "0.0495",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "2000000",
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Qudos Bank",
+   "cdr_product_id": "0163af4a-b66d-4b8f-9742-5c6a8a844f55",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "cc261879527ac80c",
+   "customer_type": "personal",
+   "effective_from": "2005-08-22T14:30:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0485",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "qudos-bank/0163af4a-b66d-4b8f-9742-5c6a8a844f55",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Qsaver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.qudosbank.com.au/cds-au/v1/banking/products/0163af4a-b66d-4b8f-9742-5c6a8a844f55",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "3f147739-6090-4a17-9690-05284e62a820": {
+   "bank_id": "qudos-bank",
+   "bank_name": "Qudos Bank",
+   "bank_page": "https://www.qudosbank.com.au/products/savings-accounts/bonus-saver",
+   "bank_terms_page": "https://www.qudosbank.com.au/support/legal/new-to-bank-terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": "Earn a base rate on all balances, plus if you deposit at least $100 and make no withdrawals in a calendar month you'll receive the bonus rate on your savings.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Bonus interest when you make no withdrawals in a calendar month.",
+       "cdr_type": "MAX_WITHDRAWAL_AMOUNT",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": "Bonus interest when you deposit at least $100 in a calendar month.",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $100 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "100"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-90f8c299",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "100000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.055",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "1999999.99",
+       "method": "PER_TIER",
+       "min": "100000.01",
+       "rate": "0.0515",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "2000000",
+       "rate": "0.0315",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Deposit at least $100 and make no withdrawals in a calendar month to receive the bonus rate on your savings."
+     ]
+    }
+   ],
+   "brand_label": "Qudos Bank",
+   "cdr_product_id": "3f147739-6090-4a17-9690-05284e62a820",
+   "checklist_status": "structured",
+   "content_hash": "cdbaa7c06f584f9d",
+   "customer_type": "personal",
+   "effective_from": "2009-09-22T14:30:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.055",
+    "total_rate": "0.056",
+    "total_withheld_reason": null
+   },
+   "id": "qudos-bank/3f147739-6090-4a17-9690-05284e62a820",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bonus Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.qudosbank.com.au/cds-au/v1/banking/products/3f147739-6090-4a17-9690-05284e62a820",
+   "terms_hash": "46fa3280f72315f6"
+  },
+  "9fd443e8-0e52-466c-af81-3cdbe2c6030a": {
+   "bank_id": "qudos-bank",
+   "bank_name": "Qudos Bank",
+   "bank_page": "https://www.qudosbank.com.au/products/savings-accounts/general-savings-account",
+   "bank_terms_page": "https://www.qudosbank.com.au/support/legal/new-to-bank-terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Qudos Bank",
+   "cdr_product_id": "9fd443e8-0e52-466c-af81-3cdbe2c6030a",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "3174fa38a5f04e1e",
+   "customer_type": "personal",
+   "effective_from": "2001-07-02T14:30:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "qudos-bank/9fd443e8-0e52-466c-af81-3cdbe2c6030a",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "General Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.qudosbank.com.au/cds-au/v1/banking/products/9fd443e8-0e52-466c-af81-3cdbe2c6030a",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "a2261eee-2403-47b8-ad65-09f6f81d03a0": {
+   "bank_id": "qudos-bank",
+   "bank_name": "Qudos Bank",
+   "bank_page": "https://www.qudosbank.com.au/products/super-investing/diy-super-saver",
+   "bank_terms_page": "https://www.qudosbank.com.au/support/legal/new-to-bank-terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Earn a bonus rate when your balance is $10,000 or more and you make no withdrawals in a month."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Earn this bonus rate by depositing at least $100 and making no withdrawals in a calendar month",
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "DEPOSIT_RULE_ONLY_IN_TEXT"
+     ],
+     "key": "b-19dcef5f",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "100"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "9999.99",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "10000",
+       "rate": "0.0485",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus Rate applied if no withdrawals are made during the month."
+     ]
+    }
+   ],
+   "brand_label": "Qudos Bank",
+   "cdr_product_id": "a2261eee-2403-47b8-ad65-09f6f81d03a0",
+   "checklist_status": "needs_override",
+   "content_hash": "2b918a318cbc846b",
+   "customer_type": "business",
+   "effective_from": "2011-08-15T14:30:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0035",
+    "bonus_rate": "0.0485",
+    "total_rate": "0.052",
+    "total_withheld_reason": null
+   },
+   "id": "qudos-bank/a2261eee-2403-47b8-ad65-09f6f81d03a0",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "DIY Super",
+   "other_rates": [],
+   "review_flags": [
+    "DEPOSIT_RULE_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://public.cdr.qudosbank.com.au/cds-au/v1/banking/products/a2261eee-2403-47b8-ad65-09f6f81d03a0",
+   "terms_hash": "50c718987bef172a"
+  },
+  "d1b7df1e-f639-4fbd-872b-6d76ce0b39a9": {
+   "bank_id": "qudos-bank",
+   "bank_name": "Qudos Bank",
+   "bank_page": "https://www.qudosbank.com.au/products/savings-accounts/qantas-points-saver",
+   "bank_terms_page": "https://www.qudosbank.com.au/support/legal/new-to-bank-terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.047",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Qudos Bank",
+   "cdr_product_id": "d1b7df1e-f639-4fbd-872b-6d76ce0b39a9",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "dd184632fcdc0756",
+   "customer_type": "personal",
+   "effective_from": "2013-01-21T13:30:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.047",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "qudos-bank/d1b7df1e-f639-4fbd-872b-6d76ce0b39a9",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Qantas Points Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.qudosbank.com.au/cds-au/v1/banking/products/d1b7df1e-f639-4fbd-872b-6d76ce0b39a9",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "d702289f-02a7-4d4a-a781-5bab566c0721": {
+   "bank_id": "qudos-bank",
+   "bank_name": "Qudos Bank",
+   "bank_page": "https://www.qudosbank.com.au/products/savings-accounts/cash-management-account",
+   "bank_terms_page": "https://www.qudosbank.com.au/support/legal/new-to-bank-terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.04",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Qudos Bank",
+   "cdr_product_id": "d702289f-02a7-4d4a-a781-5bab566c0721",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "474caf43bc028ada",
+   "customer_type": "personal",
+   "effective_from": "2013-11-04T13:30:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.04",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "qudos-bank/d702289f-02a7-4d4a-a781-5bab566c0721",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Cash Management Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.qudosbank.com.au/cds-au/v1/banking/products/d702289f-02a7-4d4a-a781-5bab566c0721",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "e161e7d5-cb52-4481-b4b8-9b31724bfd4c": {
+   "bank_id": "qudos-bank",
+   "bank_name": "Qudos Bank",
+   "bank_page": "https://www.qudosbank.com.au/products/super-investing/retirement-savings-account",
+   "bank_terms_page": "https://cdn.intelligencebank.com/au/share/w8gXkZ/3BWOK/a1lAw/original/Qudos0079_06_RSA-PDS_24_FA",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.047",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "0.01",
+     "rate": "0.0405",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "0.01",
+     "rate": "0.034425",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.047",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.03995",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.047",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": null,
+     "min": "250000",
+     "rate": "0.03995",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "999999.99",
+     "method": "PER_TIER",
+     "min": "500000",
+     "rate": "0.0495",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "999999.99",
+     "method": "PER_TIER",
+     "min": "500000",
+     "rate": "0.042075",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "1000000",
+     "rate": "0.0495",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "1000000",
+     "rate": "0.042075",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Qudos Bank",
+   "cdr_product_id": "e161e7d5-cb52-4481-b4b8-9b31724bfd4c",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "03c8b485df60452d",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.047",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "qudos-bank/e161e7d5-cb52-4481-b4b8-9b31724bfd4c",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Retirement Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.qudosbank.com.au/cds-au/v1/banking/products/e161e7d5-cb52-4481-b4b8-9b31724bfd4c",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

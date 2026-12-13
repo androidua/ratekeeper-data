@@ -1,0 +1,369 @@
+{
+ "bank_name": "Credit Union SA",
+ "normaliser_version": 1,
+ "products": {
+  "CREDITUNIONSA_SAV_109": {
+   "bank_id": "credit-union-sa",
+   "bank_name": "Credit Union SA",
+   "bank_page": "https://www.creditunionsa.com.au/accounts/savings-accounts-and-term-deposits/bonus-savings/",
+   "bank_terms_page": "https://www.creditunionsa.com.au/globalassets/pdfs/brc_1095.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Earn a great bonus rate each month if you make a deposit of any amount and no withdrawals with our Bonus Savings Account. It doesn’t matter if you deposit $1 or $1,000 each month, either way you can earn bonus interest. Best of all, there’s no maximum or minimum balance requirements, so you can have as much or as little as you like sitting in your account."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-ac683fa1",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "1"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0399",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus interest applies each month you make a deposit (of any amount) and no withdrawals."
+     ]
+    }
+   ],
+   "brand_label": "Credit Union SA",
+   "cdr_product_id": "CREDITUNIONSA_SAV_109",
+   "checklist_status": "needs_override",
+   "content_hash": "ef0e13fe0af5967b",
+   "customer_type": "personal",
+   "effective_from": "2015-06-01T00:00:00.000+10:00",
+   "effective_to": "2099-06-01T00:00:00.000+10:00",
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": "0.0399",
+    "total_rate": "0.04",
+    "total_withheld_reason": null
+   },
+   "id": "credit-union-sa/CREDITUNIONSA_SAV_109",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bonus Savings Account",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://openbanking.api.creditunionsa.com.au/cds-au/v1/banking/products/CREDITUNIONSA_SAV_109",
+   "terms_hash": "ddeeec1ff0b5830d"
+  },
+  "CREDITUNIONSA_SAV_112": {
+   "bank_id": "credit-union-sa",
+   "bank_name": "Credit Union SA",
+   "bank_page": "https://www.creditunionsa.com.au/accounts/transaction-accounts/55-account/",
+   "bank_terms_page": "https://www.creditunionsa.com.au/globalassets/pdfs/brc_1095.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": "0",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": "50000",
+     "rate": "0.022",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": "250000",
+     "rate": "0.0255",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Credit Union SA",
+   "cdr_product_id": "CREDITUNIONSA_SAV_112",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "2d4baba904133998",
+   "customer_type": "personal",
+   "effective_from": "2015-06-01T00:00:00.000+10:00",
+   "effective_to": "2099-06-01T00:00:00.000+10:00",
+   "headline": {
+    "base_rate": "0.0125",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "credit-union-sa/CREDITUNIONSA_SAV_112",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 55,
+   "name": "55+ Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.creditunionsa.com.au/cds-au/v1/banking/products/CREDITUNIONSA_SAV_112",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "CREDITUNIONSA_SAV_113": {
+   "bank_id": "credit-union-sa",
+   "bank_name": "Credit Union SA",
+   "bank_page": "https://www.creditunionsa.com.au/community/education-community-banking-benefits/education-savings/educator-plus-account",
+   "bank_terms_page": "https://www.creditunionsa.com.au/globalassets/pdfs/brc_1095.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Credit Union SA",
+   "cdr_product_id": "CREDITUNIONSA_SAV_113",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "e34c91580a4e312c",
+   "customer_type": "personal",
+   "effective_from": "2024-04-29T00:00:00.000+10:00",
+   "effective_to": "2099-06-01T00:00:00.000+10:00",
+   "headline": {
+    "base_rate": "0.02",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "credit-union-sa/CREDITUNIONSA_SAV_113",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Educator+ Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.creditunionsa.com.au/cds-au/v1/banking/products/CREDITUNIONSA_SAV_113",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "CREDITUNIONSA_SAV_124": {
+   "bank_id": "credit-union-sa",
+   "bank_name": "Credit Union SA",
+   "bank_page": "https://www.creditunionsa.com.au/accounts/transaction-accounts/port-plus-account",
+   "bank_terms_page": "https://www.creditunionsa.com.au/globalassets/pdfs/brc_1095.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Credit Union SA",
+   "cdr_product_id": "CREDITUNIONSA_SAV_124",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "ff428397b3fa24e8",
+   "customer_type": "personal",
+   "effective_from": "2026-06-17T00:00:00.000+10:00",
+   "effective_to": "2099-06-01T00:00:00.000+10:00",
+   "headline": {
+    "base_rate": "0.02",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "credit-union-sa/CREDITUNIONSA_SAV_124",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Port+ Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.creditunionsa.com.au/cds-au/v1/banking/products/CREDITUNIONSA_SAV_124",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "CREDITUNIONSA_SAV_134": {
+   "bank_id": "credit-union-sa",
+   "bank_name": "Credit Union SA",
+   "bank_page": "https://www.creditunionsa.com.au/accounts/savings-accounts-and-term-deposits/childrens-savings-account/",
+   "bank_terms_page": "https://www.creditunionsa.com.au/globalassets/pdfs/brc_1095.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Our Children’s savings account is for anyone under the age of 18 wanting an account to save or spend. The account rewards good savings behaviours and pays bonus interest if no withdrawals are made and if a deposit is made each month.The account pays interest on up to $50,000 and any amount above this will not earn interest."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT",
+      "DIFFERS_BY_AGE"
+     ],
+     "key": "b-d01597e2",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.048",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus interest applies each month you make a deposit (of any amount) and no withdrawals. The portion of any balance above $50,000 will not receive bonus interest."
+     ]
+    }
+   ],
+   "brand_label": "Credit Union SA",
+   "cdr_product_id": "CREDITUNIONSA_SAV_134",
+   "checklist_status": "needs_override",
+   "content_hash": "67c80073397a931d",
+   "customer_type": "personal",
+   "effective_from": "2015-06-01T00:00:00.000+10:00",
+   "effective_to": "2099-06-01T00:00:00.000+10:00",
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.048",
+    "total_rate": "0.0485",
+    "total_withheld_reason": null
+   },
+   "id": "credit-union-sa/CREDITUNIONSA_SAV_134",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 17,
+   "min_age": null,
+   "name": "Children's Savings Account",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT",
+    "DIFFERS_BY_AGE"
+   ],
+   "source_url": "https://openbanking.api.creditunionsa.com.au/cds-au/v1/banking/products/CREDITUNIONSA_SAV_134",
+   "terms_hash": "96d9b1ecf6056310"
+  },
+  "CREDITUNIONSA_SAV_142": {
+   "bank_id": "credit-union-sa",
+   "bank_name": "Credit Union SA",
+   "bank_page": "https://www.creditunionsa.com.au/accounts/savings-accounts-and-term-deposits/netsave/",
+   "bank_terms_page": "https://www.creditunionsa.com.au/globalassets/pdfs/brc_1095.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Credit Union SA",
+   "cdr_product_id": "CREDITUNIONSA_SAV_142",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "ca6c97b55af73e84",
+   "customer_type": "personal",
+   "effective_from": "2015-06-01T00:00:00.000+10:00",
+   "effective_to": "2099-06-01T00:00:00.000+10:00",
+   "headline": {
+    "base_rate": "0.0125",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "credit-union-sa/CREDITUNIONSA_SAV_142",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [],
+     "duration": "P4M",
+     "flags": [],
+     "key": "b-f4818002",
+     "kind": "introductory",
+     "offer_effective_to": "2099-06-01T00:00:00.000+10:00",
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.044",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Netsave Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://openbanking.api.creditunionsa.com.au/cds-au/v1/banking/products/CREDITUNIONSA_SAV_142",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

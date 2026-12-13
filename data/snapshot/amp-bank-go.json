@@ -1,0 +1,128 @@
+{
+ "bank_name": "AMP Bank GO",
+ "normaliser_version": 1,
+ "products": {
+  "3886c579-2875-4c1d-99ae-03ab10b2d4ae": {
+   "bank_id": "amp-bank-go",
+   "bank_name": "AMP Bank GO",
+   "bank_page": "https://www.amp.com.au/personal-banking/everyday-money/amp-bank-go-save",
+   "bank_terms_page": "https://www.amp.com.au/content/dam/amp-2024/documents/terms-and-conditions/bank/amp-bank-savings-account-terms-and-conditions.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "50000",
+     "method": null,
+     "min": "0",
+     "rate": "0.0575",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": null,
+     "min": "50000.01",
+     "rate": "0.0525",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "5000000",
+     "method": null,
+     "min": "250000.01",
+     "rate": "0.0475",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": "5000000.01",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "AMP Bank GO",
+   "cdr_product_id": "3886c579-2875-4c1d-99ae-03ab10b2d4ae",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "c9c7dddcf08b3305",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0575",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "amp-bank-go/3886c579-2875-4c1d-99ae-03ab10b2d4ae",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 15,
+   "name": "AMP Bank GO Save",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://pub.cdr-sme.amp.com.au/api/cds-au/v1/banking/products/3886c579-2875-4c1d-99ae-03ab10b2d4ae",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "3886fd0f-7d10-4e6c-b550-2faab05e4e50": {
+   "bank_id": "amp-bank-go",
+   "bank_name": "AMP Bank GO",
+   "bank_page": "https://www.amp.com.au/business-banking/small-business-everyday-money/amp-bank-go-business-save",
+   "bank_terms_page": "https://www.amp.com.au/content/dam/amp-2024/documents/terms-and-conditions/bank/amp-bank-savings-account-terms-and-conditions.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "500000",
+     "method": null,
+     "min": "0",
+     "rate": "0.0525",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "5000000",
+     "method": null,
+     "min": "500000.01",
+     "rate": "0.0475",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": "5000000.01",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "AMP Bank GO",
+   "cdr_product_id": "3886fd0f-7d10-4e6c-b550-2faab05e4e50",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "031b8a9b9b02ae2c",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0525",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "amp-bank-go/3886fd0f-7d10-4e6c-b550-2faab05e4e50",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "AMP Bank GO Business Save",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://pub.cdr-sme.amp.com.au/api/cds-au/v1/banking/products/3886fd0f-7d10-4e6c-b550-2faab05e4e50",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

@@ -1,0 +1,547 @@
+{
+ "bank_name": "Great Southern Bank Business+",
+ "normaliser_version": 1,
+ "products": {
+  "0e2af951-91b5-4e64-8fe4-9bb74499556d": {
+   "bank_id": "great-southern-bank-business",
+   "bank_name": "Great Southern Bank Business+",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0525",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Great Southern Bank Business+",
+   "cdr_product_id": "0e2af951-91b5-4e64-8fe4-9bb74499556d",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "b0b3c2fc351342d9",
+   "customer_type": "business",
+   "effective_from": "2025-10-24T06:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0525",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "great-southern-bank-business/0e2af951-91b5-4e64-8fe4-9bb74499556d",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Term Deposit 3 months",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://od1.open-banking.business.greatsouthernbank.com.au/api/cds-au/v1/banking/products/0e2af951-91b5-4e64-8fe4-9bb74499556d",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "2931b193-46a3-4d8a-9a20-d8f69be8dd5e": {
+   "bank_id": "great-southern-bank-business",
+   "bank_name": "Great Southern Bank Business+",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.054",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Great Southern Bank Business+",
+   "cdr_product_id": "2931b193-46a3-4d8a-9a20-d8f69be8dd5e",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "4e671e9140d2b784",
+   "customer_type": "business",
+   "effective_from": "2025-10-23T06:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.054",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "great-southern-bank-business/2931b193-46a3-4d8a-9a20-d8f69be8dd5e",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Term Deposit 11 months",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://od1.open-banking.business.greatsouthernbank.com.au/api/cds-au/v1/banking/products/2931b193-46a3-4d8a-9a20-d8f69be8dd5e",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "5eff326b-c53a-42f5-8ada-07f894bae613": {
+   "bank_id": "great-southern-bank-business",
+   "bank_name": "Great Southern Bank Business+",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.054",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Great Southern Bank Business+",
+   "cdr_product_id": "5eff326b-c53a-42f5-8ada-07f894bae613",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "5bcff749b3b56ec2",
+   "customer_type": "business",
+   "effective_from": "2025-10-24T06:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.054",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "great-southern-bank-business/5eff326b-c53a-42f5-8ada-07f894bae613",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Term Deposit 4 months",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://od1.open-banking.business.greatsouthernbank.com.au/api/cds-au/v1/banking/products/5eff326b-c53a-42f5-8ada-07f894bae613",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "5f2aa472-e607-4151-9de8-4e964c1301c1": {
+   "bank_id": "great-southern-bank-business",
+   "bank_name": "Great Southern Bank Business+",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0545",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Great Southern Bank Business+",
+   "cdr_product_id": "5f2aa472-e607-4151-9de8-4e964c1301c1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "c7949043b5f4066e",
+   "customer_type": "business",
+   "effective_from": "2025-10-23T06:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0545",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "great-southern-bank-business/5f2aa472-e607-4151-9de8-4e964c1301c1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Term Deposit 9 months",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://od1.open-banking.business.greatsouthernbank.com.au/api/cds-au/v1/banking/products/5f2aa472-e607-4151-9de8-4e964c1301c1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "631e418d-4a09-4ce6-ba79-3053abed72d5": {
+   "bank_id": "great-southern-bank-business",
+   "bank_name": "Great Southern Bank Business+",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Great Southern Bank Business+",
+   "cdr_product_id": "631e418d-4a09-4ce6-ba79-3053abed72d5",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "34f1bf92ddac09e8",
+   "customer_type": "business",
+   "effective_from": "2025-10-23T06:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.055",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "great-southern-bank-business/631e418d-4a09-4ce6-ba79-3053abed72d5",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Term Deposit 10 months",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://od1.open-banking.business.greatsouthernbank.com.au/api/cds-au/v1/banking/products/631e418d-4a09-4ce6-ba79-3053abed72d5",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "69ffa86f-54ef-46d4-8244-57067a461e9e": {
+   "bank_id": "great-southern-bank-business",
+   "bank_name": "Great Southern Bank Business+",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.04",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Great Southern Bank Business+",
+   "cdr_product_id": "69ffa86f-54ef-46d4-8244-57067a461e9e",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "62dfd5e454c81bad",
+   "customer_type": "business",
+   "effective_from": "2025-10-23T06:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.04",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "great-southern-bank-business/69ffa86f-54ef-46d4-8244-57067a461e9e",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Term Deposit 2 months",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://od1.open-banking.business.greatsouthernbank.com.au/api/cds-au/v1/banking/products/69ffa86f-54ef-46d4-8244-57067a461e9e",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "6c46be65-8c6a-4c46-b226-5cd0abff20ee": {
+   "bank_id": "great-southern-bank-business",
+   "bank_name": "Great Southern Bank Business+",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0545",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Great Southern Bank Business+",
+   "cdr_product_id": "6c46be65-8c6a-4c46-b226-5cd0abff20ee",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "a18bebd5b34330e5",
+   "customer_type": "business",
+   "effective_from": "2025-10-23T06:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0545",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "great-southern-bank-business/6c46be65-8c6a-4c46-b226-5cd0abff20ee",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Term Deposit 6 months",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://od1.open-banking.business.greatsouthernbank.com.au/api/cds-au/v1/banking/products/6c46be65-8c6a-4c46-b226-5cd0abff20ee",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "73bdf601-d558-4163-b774-cd449c32001f": {
+   "bank_id": "great-southern-bank-business",
+   "bank_name": "Great Southern Bank Business+",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Great Southern Bank Business+",
+   "cdr_product_id": "73bdf601-d558-4163-b774-cd449c32001f",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "bfe05090c18d9a27",
+   "customer_type": "business",
+   "effective_from": "2025-10-23T06:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.055",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "great-southern-bank-business/73bdf601-d558-4163-b774-cd449c32001f",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Term Deposit 1 year",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://od1.open-banking.business.greatsouthernbank.com.au/api/cds-au/v1/banking/products/73bdf601-d558-4163-b774-cd449c32001f",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "ab31d327-63fe-4a34-a6cc-56513d79736d": {
+   "bank_id": "great-southern-bank-business",
+   "bank_name": "Great Southern Bank Business+",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.053",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Great Southern Bank Business+",
+   "cdr_product_id": "ab31d327-63fe-4a34-a6cc-56513d79736d",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "5f6ab0f123aae24c",
+   "customer_type": "business",
+   "effective_from": "2025-10-23T06:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.053",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "great-southern-bank-business/ab31d327-63fe-4a34-a6cc-56513d79736d",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Term Deposit 5 months",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://od1.open-banking.business.greatsouthernbank.com.au/api/cds-au/v1/banking/products/ab31d327-63fe-4a34-a6cc-56513d79736d",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "ad14637f-870d-43d2-a1a5-0b010dd1455b": {
+   "bank_id": "great-southern-bank-business",
+   "bank_name": "Great Southern Bank Business+",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.04",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Great Southern Bank Business+",
+   "cdr_product_id": "ad14637f-870d-43d2-a1a5-0b010dd1455b",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "3e764d457dfe17c8",
+   "customer_type": "business",
+   "effective_from": "2025-10-23T17:30:00.001Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.04",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "great-southern-bank-business/ad14637f-870d-43d2-a1a5-0b010dd1455b",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Term Deposit 1 month",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://od1.open-banking.business.greatsouthernbank.com.au/api/cds-au/v1/banking/products/ad14637f-870d-43d2-a1a5-0b010dd1455b",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "b73a74a3-65bd-45fb-b811-ce7a16edf601": {
+   "bank_id": "great-southern-bank-business",
+   "bank_name": "Great Southern Bank Business+",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.053",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Great Southern Bank Business+",
+   "cdr_product_id": "b73a74a3-65bd-45fb-b811-ce7a16edf601",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "3c53587d76148aea",
+   "customer_type": "business",
+   "effective_from": "2025-10-23T06:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.053",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "great-southern-bank-business/b73a74a3-65bd-45fb-b811-ce7a16edf601",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Term Deposit 8 months",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://od1.open-banking.business.greatsouthernbank.com.au/api/cds-au/v1/banking/products/b73a74a3-65bd-45fb-b811-ce7a16edf601",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "c6821563-815b-4e53-89cc-6054bf119647": {
+   "bank_id": "great-southern-bank-business",
+   "bank_name": "Great Southern Bank Business+",
+   "bank_page": "https://cdn.gsb1.prod.cxnpl.io/files/products/c6821563-815b-4e53-89cc-6054bf119647/v1/app_product_summary.md",
+   "bank_terms_page": "https://cdn.gsb1.prod.cxnpl.io/files/products/c6821563-815b-4e53-89cc-6054bf119647/v1/GSB_Business_Savings_Account_Terms_Conditions.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.054",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "4999.99",
+     "rate": "0.054",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Great Southern Bank Business+",
+   "cdr_product_id": "c6821563-815b-4e53-89cc-6054bf119647",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "91a4ac499d6b9434",
+   "customer_type": "business",
+   "effective_from": "2024-09-24T07:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.054",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "great-southern-bank-business/c6821563-815b-4e53-89cc-6054bf119647",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Business+ Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://od1.open-banking.business.greatsouthernbank.com.au/api/cds-au/v1/banking/products/c6821563-815b-4e53-89cc-6054bf119647",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "cc8df964-5b3e-472e-8409-b637393675d9": {
+   "bank_id": "great-southern-bank-business",
+   "bank_name": "Great Southern Bank Business+",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.052",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Great Southern Bank Business+",
+   "cdr_product_id": "cc8df964-5b3e-472e-8409-b637393675d9",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "83416597101cf58c",
+   "customer_type": "business",
+   "effective_from": "2025-10-23T06:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.052",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "great-southern-bank-business/cc8df964-5b3e-472e-8409-b637393675d9",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Term Deposit 7 months",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://od1.open-banking.business.greatsouthernbank.com.au/api/cds-au/v1/banking/products/cc8df964-5b3e-472e-8409-b637393675d9",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

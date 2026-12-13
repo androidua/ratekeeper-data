@@ -1,0 +1,476 @@
+{
+ "bank_name": "Police Credit Union Ltd",
+ "normaliser_version": 1,
+ "products": {
+  "Beans_Savings_Account": {
+   "bank_id": "police-credit-union-ltd",
+   "bank_name": "Police Credit Union Ltd",
+   "bank_page": "https://www.policecu.com.au/product-type/savings-and-investment-accounts/",
+   "bank_terms_page": "https://www.policecu.com.au/rates/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.002",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "9999999.01",
+     "rate": "0.002",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "9999999",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.053",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "9999999.01",
+       "rate": "0.053",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "POLICE CREDIT UNION LIMITED",
+   "cdr_product_id": "Beans_Savings_Account",
+   "checklist_status": "needs_override",
+   "content_hash": "67accbcc7d9bc281",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.002",
+    "bonus_rate": "0.053",
+    "total_rate": "0.055",
+    "total_withheld_reason": null
+   },
+   "id": "police-credit-union-ltd/Beans_Savings_Account",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 18,
+   "min_age": null,
+   "name": "Beans Savings Account",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://api.policecu.com.au/OpenBanking/cds-au/v1/banking/products/Beans_Savings_Account",
+   "terms_hash": "b2a4387c1b9ea6df"
+  },
+  "Business_Savings_Account": {
+   "bank_id": "police-credit-union-ltd",
+   "bank_name": "Police Credit Union Ltd",
+   "bank_page": "https://www.policecu.com.au/business-lending/",
+   "bank_terms_page": "https://www.policecu.com.au/business-lending/#our-business-lending-options-include",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0485",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "POLICE CREDIT UNION LIMITED",
+   "cdr_product_id": "Business_Savings_Account",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "57ba7e7045f84cab",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "police-credit-union-ltd/Business_Savings_Account",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.policecu.com.au/OpenBanking/cds-au/v1/banking/products/Business_Savings_Account",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Focus_Saver_Account": {
+   "bank_id": "police-credit-union-ltd",
+   "bank_name": "Police Credit Union Ltd",
+   "bank_page": "https://www.policecu.com.au/product-type/savings-and-investment-accounts/",
+   "bank_terms_page": "https://www.policecu.com.au/rates/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "199.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "200",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "200",
+       "rate": "0.056",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "POLICE CREDIT UNION LIMITED",
+   "cdr_product_id": "Focus_Saver_Account",
+   "checklist_status": "needs_override",
+   "content_hash": "4a8c41af550e62ed",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": "0.056",
+    "total_rate": "0.056",
+    "total_withheld_reason": null
+   },
+   "id": "police-credit-union-ltd/Focus_Saver_Account",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Focus Saver Account",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://api.policecu.com.au/OpenBanking/cds-au/v1/banking/products/Focus_Saver_Account",
+   "terms_hash": "b2a4387c1b9ea6df"
+  },
+  "Master_Club_Account": {
+   "bank_id": "police-credit-union-ltd",
+   "bank_name": "Police Credit Union Ltd",
+   "bank_page": "https://www.policecu.com.au/product-type/savings-and-investment-accounts/",
+   "bank_terms_page": "https://www.policecu.com.au/rates/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "64200.01",
+     "method": "PER_TIER",
+     "min": "2000",
+     "rate": "0.019",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "64200.02",
+     "rate": "0.026",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.0425",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "POLICE CREDIT UNION LIMITED",
+   "cdr_product_id": "Master_Club_Account",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "5ea77ddad100ceb9",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "police-credit-union-ltd/Master_Club_Account",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 60,
+   "name": "Master Club Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.policecu.com.au/OpenBanking/cds-au/v1/banking/products/Master_Club_Account",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Rural_On-Call_Savings_Account": {
+   "bank_id": "police-credit-union-ltd",
+   "bank_name": "Police Credit Union Ltd",
+   "bank_page": "https://www.policecu.com.au/product-type/savings-and-investment-accounts/",
+   "bank_terms_page": "https://www.policecu.com.au/PCUDocuments/Information_Statement_Rural_Accounts.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "1000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "399999.99",
+     "method": "PER_TIER",
+     "min": "100000",
+     "rate": "0.0025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "400000",
+     "rate": "0.0045",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "POLICE CREDIT UNION LIMITED",
+   "cdr_product_id": "Rural_On-Call_Savings_Account",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "c415a0f3236d283e",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "police-credit-union-ltd/Rural_On-Call_Savings_Account",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Rural On-Call Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.policecu.com.au/OpenBanking/cds-au/v1/banking/products/Rural_On-Call_Savings_Account",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Super_MyWay_Account": {
+   "bank_id": "police-credit-union-ltd",
+   "bank_name": "Police Credit Union Ltd",
+   "bank_page": "https://www.policecu.com.au/product-type/savings-and-investment-accounts/",
+   "bank_terms_page": "https://www.policecu.com.au/rates/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.043",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.0525",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "POLICE CREDIT UNION LIMITED",
+   "cdr_product_id": "Super_MyWay_Account",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "123813d08f60cf40",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "police-credit-union-ltd/Super_MyWay_Account",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Super MyWay Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.policecu.com.au/OpenBanking/cds-au/v1/banking/products/Super_MyWay_Account",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "iSavings_Account": {
+   "bank_id": "police-credit-union-ltd",
+   "bank_name": "Police Credit Union Ltd",
+   "bank_page": "https://www.policecu.com.au/savings-investments/savings-investment-accounts/isavings/",
+   "bank_terms_page": "https://www.policecu.com.au/rates/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.024",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0305",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.05",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "POLICE CREDIT UNION LIMITED",
+   "cdr_product_id": "iSavings_Account",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "9aa988a3680e2521",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "police-credit-union-ltd/iSavings_Account",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "iSavings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.policecu.com.au/OpenBanking/cds-au/v1/banking/products/iSavings_Account",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

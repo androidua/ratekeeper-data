@@ -1,0 +1,909 @@
+{
+ "bank_name": "bankWAW",
+ "normaliser_version": 1,
+ "products": {
+  "S18_Inactive": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "S18_Inactive",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "1681bcbe9065b958",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwaw/S18_Inactive",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Club and Community Transact",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/S18_Inactive",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S3_Inactive": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": "https://www.wawcu.com.au/Transact/For-Your-Business/Business-Transact",
+   "bank_terms_page": "https://www.bankwaw.com.au/Support/Disclosure-Documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "S3_Inactive",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "2f23454aa4f7ae6c",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwaw/S3_Inactive",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Transact",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/S3_Inactive",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S55_2": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": "https://www.wawcu.com.au/Transact/For-Your-Business/Business-Transact",
+   "bank_terms_page": "https://www.bankwaw.com.au/Support/Disclosure-Documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "S55_2",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "83acb238d2579d5e",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwaw/S55_2",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Everyday Transact",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/S55_2",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S9_Inactive": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": "https://www.wawcu.com.au/Save/For-Your-Business/SMSF-Saver",
+   "bank_terms_page": "https://www.bankwaw.com.au/Support/Disclosure-Documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0155",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.018",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "S9_Inactive",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "49762e1f7071744f",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0155",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwaw/S9_Inactive",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Money Managers",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/S9_Inactive",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "WAW_Bonus_Saver": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": "https://www.wawcu.com.au/Save/For-You/Bonus-Saver",
+   "bank_terms_page": "https://www.bankwaw.com.au/Support/Disclosure-Documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.054",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "WAW_Bonus_Saver",
+   "checklist_status": "needs_override",
+   "content_hash": "a40c6b6a552d4799",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.054",
+    "total_rate": "0.0545",
+    "total_withheld_reason": null
+   },
+   "id": "bankwaw/WAW_Bonus_Saver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "WAW Bonus Saver",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/WAW_Bonus_Saver",
+   "terms_hash": "b2a4387c1b9ea6df"
+  },
+  "WAW_Business_Basic": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": "https://www.bankwaw.com.au/Transact/For-Your-Business/Business-Basic",
+   "bank_terms_page": "https://www.bankwaw.com.au/Support/Disclosure-Documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "WAW_Business_Basic",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "55f87255800a7e62",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwaw/WAW_Business_Basic",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "WAW Business Basic",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/WAW_Business_Basic",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "WAW_Business_Saver": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": "https://www.bankwaw.com.au/Save/For-Your-Business/Business-Saver",
+   "bank_terms_page": "https://www.bankwaw.com.au/Support/Disclosure-Documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.028",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "WAW_Business_Saver",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "970b8fdebcaaa362",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.028",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwaw/WAW_Business_Saver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "WAW Business Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/WAW_Business_Saver",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "WAW_Business_Transact": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": "https://www.bankwaw.com.au/Transact/For-Your-Business/Business-Transact",
+   "bank_terms_page": "https://www.bankwaw.com.au/Support/Disclosure-Documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "WAW_Business_Transact",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "2f23454aa4f7ae6c",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwaw/WAW_Business_Transact",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Transact",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/WAW_Business_Transact",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "WAW_Christmas_Saver": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": "https://www.bankwaw.com.au/Save/For-You/Christmas-Saver",
+   "bank_terms_page": "https://www.bankwaw.com.au/Support/Disclosure-Documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0305",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "WAW_Christmas_Saver",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "14480ab6e4c5e0d3",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0305",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwaw/WAW_Christmas_Saver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "WAW Christmas Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/WAW_Christmas_Saver",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "WAW_Club_Community_Saver": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": "https://www.bankwaw.com.au/Save/For-Your-Community/Club-Community-Saver",
+   "bank_terms_page": "https://www.bankwaw.com.au/Support/Disclosure-Documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0305",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "WAW_Club_Community_Saver",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "68a54136d08c30f8",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0305",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwaw/WAW_Club_Community_Saver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "WAW Club Community Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/WAW_Club_Community_Saver",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "WAW_Club_and_Community_Transact": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "WAW_Club_and_Community_Transact",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "f1f8b86b34744e13",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwaw/WAW_Club_and_Community_Transact",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "WAW Club and Community Transact",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/WAW_Club_and_Community_Transact",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "WAW_Disability_Support": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": "https://www.bankwaw.com.au/Transact/For-You/Disability-Support",
+   "bank_terms_page": "https://www.bankwaw.com.au/Support/Disclosure-Documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "WAW_Disability_Support",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "870154bc6b220821",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwaw/WAW_Disability_Support",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Disability Support",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/WAW_Disability_Support",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "WAW_Everyday_Saver": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": "https://www.bankwaw.com.au/Save/For-You/Everyday-Saver",
+   "bank_terms_page": "https://www.bankwaw.com.au/Save/For-You/Everyday-Saver",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0305",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "WAW_Everyday_Saver",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "726672109145e612",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0305",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwaw/WAW_Everyday_Saver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "WAW Everyday Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/WAW_Everyday_Saver",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "WAW_Line_of_Credit": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "WAW_Line_of_Credit",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "41f42052103e7632",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwaw/WAW_Line_of_Credit",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "WAW Line of Credit",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/WAW_Line_of_Credit",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "WAW_Pension_Plus": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "100000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.012",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "100000.01",
+     "rate": "0.016",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.0275",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "WAW_Pension_Plus",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "7940f8c8e43ac25e",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.012",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwaw/WAW_Pension_Plus",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 55,
+   "name": "WAW Pension Plus",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/WAW_Pension_Plus",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "WAW_SMSF_Saver": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": "https://www.wawcu.com.au/Save/For-Your-Business/SMSF-Saver",
+   "bank_terms_page": "https://www.bankwaw.com.au/Support/Disclosure-Documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.028",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "WAW_SMSF_Saver",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "0bc38849b20d4d1b",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.028",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwaw/WAW_SMSF_Saver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "WAW SMSF Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/WAW_SMSF_Saver",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "WAW_Star_Saver": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": "https://www.bankwaw.com.au/Save/For-Your-Kids/Star-Saver",
+   "bank_terms_page": "https://www.bankwaw.com.au/Support/Disclosure-Documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0075",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.046",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "WAW_Star_Saver",
+   "checklist_status": "needs_override",
+   "content_hash": "81147ffb6b2dd5d4",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0075",
+    "bonus_rate": "0.046",
+    "total_rate": "0.0535",
+    "total_withheld_reason": null
+   },
+   "id": "bankwaw/WAW_Star_Saver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 12,
+   "min_age": 1,
+   "name": "Star Saver",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/WAW_Star_Saver",
+   "terms_hash": "b2a4387c1b9ea6df"
+  },
+  "WAW_Youth_Saver": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": "https://www.bankwaw.com.au/Save/For-You/Youth-Saver",
+   "bank_terms_page": "https://www.bankwaw.com.au/Support/Disclosure-Documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0075",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.046",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "WAW_Youth_Saver",
+   "checklist_status": "needs_override",
+   "content_hash": "15515edbe033d2dd",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0075",
+    "bonus_rate": "0.046",
+    "total_rate": "0.0535",
+    "total_withheld_reason": null
+   },
+   "id": "bankwaw/WAW_Youth_Saver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 25,
+   "min_age": 13,
+   "name": "WAW Youth Saver",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/WAW_Youth_Saver",
+   "terms_hash": "b2a4387c1b9ea6df"
+  },
+  "WAW_Youth_Transact": {
+   "bank_id": "bankwaw",
+   "bank_name": "bankWAW",
+   "bank_page": "https://www.bankwaw.com.au/Transact/For-You/Youth-Transact",
+   "bank_terms_page": "https://www.bankwaw.com.au/Support/Disclosure-Documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankWAW",
+   "cdr_product_id": "WAW_Youth_Transact",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "e4feb072aa0e8274",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwaw/WAW_Youth_Transact",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 13,
+   "name": "Youth Transact",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://onlinebanking.wawcu.com.au/OpenBanking/cds-au/v1/banking/products/WAW_Youth_Transact",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

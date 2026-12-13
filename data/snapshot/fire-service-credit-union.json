@@ -1,0 +1,325 @@
+{
+ "bank_name": "Fire Service Credit Union",
+ "normaliser_version": 1,
+ "products": {
+  "1": {
+   "bank_id": "fire-service-credit-union",
+   "bank_name": "Fire Service Credit Union",
+   "bank_page": "https://www.fscu.com.au/accounts/transaction-accounts/",
+   "bank_terms_page": "https://www.fscu.com.au/accounts/transaction-accounts/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Fire Service Credit Union",
+   "cdr_product_id": "1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "3a26568e833157c7",
+   "customer_type": "personal",
+   "effective_from": "1999-01-06T13:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "fire-service-credit-union/1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S1 On Call Savings",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.fscu.com.au/cds-au/v1/banking/products/1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "2": {
+   "bank_id": "fire-service-credit-union",
+   "bank_name": "Fire Service Credit Union",
+   "bank_page": "https://www.fscu.com.au/accounts/transaction-accounts/",
+   "bank_terms_page": "https://www.fscu.com.au/accounts/transaction-accounts/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Fire Service Credit Union",
+   "cdr_product_id": "2",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "04834b0885051611",
+   "customer_type": "business",
+   "effective_from": "2000-02-04T13:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "fire-service-credit-union/2",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S21 Business Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.fscu.com.au/cds-au/v1/banking/products/2",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "3": {
+   "bank_id": "fire-service-credit-union",
+   "bank_name": "Fire Service Credit Union",
+   "bank_page": "https://www.fscu.com.au/accounts/savings-account/",
+   "bank_terms_page": "https://www.fscu.com.au/accounts/savings-account/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Fire Service Credit Union",
+   "cdr_product_id": "3",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "e9f8fe4cc20640af",
+   "customer_type": "personal",
+   "effective_from": "1999-01-06T13:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0375",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "fire-service-credit-union/3",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S5 High Interest",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.fscu.com.au/cds-au/v1/banking/products/3",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "5": {
+   "bank_id": "fire-service-credit-union",
+   "bank_name": "Fire Service Credit Union",
+   "bank_page": "https://www.fscu.com.au/accounts/savings-account/",
+   "bank_terms_page": "https://www.fscu.com.au/accounts/savings-account/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.025",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Fire Service Credit Union",
+   "cdr_product_id": "5",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "8f3738d21991e065",
+   "customer_type": "personal",
+   "effective_from": "1999-01-06T13:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.025",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "fire-service-credit-union/5",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S7 Christmas Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.fscu.com.au/cds-au/v1/banking/products/5",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "6": {
+   "bank_id": "fire-service-credit-union",
+   "bank_name": "Fire Service Credit Union",
+   "bank_page": "https://www.fscu.com.au/accounts/savings-account/",
+   "bank_terms_page": "https://www.fscu.com.au/accounts/savings-account/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "5000000",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0275",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Fire Service Credit Union",
+   "cdr_product_id": "6",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "7ef357b2961441c9",
+   "customer_type": "personal",
+   "effective_from": "1999-01-06T13:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.015",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "fire-service-credit-union/6",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S8 Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.fscu.com.au/cds-au/v1/banking/products/6",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "8": {
+   "bank_id": "fire-service-credit-union",
+   "bank_name": "Fire Service Credit Union",
+   "bank_page": "https://www.fscu.com.au/accounts/savings-account/",
+   "bank_terms_page": "https://www.fscu.com.au/accounts/savings-account/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.039",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Fire Service Credit Union",
+   "cdr_product_id": "8",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d99e7856bb9eed61",
+   "customer_type": "personal",
+   "effective_from": "1999-06-30T14:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.039",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "fire-service-credit-union/8",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 18,
+   "min_age": null,
+   "name": "S12 Junior Firefighter Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.fscu.com.au/cds-au/v1/banking/products/8",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "9": {
+   "bank_id": "fire-service-credit-union",
+   "bank_name": "Fire Service Credit Union",
+   "bank_page": "https://www.fscu.com.au/accounts/transaction-accounts/",
+   "bank_terms_page": "https://www.fscu.com.au/accounts/transaction-accounts/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0135",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0275",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Fire Service Credit Union",
+   "cdr_product_id": "9",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "10ed75f275acca02",
+   "customer_type": "personal",
+   "effective_from": "2000-02-04T13:30:00.0000000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0135",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "fire-service-credit-union/9",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S20 Retiree Access",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr-api.fscu.com.au/cds-au/v1/banking/products/9",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

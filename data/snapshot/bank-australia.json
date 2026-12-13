@@ -1,0 +1,453 @@
+{
+ "bank_name": "Bank Australia",
+ "normaliser_version": 1,
+ "products": {
+  "3c92e6b4-a875-417d-aae7-4bccfceee2f3": {
+   "bank_id": "bank-australia",
+   "bank_name": "Bank Australia",
+   "bank_page": "https://www.bankaust.com.au/business/commercial-saver/",
+   "bank_terms_page": "https://www.bankaust.com.au/support/disclosures",
+   "base_rates": [
+    {
+     "bank_wording": "Interest rate is variable and is calculated daily on whole of balance and credited monthly.",
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest rate is variable and is calculated daily on whole of balance and credited monthly.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.022",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank Australia",
+   "cdr_product_id": "3c92e6b4-a875-417d-aae7-4bccfceee2f3",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "fd4361bafa133060",
+   "customer_type": "business",
+   "effective_from": "2015-04-28T14:30:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-australia/3c92e6b4-a875-417d-aae7-4bccfceee2f3",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Commercial Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankaust.com.au/cds-au/v1/banking/products/3c92e6b4-a875-417d-aae7-4bccfceee2f3",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "49f8431a-85a3-4867-845f-dd620d13fd7b": {
+   "bank_id": "bank-australia",
+   "bank_name": "Bank Australia",
+   "bank_page": "https://www.bankaust.com.au/banking/savings-accounts/bonus-saver/",
+   "bank_terms_page": "https://www.bankaust.com.au/banking/savings-accounts/bonus-saver#tab-3",
+   "base_rates": [
+    {
+     "bank_wording": "The base variable rate applies if the bonus conditions are not met. If the bonus conditions are met then the bonus variable rate applies in addition to the base variable rate. The interest rate is calculated daily on whole of balance and credited monthly.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "0.01",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "A savings account which helps you reach your financial goals faster by rewarding you with bonus interest when you deposit at least $100 and make no withdrawals each month.",
+    "Make a minimum deposit of $100 to the account and no withdrawals for the month to receive bonus variable rates. If these conditions aren't met, you will only be eligible to receive the base variable interest rate."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Bonus interest when you make no withdrawals in a calendar month",
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": "Bonus interest when you deposit at least $100 each month.",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $100 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "100"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-90f8c299",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "100000",
+       "method": "WHOLE_BALANCE",
+       "min": "0.01",
+       "rate": "0.055",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "1999999.99",
+       "method": "WHOLE_BALANCE",
+       "min": "100000.01",
+       "rate": "0.0515",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "2000000",
+       "rate": "0.0315",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Interest rate is variable, calculated daily on whole of balance and credited monthly.",
+      "Earn monthly bonus interest when $100 is deposited each month and there are no withdrawals in the month. If these conditions aren't met, you will only be eligible to receive the base variable interest rate."
+     ]
+    }
+   ],
+   "brand_label": "Bank Australia",
+   "cdr_product_id": "49f8431a-85a3-4867-845f-dd620d13fd7b",
+   "checklist_status": "structured",
+   "content_hash": "f55ad05eb580be59",
+   "customer_type": "personal",
+   "effective_from": "2005-12-12T13:30:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.055",
+    "total_rate": "0.056",
+    "total_withheld_reason": null
+   },
+   "id": "bank-australia/49f8431a-85a3-4867-845f-dd620d13fd7b",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [],
+     "duration": "P3M",
+     "flags": [],
+     "key": "b-570958b8",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": "100000",
+       "method": "WHOLE_BALANCE",
+       "min": "0.01",
+       "rate": "0.005",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Fixed bonus rate for the first three months when you open a new Bonus Saver account (on balances up to $100,000)"
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bonus Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankaust.com.au/cds-au/v1/banking/products/49f8431a-85a3-4867-845f-dd620d13fd7b",
+   "terms_hash": "3faca8266442e5fe"
+  },
+  "4d9a5a0f-c608-4e31-a9fa-9e7121fbc7a4": {
+   "bank_id": "bank-australia",
+   "bank_name": "Bank Australia",
+   "bank_page": "https://www.bankaust.com.au/personal/manage/transaction-accounts/everyday-access/",
+   "bank_terms_page": "https://www.bankaust.com.au/banking/everyday-accounts/everyday-access#tab-3",
+   "base_rates": [
+    {
+     "bank_wording": "Interest calculated daily and paid quarterly",
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest calculated daily and paid quarterly",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank Australia",
+   "cdr_product_id": "4d9a5a0f-c608-4e31-a9fa-9e7121fbc7a4",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "cd0f6b2335014741",
+   "customer_type": "personal",
+   "effective_from": "2001-07-02T14:30:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-australia/4d9a5a0f-c608-4e31-a9fa-9e7121fbc7a4",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 13,
+   "name": "Everyday Access",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankaust.com.au/cds-au/v1/banking/products/4d9a5a0f-c608-4e31-a9fa-9e7121fbc7a4",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "a5e38f71-fd3d-4a3a-8c05-7b9d4d6bfcca": {
+   "bank_id": "bank-australia",
+   "bank_name": "Bank Australia",
+   "bank_page": "https://www.bankaust.com.au/banking/savings-accounts/online-saver/",
+   "bank_terms_page": "https://www.bankaust.com.au/banking/savings-accounts/online-saver#tab-3",
+   "base_rates": [
+    {
+     "bank_wording": "Funds available at call and accessed via internet banking. Interest calculated daily on whole of balance and credited monthly.",
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0485",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Funds available at call and accessed via internet banking. Interest calculated daily on whole of balance and credited monthly.",
+     "max": "1999999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.0495",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Funds available at call and accessed via internet banking. Interest calculated daily on whole of balance and credited monthly.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "2000000",
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank Australia",
+   "cdr_product_id": "a5e38f71-fd3d-4a3a-8c05-7b9d4d6bfcca",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d135e8200d52d7ea",
+   "customer_type": "personal",
+   "effective_from": "2001-07-02T14:30:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0485",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-australia/a5e38f71-fd3d-4a3a-8c05-7b9d4d6bfcca",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Online Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankaust.com.au/cds-au/v1/banking/products/a5e38f71-fd3d-4a3a-8c05-7b9d4d6bfcca",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "a87013b2-5589-4f32-a410-2c3c1d661137": {
+   "bank_id": "bank-australia",
+   "bank_name": "Bank Australia",
+   "bank_page": "https://www.bankaust.com.au/banking/savings-accounts/mysaver/",
+   "bank_terms_page": "https://www.bankaust.com.au/banking/savings-accounts/mysaver#tab-3",
+   "base_rates": [
+    {
+     "bank_wording": "The base variable rate applies if the bonus conditions are not met. If the bonus conditions are met then the bonus variable rate applies in addition to the base variable rate. The interest rate is calculated daily on whole of balance and credited monthly.",
+     "max": "250000",
+     "method": "WHOLE_BALANCE",
+     "min": "0.01",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Earn the base interest rate even if you withdraw your savings. Earn bonus interest for each month that you make at least one deposit of $10 each month with no withdrawals during that month."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Bonus interest when you make no withdrawals in a calendar month",
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": "Bonus interest when you deposit at least $10 each month.",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $10 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "10"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-66e365ee",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "50000",
+       "method": "WHOLE_BALANCE",
+       "min": "0.01",
+       "rate": "0.055",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "250000",
+       "method": "WHOLE_BALANCE",
+       "min": "50000.01",
+       "rate": "0.0515",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Interest rate is variable, calculated daily on whole of balance and credited monthly.",
+      "Earn monthly bonus interest when $10 is deposited each month and there are no withdrawals in the month. If these conditions aren't met, you will only be eligible to receive the base variable interest rate."
+     ]
+    }
+   ],
+   "brand_label": "Bank Australia",
+   "cdr_product_id": "a87013b2-5589-4f32-a410-2c3c1d661137",
+   "checklist_status": "structured",
+   "content_hash": "8eb3a6025fc7e43f",
+   "customer_type": "personal",
+   "effective_from": "2001-07-02T14:30:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.055",
+    "total_rate": "0.056",
+    "total_withheld_reason": null
+   },
+   "id": "bank-australia/a87013b2-5589-4f32-a410-2c3c1d661137",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 24,
+   "min_age": null,
+   "name": "mySaver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankaust.com.au/cds-au/v1/banking/products/a87013b2-5589-4f32-a410-2c3c1d661137",
+   "terms_hash": "c24eda8d6f2e1461"
+  },
+  "bfbb617e-7440-4f9e-b71f-51d1617a1f67": {
+   "bank_id": "bank-australia",
+   "bank_name": "Bank Australia",
+   "bank_page": "https://www.bankaust.com.au/business/community-access/",
+   "bank_terms_page": "https://www.bankaust.com.au/support/disclosures",
+   "base_rates": [
+    {
+     "bank_wording": "Interest rate is variable and is calculated daily on whole of balance and credited monthly.",
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest rate is variable and is calculated daily on whole of balance and credited monthly.",
+     "max": "149999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0175",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest rate is variable and is calculated daily on whole of balance and credited monthly.",
+     "max": "499999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "150000",
+     "rate": "0.0175",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest rate is variable and is calculated daily on whole of balance and credited monthly.",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.0175",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank Australia",
+   "cdr_product_id": "bfbb617e-7440-4f9e-b71f-51d1617a1f67",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "065fa8e2e451c0b1",
+   "customer_type": "business",
+   "effective_from": "2005-01-24T13:30:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-australia/bfbb617e-7440-4f9e-b71f-51d1617a1f67",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Community Access",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.cdr.bankaust.com.au/cds-au/v1/banking/products/bfbb617e-7440-4f9e-b71f-51d1617a1f67",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

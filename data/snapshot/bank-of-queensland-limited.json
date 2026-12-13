@@ -1,0 +1,557 @@
+{
+ "bank_name": "Bank of Queensland Limited",
+ "normaliser_version": 1,
+ "products": {
+  "18906e88-5c03-ee11-8f6e-00224814d330": {
+   "bank_id": "bank-of-queensland-limited",
+   "bank_name": "Bank of Queensland Limited",
+   "bank_page": "https://www.boq.com.au/business/business-bank-accounts/savings-and-investment-accounts/business-websavings-account",
+   "bank_terms_page": "https://www.boq.com.au/important-information/terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": "Variable base rate",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of Queensland",
+   "cdr_product_id": "18906e88-5c03-ee11-8f6e-00224814d330",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "466506799b777402",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.015",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-queensland-limited/18906e88-5c03-ee11-8f6e-00224814d330",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "NEW_CUSTOMER",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P4M",
+     "flags": [],
+     "key": "b-6240ba4b",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.05",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "4 Month Introductory Special Offer for new customers only for $10000 and over. Introductory Special Offer (available for a limited time only) Accounts opened from 15/03/2023. Interest rates are variable rates and are subject to change at any time without notice. Interest rates are calculated daily and paid monthly. Balances greater than $5000000 are subject to approval"
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business WebSavings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.cds.boq.com.au/cds-au/v1/banking/products/18906e88-5c03-ee11-8f6e-00224814d330",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "19906e88-5c03-ee11-8f6e-00224814d330": {
+   "bank_id": "bank-of-queensland-limited",
+   "bank_name": "Bank of Queensland Limited",
+   "bank_page": "https://www.boq.com.au/personal/banking/savings-and-term-deposits/smart-saver",
+   "bank_terms_page": "https://www.boq.com.au/personal/help-and-support/forms-and-important-information/terms-and-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Enjoy bonus interest each month when you meet the criteria. Simply deposit a minimum of $1,000 into your linked Everyday Account from an external bank account (cash and cheques excluded) and make 5 eligible transactions to save faster!"
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $1,000 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "1000"
+      },
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_PURCHASES",
+       "kind": "monthly",
+       "label": "Make at least 5 eligible purchases in the month",
+       "source": "cdr",
+       "type": "MIN_PURCHASES",
+       "unit": "COUNT",
+       "value": "5"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "OTHER_ACCOUNT_INVOLVED",
+      "DEPOSIT_SOURCE_IN_TEXT"
+     ],
+     "key": "b-2a95e5a9",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "1000"
+      },
+      {
+       "type": "MIN_PURCHASES",
+       "value": "5"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "WHOLE_BALANCE",
+       "min": "1",
+       "rate": "0.058",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "$1000 deposited per month + 5 eligible transactions",
+      "Bonus rate applies if Bonus Criteria is met. Otherwise only base rate (0.05%) will apply"
+     ]
+    }
+   ],
+   "brand_label": "Bank of Queensland",
+   "cdr_product_id": "19906e88-5c03-ee11-8f6e-00224814d330",
+   "checklist_status": "needs_override",
+   "content_hash": "e913afb9204ff9bf",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.058",
+    "total_rate": "0.0585",
+    "total_withheld_reason": null
+   },
+   "id": "bank-of-queensland-limited/19906e88-5c03-ee11-8f6e-00224814d330",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 36,
+   "name": "Smart Saver Account",
+   "other_rates": [],
+   "review_flags": [
+    "DEPOSIT_SOURCE_IN_TEXT",
+    "OTHER_ACCOUNT_INVOLVED"
+   ],
+   "source_url": "https://api.cds.boq.com.au/cds-au/v1/banking/products/19906e88-5c03-ee11-8f6e-00224814d330",
+   "terms_hash": "3fc4a61a737fad97"
+  },
+  "1a906e88-5c03-ee11-8f6e-00224814d330": {
+   "bank_id": "bank-of-queensland-limited",
+   "bank_name": "Bank of Queensland Limited",
+   "bank_page": "https://www.boq.com.au/personal/banking/savings-and-term-deposits/simple-saver",
+   "bank_terms_page": "https://www.boq.com.au/content/dam/boq/mobile-app/boq-app/files/myboq-deposit-accounts-general-terms-and-conditions.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "5000000",
+     "method": "WHOLE_BALANCE",
+     "min": "1",
+     "rate": "0.052",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "5000000.01",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of Queensland",
+   "cdr_product_id": "1a906e88-5c03-ee11-8f6e-00224814d330",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "7e1901b36fd84c0a",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.052",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-queensland-limited/1a906e88-5c03-ee11-8f6e-00224814d330",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "duration": null,
+     "flags": [
+      "INTRO_LENGTH_ONLY_IN_TEXT",
+      "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+     ],
+     "key": "b-0b6ae2ee",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0055",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "For newly opened accounts, 0.55% will be applied to the account for the first 4 months."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": 14,
+   "name": "Simple Saver Account",
+   "other_rates": [],
+   "review_flags": [
+    "INTRO_LENGTH_ONLY_IN_TEXT",
+    "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+   ],
+   "source_url": "https://api.cds.boq.com.au/cds-au/v1/banking/products/1a906e88-5c03-ee11-8f6e-00224814d330",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "1c906e88-5c03-ee11-8f6e-00224814d330": {
+   "bank_id": "bank-of-queensland-limited",
+   "bank_name": "Bank of Queensland Limited",
+   "bank_page": "https://www.boq.com.au/personal/banking/savings-and-term-deposits/future-saver",
+   "bank_terms_page": "https://www.boq.com.au/content/dam/boq/mobile-app/boq-app/files/myboq-deposit-accounts-general-terms-and-conditions.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Enjoy bonus interest each month when you meet the criteria. Simply deposit a minimum of $1,000 into your linked Everyday Account from an external bank account (cash and cheques excluded) and make 5 eligible transactions to save faster!"
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $1,000 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "1000"
+      },
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_PURCHASES",
+       "kind": "monthly",
+       "label": "Make at least 5 eligible purchases in the month",
+       "source": "cdr",
+       "type": "MIN_PURCHASES",
+       "unit": "COUNT",
+       "value": "5"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "OTHER_ACCOUNT_INVOLVED",
+      "DEPOSIT_SOURCE_IN_TEXT"
+     ],
+     "key": "b-2a95e5a9",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "1000"
+      },
+      {
+       "type": "MIN_PURCHASES",
+       "value": "5"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "50000",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.062",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "250000",
+       "method": "WHOLE_BALANCE",
+       "min": "50001",
+       "rate": "0.035",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "If Bonus Criteria ($1000 deposited per month + 5 eligible transactions) met. Otherwise only base rate (0.05%) will apply."
+     ]
+    }
+   ],
+   "brand_label": "Bank of Queensland",
+   "cdr_product_id": "1c906e88-5c03-ee11-8f6e-00224814d330",
+   "checklist_status": "needs_override",
+   "content_hash": "c91b9a369cdff978",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.062",
+    "total_rate": "0.0625",
+    "total_withheld_reason": null
+   },
+   "id": "bank-of-queensland-limited/1c906e88-5c03-ee11-8f6e-00224814d330",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 35,
+   "min_age": 14,
+   "name": "Future Saver Account",
+   "other_rates": [],
+   "review_flags": [
+    "DEPOSIT_SOURCE_IN_TEXT",
+    "OTHER_ACCOUNT_INVOLVED"
+   ],
+   "source_url": "https://api.cds.boq.com.au/cds-au/v1/banking/products/1c906e88-5c03-ee11-8f6e-00224814d330",
+   "terms_hash": "b4f6119f470e9b31"
+  },
+  "b2176288-5c03-ee11-8f6e-00224814dce7": {
+   "bank_id": "bank-of-queensland-limited",
+   "bank_name": "Bank of Queensland Limited",
+   "bank_page": "https://www.boq.com.au/business/business-bank-accounts/savings-and-investment-accounts/superannuation-savings-account",
+   "bank_terms_page": "https://www.boq.com.au/important-information/terms-and-conditions",
+   "base_rates": [
+    {
+     "bank_wording": "Variable base rate",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.01",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of Queensland",
+   "cdr_product_id": "b2176288-5c03-ee11-8f6e-00224814dce7",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "146fdb8cbf803340",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.01",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-queensland-limited/b2176288-5c03-ee11-8f6e-00224814dce7",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "NEW_CUSTOMER",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P4M",
+     "flags": [],
+     "key": "b-cb55847a",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "10000",
+       "rate": "0.0335",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "4 Month Introductory Special Offer for new customers only, for $10,000 and over. Interest rates are variable rates and are subject to change at any time without notice. Interest rates are calculated daily and paid monthly. Balances greater than $5,000,000 are subject to approval"
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Superannuation Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.cds.boq.com.au/cds-au/v1/banking/products/b2176288-5c03-ee11-8f6e-00224814dce7",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "b5176288-5c03-ee11-8f6e-00224814dce7": {
+   "bank_id": "bank-of-queensland-limited",
+   "bank_name": "Bank of Queensland Limited",
+   "bank_page": "https://www.boq.com.au/personal/banking/savings-and-term-deposits/kids-savings-account",
+   "bank_terms_page": "https://www.boq.com.au/content/dam/boq/files/terms-and-conditions/personal/deposit-products-terms-and-conditions.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Variable Base Rate",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "It's never too early to teach kids to save! Encourage the right saving behaviour for children under 14 with a children's savings account held in their name. Make one withdrawal a month and still earn Bonus Interest variable rate. Start earning high interest from the first dollar. Deposit only access for the linked child. Manage the account on your internet banking."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no more than 1 withdrawal in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "1"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "DEPOSIT_RULE_ONLY_IN_TEXT",
+      "DIFFERS_BY_AGE",
+      "OTHER_ACCOUNT_INVOLVED",
+      "RATE_MAY_BE_A_TOTAL"
+     ],
+     "key": "b-50573bd1",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "4999",
+       "method": "WHOLE_BALANCE",
+       "min": "1",
+       "rate": "0.0125",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "49999",
+       "method": "WHOLE_BALANCE",
+       "min": "5000",
+       "rate": "0.0125",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "50000",
+       "rate": "0.0125",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Total interest rate will be 1.25% p.a. (1.20% p.a. Bonus Interest + 0.05% p.a. Variable base rate) if no more than one (1) withdrawal is made during a calendar month. Calculated daily and paid monthly.",
+      "Calculated daily and paid monthly."
+     ]
+    }
+   ],
+   "brand_label": "Bank of Queensland",
+   "cdr_product_id": "b5176288-5c03-ee11-8f6e-00224814dce7",
+   "checklist_status": "needs_override",
+   "content_hash": "c02c4b436eea93c8",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.0125",
+    "total_rate": null,
+    "total_withheld_reason": "bonus_may_already_be_a_total"
+   },
+   "id": "bank-of-queensland-limited/b5176288-5c03-ee11-8f6e-00224814dce7",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 14,
+   "min_age": null,
+   "name": "Kids Savings Account",
+   "other_rates": [],
+   "review_flags": [
+    "DEPOSIT_RULE_ONLY_IN_TEXT",
+    "DIFFERS_BY_AGE",
+    "OTHER_ACCOUNT_INVOLVED",
+    "RATE_MAY_BE_A_TOTAL"
+   ],
+   "source_url": "https://api.cds.boq.com.au/cds-au/v1/banking/products/b5176288-5c03-ee11-8f6e-00224814dce7",
+   "terms_hash": "56129d1579da889e"
+  }
+ }
+}

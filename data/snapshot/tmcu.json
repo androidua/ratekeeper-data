@@ -1,0 +1,380 @@
+{
+ "bank_name": "TMCU",
+ "normaliser_version": 1,
+ "products": {
+  "CHRISTMAS_CLUB_ACCOUNT": {
+   "bank_id": "tmcu",
+   "bank_name": "TMCU",
+   "bank_page": "https://www.transportmutual.com.au/banking/savings-accounts/christmas-club-account/",
+   "bank_terms_page": "https://www.transportmutual.com.au/banking/savings-accounts/christmas-club-account/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "TRANSPORT MUTUAL CREDIT UNION LTD",
+   "cdr_product_id": "CHRISTMAS_CLUB_ACCOUNT",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "3727b01e01ce2038",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.03",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "tmcu/CHRISTMAS_CLUB_ACCOUNT",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "CHRISTMAS CLUB ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://banking.transportmutual.com.au/OpenBanking/cds-au/v1/banking/products/CHRISTMAS_CLUB_ACCOUNT",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "KIDS_SAVER_ACCOUNT": {
+   "bank_id": "tmcu",
+   "bank_name": "TMCU",
+   "bank_page": "https://www.transportmutual.com.au/banking/savings-accounts/kids-saver-high-interest-account/",
+   "bank_terms_page": "https://www.transportmutual.com.au/banking/savings-accounts/kids-saver-high-interest-account/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "10000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "PER_TIER",
+     "min": "10000.01",
+     "rate": "0.0002",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.00045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.00075",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "TRANSPORT MUTUAL CREDIT UNION LTD",
+   "cdr_product_id": "KIDS_SAVER_ACCOUNT",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "fa05ff67f5058a7c",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.035",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "tmcu/KIDS_SAVER_ACCOUNT",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 17,
+   "min_age": null,
+   "name": "KIDS SAVER ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://banking.transportmutual.com.au/OpenBanking/cds-au/v1/banking/products/KIDS_SAVER_ACCOUNT",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "MULTI-ACCESS_ACCOUNT": {
+   "bank_id": "tmcu",
+   "bank_name": "TMCU",
+   "bank_page": "https://www.transportmutual.com.au/banking/transaction-accounts/multi-access-account/",
+   "bank_terms_page": "https://www.transportmutual.com.au/media/2907/account-access-facility-conditions-of-use-2025.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.00015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0002",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.00045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.00075",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "TRANSPORT MUTUAL CREDIT UNION LTD",
+   "cdr_product_id": "MULTI-ACCESS_ACCOUNT",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "a9837bd081800140",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.00015",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "tmcu/MULTI-ACCESS_ACCOUNT",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "MULTI-ACCESS ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://banking.transportmutual.com.au/OpenBanking/cds-au/v1/banking/products/MULTI-ACCESS_ACCOUNT",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S50_BUSINESS_ACCOUNT": {
+   "bank_id": "tmcu",
+   "bank_name": "TMCU",
+   "bank_page": "https://www.transportmutual.com.au/banking/transaction-accounts/business-account/",
+   "bank_terms_page": "https://www.transportmutual.com.au/media/2907/account-access-facility-conditions-of-use-2025.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.00015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0002",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.00045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.00075",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "TRANSPORT MUTUAL CREDIT UNION LTD",
+   "cdr_product_id": "S50_BUSINESS_ACCOUNT",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "b4c421fb8dcdd442",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.00015",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "tmcu/S50_BUSINESS_ACCOUNT",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "BUSINESS ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://banking.transportmutual.com.au/OpenBanking/cds-au/v1/banking/products/S50_BUSINESS_ACCOUNT",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S7_REDIFUND_ACCOUNT": {
+   "bank_id": "tmcu",
+   "bank_name": "TMCU",
+   "bank_page": "https://www.transportmutual.com.au/banking/savings-accounts/redifund-account/",
+   "bank_terms_page": "https://www.transportmutual.com.au/media/2907/account-access-facility-conditions-of-use-2025.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.00015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0105",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "24999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.011",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "25000",
+     "rate": "0.0115",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.012",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "100000",
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.0235",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "TRANSPORT MUTUAL CREDIT UNION LTD",
+   "cdr_product_id": "S7_REDIFUND_ACCOUNT",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "ddec49b325978991",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.00015",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "tmcu/S7_REDIFUND_ACCOUNT",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "REDIFUND ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://banking.transportmutual.com.au/OpenBanking/cds-au/v1/banking/products/S7_REDIFUND_ACCOUNT",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S8_PREMIUM_SAVERS_ACCOUNT": {
+   "bank_id": "tmcu",
+   "bank_name": "TMCU",
+   "bank_page": "https://www.transportmutual.com.au/banking/savings-accounts/premium-savers-account/",
+   "bank_terms_page": "https://www.transportmutual.com.au/media/2907/account-access-facility-conditions-of-use-2025.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.00015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "TRANSPORT MUTUAL CREDIT UNION LTD",
+   "cdr_product_id": "S8_PREMIUM_SAVERS_ACCOUNT",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "cc664e3510fd82e4",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.00015",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "tmcu/S8_PREMIUM_SAVERS_ACCOUNT",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "PREMIUM SAVERS ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://banking.transportmutual.com.au/OpenBanking/cds-au/v1/banking/products/S8_PREMIUM_SAVERS_ACCOUNT",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

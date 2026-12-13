@@ -1,0 +1,351 @@
+{
+ "bank_name": "Defence Bank",
+ "normaliser_version": 1,
+ "products": {
+  "110": {
+   "bank_id": "defence-bank",
+   "bank_name": "Defence Bank",
+   "bank_page": "https://www.defencebank.com.au/banking/savings-accounts/max-esaver/",
+   "bank_terms_page": "https://www.defencebank.com.au/tools-and-advice/legal-and-compliance/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily on the closing balance and credited on the last day of each month.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-4ace67d3",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0565",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "If a deposit is made during the month with no withdrawals, the bonus rate applies to the balance for that month.",
+      "Interest is calculated daily on the closing balance and credited on the last day of each month."
+     ]
+    }
+   ],
+   "brand_label": "Defence Bank Limited",
+   "cdr_product_id": "110",
+   "checklist_status": "needs_override",
+   "content_hash": "e2396256104bbffc",
+   "customer_type": "personal",
+   "effective_from": "2026-04-01T00:00:00.000+11:00",
+   "effective_to": "2029-12-31T00:00:00.000+11:00",
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.0565",
+    "total_rate": "0.0575",
+    "total_withheld_reason": null
+   },
+   "id": "defence-bank/110",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Max E Saver",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://product.defencebank.com.au/cds-au/v1/banking/products/110",
+   "terms_hash": "1bddb1afa882b33b"
+  },
+  "111": {
+   "bank_id": "defence-bank",
+   "bank_name": "Defence Bank",
+   "bank_page": "https://www.defencebank.com.au/banking/savings-accounts/kids-club-account/",
+   "bank_terms_page": "https://www.defencebank.com.au/tools-and-advice/legal-and-compliance/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily on the closing balance and credited on 31 March each year.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Defence Bank Limited",
+   "cdr_product_id": "111",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "8da7068e6f033cef",
+   "customer_type": "business",
+   "effective_from": "2026-04-01T00:00:00.000+11:00",
+   "effective_to": "2029-12-31T00:00:00.000+11:00",
+   "headline": {
+    "base_rate": "0.055",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "defence-bank/111",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 11,
+   "min_age": null,
+   "name": "Kids Club Savings",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://product.defencebank.com.au/cds-au/v1/banking/products/111",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "117": {
+   "bank_id": "defence-bank",
+   "bank_name": "Defence Bank",
+   "bank_page": "https://www.defencebank.com.au/banking/savings-accounts/isaver/",
+   "bank_terms_page": "https://www.defencebank.com.au/tools-and-advice/legal-and-compliance/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily on the closing balance and credited on the last day of each month.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Defence Bank Limited",
+   "cdr_product_id": "117",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "aaaeee2abca75f88",
+   "customer_type": "personal",
+   "effective_from": "2026-04-01T00:00:00.000+11:00",
+   "effective_to": "2029-12-31T00:00:00.000+11:00",
+   "headline": {
+    "base_rate": "0.005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "defence-bank/117",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [
+      "250000"
+     ],
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "duration": null,
+     "flags": [
+      "INTRO_LENGTH_ONLY_IN_TEXT",
+      "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+     ],
+     "key": "b-fc751f88",
+     "kind": "introductory",
+     "offer_effective_to": "2029-12-31T00:00:00.000+11:00",
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0585",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus rate on new accounts for the first six months up to $250,000",
+      "Interest is calculated daily on the closing balance and credited on the last day of each month."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "iSaver",
+   "other_rates": [],
+   "review_flags": [
+    "INTRO_LENGTH_ONLY_IN_TEXT",
+    "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+   ],
+   "source_url": "https://product.defencebank.com.au/cds-au/v1/banking/products/117",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "119": {
+   "bank_id": "defence-bank",
+   "bank_name": "Defence Bank",
+   "bank_page": "https://www.defencebank.com.au/banking/savings-accounts/salute-account/",
+   "bank_terms_page": "https://www.defencebank.com.au/tools-and-advice/legal-and-compliance/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": "Base variable rate. Account balances above $250,000. The variable rate after 12 months.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0425",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Defence Bank Limited",
+   "cdr_product_id": "119",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "11ba877e2cffa91b",
+   "customer_type": "personal",
+   "effective_from": "2026-04-01T00:00:00.000+11:00",
+   "effective_to": "2029-12-31T00:00:00.000+11:00",
+   "headline": {
+    "base_rate": "0.0425",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "defence-bank/119",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "duration": null,
+     "flags": [
+      "INTRO_LENGTH_ONLY_IN_TEXT",
+      "WELCOME_OFFER_PUBLISHED_AS_BONUS",
+      "INTRO_RATE_MAY_BE_A_TOTAL"
+     ],
+     "key": "b-b80d0f5e",
+     "kind": "introductory",
+     "offer_effective_to": "2029-12-31T00:00:00.000+11:00",
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.06",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus rate is the total rate payable for the first 12 months."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Salute Account",
+   "other_rates": [],
+   "review_flags": [
+    "INTRO_LENGTH_ONLY_IN_TEXT",
+    "INTRO_RATE_MAY_BE_A_TOTAL",
+    "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+   ],
+   "source_url": "https://product.defencebank.com.au/cds-au/v1/banking/products/119",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "122": {
+   "bank_id": "defence-bank",
+   "bank_name": "Defence Bank",
+   "bank_page": "https://www.defencebank.com.au/banking/savings-accounts/cadet-saver/",
+   "bank_terms_page": "https://www.defencebank.com.au/tools-and-advice/legal-and-compliance/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Defence Bank Limited",
+   "cdr_product_id": "122",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "ce17b90e2869d625",
+   "customer_type": "personal",
+   "effective_from": "2026-04-01T00:00:00.000+11:00",
+   "effective_to": "2029-12-31T00:00:00.000+11:00",
+   "headline": {
+    "base_rate": "0.055",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "defence-bank/122",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 17,
+   "min_age": 12,
+   "name": "Cadet Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://product.defencebank.com.au/cds-au/v1/banking/products/122",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "123": {
+   "bank_id": "defence-bank",
+   "bank_name": "Defence Bank",
+   "bank_page": "https://www.defencebank.com.au/banking/savings-accounts/teen-saver/",
+   "bank_terms_page": "https://www.defencebank.com.au/tools-and-advice/legal-and-compliance/disclosure-documents/",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily on the closing balance and credited on 31 March each year.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Defence Bank Limited",
+   "cdr_product_id": "123",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "9eeab8b5afbb0676",
+   "customer_type": "personal",
+   "effective_from": "2026-04-01T00:00:00.000+11:00",
+   "effective_to": "2029-12-31T00:00:00.000+11:00",
+   "headline": {
+    "base_rate": "0.055",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "defence-bank/123",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 17,
+   "min_age": 12,
+   "name": "Teen Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://product.defencebank.com.au/cds-au/v1/banking/products/123",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

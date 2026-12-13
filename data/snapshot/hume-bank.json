@@ -1,0 +1,488 @@
+{
+ "bank_name": "Hume Bank",
+ "normaliser_version": 1,
+ "products": {
+  "S12V1": {
+   "bank_id": "hume-bank",
+   "bank_name": "Hume Bank",
+   "bank_page": "https://www.humebank.com.au/everyday/retirement-account/",
+   "bank_terms_page": "https://www.humebank.com.au/tools-help/product-tcs/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "49999.01",
+     "rate": "0.0255",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.0355",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HUME BANK LIMITED",
+   "cdr_product_id": "S12V1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "213302b9019ebff8",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0225",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "hume-bank/S12V1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Retirement Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibankob.humebank.com.au/OpenBanking/cds-au/v1/banking/products/S12V1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S15V1": {
+   "bank_id": "hume-bank",
+   "bank_name": "Hume Bank",
+   "bank_page": "https://www.humebank.com.au/savings/reward-saver-account/",
+   "bank_terms_page": "https://www.humebank.com.au/tools-help/product-tcs/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Long Term savings account with bonus for each month you deposit $10 without any withdrawals"
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $10 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "10"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "WITHDRAWAL_RULE_ONLY_IN_TEXT"
+     ],
+     "key": "b-9bdac17a",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "10"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0554",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Simple deposit a minimum of $10 per month to earn bonus interest"
+     ]
+    }
+   ],
+   "brand_label": "HUME BANK LIMITED",
+   "cdr_product_id": "S15V1",
+   "checklist_status": "needs_override",
+   "content_hash": "a24ae296164c8e74",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": "0.0554",
+    "total_rate": "0.0555",
+    "total_withheld_reason": null
+   },
+   "id": "hume-bank/S15V1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 12,
+   "name": "Reward Saver",
+   "other_rates": [],
+   "review_flags": [
+    "WITHDRAWAL_RULE_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://ibankob.humebank.com.au/OpenBanking/cds-au/v1/banking/products/S15V1",
+   "terms_hash": "4906b9b34753c4e1"
+  },
+  "S16V1": {
+   "bank_id": "hume-bank",
+   "bank_name": "Hume Bank",
+   "bank_page": "https://www.humebank.com.au/community/community-link-account/",
+   "bank_terms_page": "https://www.humebank.com.au/tools-help/product-tcs/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HUME BANK LIMITED",
+   "cdr_product_id": "S16V1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "2d7b625c8a8ae4a7",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "hume-bank/S16V1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Community Link",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibankob.humebank.com.au/OpenBanking/cds-au/v1/banking/products/S16V1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S18V1": {
+   "bank_id": "hume-bank",
+   "bank_name": "Hume Bank",
+   "bank_page": "https://www.humebank.com.au/business/business-isave-account/",
+   "bank_terms_page": "https://www.humebank.com.au/tools-help/product-tcs/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.034",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HUME BANK LIMITED",
+   "cdr_product_id": "S18V1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "9bb9a2764cf486ef",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "hume-bank/S18V1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business iSave",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibankob.humebank.com.au/OpenBanking/cds-au/v1/banking/products/S18V1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S19V1": {
+   "bank_id": "hume-bank",
+   "bank_name": "Hume Bank",
+   "bank_page": "https://www.humebank.com.au/savings/isave-account/",
+   "bank_terms_page": "https://www.humebank.com.au/tools-help/product-tcs/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HUME BANK LIMITED",
+   "cdr_product_id": "S19V1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "f5a42e3e6f994ebb",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0375",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "hume-bank/S19V1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 12,
+   "name": "iSave",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibankob.humebank.com.au/OpenBanking/cds-au/v1/banking/products/S19V1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S20V1": {
+   "bank_id": "hume-bank",
+   "bank_name": "Hume Bank",
+   "bank_page": "https://www.humebank.com.au/business/professional-cash-management-account/",
+   "bank_terms_page": "https://www.humebank.com.au/tools-help/product-tcs/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0485",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HUME BANK LIMITED",
+   "cdr_product_id": "S20V1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "c6a8d80c38c0f7d1",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0485",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "hume-bank/S20V1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Hume Bank SMSF Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibankob.humebank.com.au/OpenBanking/cds-au/v1/banking/products/S20V1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S2V1": {
+   "bank_id": "hume-bank",
+   "bank_name": "Hume Bank",
+   "bank_page": "https://www.humebank.com.au/savings/clancy-koala-account/",
+   "bank_terms_page": "https://www.humebank.com.au/tools-help/product-tcs/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $10 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "10"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-9bdac17a",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0554",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Simple deposit a minimum of $10 per month to earn bonus interest"
+     ]
+    }
+   ],
+   "brand_label": "HUME BANK LIMITED",
+   "cdr_product_id": "S2V1",
+   "checklist_status": "structured",
+   "content_hash": "10f41fec934f50db",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": "0.0554",
+    "total_rate": "0.0555",
+    "total_withheld_reason": null
+   },
+   "id": "hume-bank/S2V1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 12,
+   "min_age": null,
+   "name": "Clancy Koala",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibankob.humebank.com.au/OpenBanking/cds-au/v1/banking/products/S2V1",
+   "terms_hash": "5f321cf1856919a5"
+  },
+  "S3V1": {
+   "bank_id": "hume-bank",
+   "bank_name": "Hume Bank",
+   "bank_page": "https://www.humebank.com.au/business/tax-manager-account/",
+   "bank_terms_page": "https://www.humebank.com.au/tools-help/product-tcs/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HUME BANK LIMITED",
+   "cdr_product_id": "S3V1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "cfdd1ba969e28b44",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "hume-bank/S3V1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Tax Manager",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibankob.humebank.com.au/OpenBanking/cds-au/v1/banking/products/S3V1",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S9V1": {
+   "bank_id": "hume-bank",
+   "bank_name": "Hume Bank",
+   "bank_page": "https://www.humebank.com.au/business/bank-accounts/business-account",
+   "bank_terms_page": "https://www.humebank.com.au/tools-help/product-tcs/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "HUME BANK LIMITED",
+   "cdr_product_id": "S9V1",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "23d40b36f767de00",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "hume-bank/S9V1",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ibankob.humebank.com.au/OpenBanking/cds-au/v1/banking/products/S9V1",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

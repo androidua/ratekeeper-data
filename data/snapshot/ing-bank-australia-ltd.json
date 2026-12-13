@@ -1,0 +1,385 @@
+{
+ "bank_name": "ING BANK (Australia) Ltd",
+ "normaliser_version": 1,
+ "products": {
+  "2aeb8d10-5633-4c68-a1e5-0cd1e4ed7b1a": {
+   "bank_id": "ing-bank-australia-ltd",
+   "bank_name": "ING BANK (Australia) Ltd",
+   "bank_page": "https://www.ing.com.au/business/business-optimiser.html",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "ING",
+   "cdr_product_id": "2aeb8d10-5633-4c68-a1e5-0cd1e4ed7b1a",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "14c2a8f013378a97",
+   "customer_type": "business",
+   "effective_from": "2004-03-31T23:00:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0035",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "ing-bank-australia-ltd/2aeb8d10-5633-4c68-a1e5-0cd1e4ed7b1a",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [
+      {
+       "bank_wording": "For the first six months, for new customers, on balances up to $1million.",
+       "cdr_type": "NEW_ACCOUNTS",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P6M",
+     "flags": [],
+     "key": "b-442d8187",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": "1000000",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.0075",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "For the first six months, for new customers, on balances up to $1million."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Business Optimiser",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://id.ob.ing.com.au/cds-au/v1/banking/products/2aeb8d10-5633-4c68-a1e5-0cd1e4ed7b1a",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "68a5c23f-36d8-42fe-b55b-a4849b815448": {
+   "bank_id": "ing-bank-australia-ltd",
+   "bank_name": "ING BANK (Australia) Ltd",
+   "bank_page": "https://www.ing.com.au/savings/savings-booster.html",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0275",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Grow your account balance by at least $100 this month (not including any interest earned).",
+       "cdr_type": "DEPOSIT_BALANCE_INCREASED",
+       "kind": "monthly",
+       "label": "Grow your balance by at least $100 in the month, not counting interest",
+       "source": "cdr",
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "unit": "AUD",
+       "value": "100"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-da15d07c",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "500000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0315",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Grow your account balance by at least $100 this month (not including any interest earned). Eligibility is assessed at the end of the month."
+     ]
+    }
+   ],
+   "brand_label": "ING",
+   "cdr_product_id": "68a5c23f-36d8-42fe-b55b-a4849b815448",
+   "checklist_status": "structured",
+   "content_hash": "a95b22a4fae79e1c",
+   "customer_type": "personal",
+   "effective_from": "2026-07-26T23:00:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0275",
+    "bonus_rate": "0.0315",
+    "total_rate": "0.059",
+    "total_withheld_reason": null
+   },
+   "id": "ing-bank-australia-ltd/68a5c23f-36d8-42fe-b55b-a4849b815448",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [
+      {
+       "bank_wording": "This offer applies to new accounts opened within the first four months.",
+       "cdr_type": "NEW_ACCOUNTS",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P1M",
+     "flags": [
+      "INTRO_LENGTH_DISAGREES_WITH_TEXT"
+     ],
+     "key": "b-de3d31d3",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": "500000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.006",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "On balances up to $500,000, if you haven't previously held a personal savings account with ING, for a period of 4 months from the date of account opening. The Welcome rate applies in addition to the Base rate and, if applicable, the Boost rate."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Savings Booster",
+   "other_rates": [],
+   "review_flags": [
+    "INTRO_LENGTH_DISAGREES_WITH_TEXT"
+   ],
+   "source_url": "https://id.ob.ing.com.au/cds-au/v1/banking/products/68a5c23f-36d8-42fe-b55b-a4849b815448",
+   "terms_hash": "1be742238c6f4966"
+  },
+  "98290a00-39c5-4157-82ce-e725e305237b": {
+   "bank_id": "ing-bank-australia-ltd",
+   "bank_name": "ING BANK (Australia) Ltd",
+   "bank_page": "https://www.ing.com.au/savings/savings-accelerator.html",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.053",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Applies to portion of account balance, not entire account balance.",
+     "max": "500000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.053",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Applies to portion of account balance, not entire account balance.",
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "500000.01",
+     "rate": "0.053",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Applies to portion of account balance, not entire account balance.",
+     "max": "5000000",
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.032",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "ING",
+   "cdr_product_id": "98290a00-39c5-4157-82ce-e725e305237b",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d275adbffd0a5756",
+   "customer_type": "personal",
+   "effective_from": "2008-09-28T23:00:00.000Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.053",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "ing-bank-australia-ltd/98290a00-39c5-4157-82ce-e725e305237b",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Savings Accelerator",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://id.ob.ing.com.au/cds-au/v1/banking/products/98290a00-39c5-4157-82ce-e725e305237b",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "b7bb9da4-3913-484c-8d2d-3fc99b9b4a72": {
+   "bank_id": "ing-bank-australia-ltd",
+   "bank_name": "ING BANK (Australia) Ltd",
+   "bank_page": "https://www.ing.com.au/savings/savings-maximiser.html",
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [
+      "100000"
+     ],
+     "bonus_paid": "next_month",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "For customers who also have an Orange Everyday bank account and do this each month: Grow their nominated Savings Maximiser balance (excluding interest earned for the current month).",
+       "cdr_type": "DEPOSIT_BALANCE_INCREASED",
+       "kind": "monthly",
+       "label": "Have a higher balance at the end of the month, not counting interest",
+       "source": "cdr",
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "unit": "AUD",
+       "value": "0.01"
+      },
+      {
+       "bank_wording": "For customers who also have an Orange Everyday bank account and do this each month: Deposit at least $1,000 from an external source to an Orange Everyday, Savings Maximiser, Savings Accelerator, Personal Term Deposit, ING Personal Loan or ING Home Loan in your name.",
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $1,000 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "1000"
+      },
+      {
+       "bank_wording": "For customers who also have an Orange Everyday bank account and do this each month: Make 5 or more settled (not pending) eligible ING card purchases",
+       "cdr_type": "MIN_PURCHASES",
+       "kind": "monthly",
+       "label": "Make at least 5 eligible purchases in the month",
+       "source": "cdr",
+       "type": "MIN_PURCHASES",
+       "unit": "COUNT",
+       "value": "5"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": "P1M",
+     "flags": [
+      "PAID_NEXT_MONTH_IN_TEXT",
+      "DEPOSIT_SOURCE_IN_TEXT",
+      "OTHER_ACCOUNT_INVOLVED",
+      "BALANCE_CAP_ONLY_IN_TEXT"
+     ],
+     "key": "b-7310a4fd",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "value": "0.01"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "1000",
+       "rate": "0.0599",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "When the criteria is met in a calendar month, the benefits and additional variable rate will apply in the next calendar month. Available on one account for balances up to $100,000."
+     ]
+    }
+   ],
+   "brand_label": "ING",
+   "cdr_product_id": "b7bb9da4-3913-484c-8d2d-3fc99b9b4a72",
+   "checklist_status": "needs_override",
+   "content_hash": "8545e6ec6b5d109b",
+   "customer_type": "personal",
+   "effective_from": "1999-08-01T23:00:00.000Z",
+   "effective_to": "2026-11-30T14:00:00.000Z",
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": "0.0599",
+    "total_rate": "0.06",
+    "total_withheld_reason": null
+   },
+   "id": "ing-bank-australia-ltd/b7bb9da4-3913-484c-8d2d-3fc99b9b4a72",
+   "intro_rates": [],
+   "listed": false,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Savings Maximiser",
+   "other_rates": [],
+   "review_flags": [
+    "BALANCE_CAP_ONLY_IN_TEXT",
+    "DEPOSIT_SOURCE_IN_TEXT",
+    "OTHER_ACCOUNT_INVOLVED",
+    "PAID_NEXT_MONTH_IN_TEXT"
+   ],
+   "source_url": "https://id.ob.ing.com.au/cds-au/v1/banking/products/b7bb9da4-3913-484c-8d2d-3fc99b9b4a72",
+   "terms_hash": "bcaa3ea64cec01cc"
+  }
+ }
+}

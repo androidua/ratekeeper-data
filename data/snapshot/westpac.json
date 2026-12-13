@@ -1,0 +1,953 @@
+{
+ "bank_name": "Westpac",
+ "normaliser_version": 1,
+ "products": {
+  "SavBump": {
+   "bank_id": "westpac",
+   "bank_name": "Westpac",
+   "bank_page": "https://www.westpac.com.au/bank-accounts/savings-accounts/bump",
+   "bank_terms_page": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/pb/PersonalAccounts-tandc.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0175",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "DEPOSIT_BALANCE_INCREASED",
+       "kind": "monthly",
+       "label": "Have a higher balance at the end of the month, not counting interest",
+       "source": "cdr",
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "unit": "AUD",
+       "value": "0.01"
+      },
+      {
+       "bank_wording": "Make at least one eligible deposit. Interest paid into the account doesn't count",
+       "cdr_type": "MIN_DEPOSITS",
+       "kind": "monthly",
+       "label": "Make at least 1 deposit in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSITS",
+       "unit": "COUNT",
+       "value": "1"
+      }
+     ],
+     "deadline": "last_business_day",
+     "deadline_source": "bank_wording",
+     "duration": "P1M",
+     "flags": [
+      "DEADLINE_IN_TEXT"
+     ],
+     "key": "b-e0a1fe71",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "value": "0.01"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.038",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Account balance must not fall below $0 at any time. Make at least one eligible deposit. Interest paid into the account doesn't count. Account balance on the last business day of the month is higher than the account balance on the last business day of the previous month. Interest is calculated daily on your account balance up to the second last business day of the month. Interest is paid into the account on the last business day of the month."
+     ]
+    }
+   ],
+   "brand_label": "Westpac",
+   "cdr_product_id": "SavBump",
+   "checklist_status": "needs_override",
+   "content_hash": "f1da0967c2b1df0e",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0175",
+    "bonus_rate": "0.038",
+    "total_rate": "0.0555",
+    "total_withheld_reason": null
+   },
+   "id": "westpac/SavBump",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 17,
+   "min_age": null,
+   "name": "Bump Savings",
+   "other_rates": [],
+   "review_flags": [
+    "DEADLINE_IN_TEXT"
+   ],
+   "source_url": "https://digital-api.westpac.com.au/cds-au/v1/banking/products/SavBump",
+   "terms_hash": "f4286904e7d7b285"
+  },
+  "SavBusCashRes": {
+   "bank_id": "westpac",
+   "bank_name": "Westpac",
+   "bank_page": "https://www.westpac.com.au/business-banking/savings-accounts/cash-reserve/",
+   "bank_terms_page": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/bb/deposit-accts-bus-customers-tandc.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0065",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0065",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "24999",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.0065",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "25000",
+     "rate": "0.0065",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0095",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "999999",
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1000001",
+     "rate": "0.0165",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Westpac",
+   "cdr_product_id": "SavBusCashRes",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d74a6ceefaccd45e",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0065",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "westpac/SavBusCashRes",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Business Cash Reserve Savings",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://digital-api.westpac.com.au/cds-au/v1/banking/products/SavBusCashRes",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "SavComSolCashRes": {
+   "bank_id": "westpac",
+   "bank_name": "Westpac",
+   "bank_page": "https://www.westpac.com.au/business-banking/savings-accounts/not-for-profit/community-cash-reserve/",
+   "bank_terms_page": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/bb/deposit-accts-bus-customers-tandc.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0065",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0065",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "24999",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.0065",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "WHOLE_BALANCE",
+     "min": "25000",
+     "rate": "0.0065",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999",
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0095",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "999999",
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1000001",
+     "rate": "0.0165",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Westpac",
+   "cdr_product_id": "SavComSolCashRes",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "6c3ffcc67c77f581",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0065",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "westpac/SavComSolCashRes",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Community Solutions Cash Reserve",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://digital-api.westpac.com.au/cds-au/v1/banking/products/SavComSolCashRes",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "SavESaver": {
+   "bank_id": "westpac",
+   "bank_name": "Westpac",
+   "bank_page": "https://www.westpac.com.au/bank-accounts/savings-accounts/esaver",
+   "bank_terms_page": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/pb/PersonalAccounts-tandc.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Westpac",
+   "cdr_product_id": "SavESaver",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "03cef1d6fb7c8fa4",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0125",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "westpac/SavESaver",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "NEW_ACCOUNTS",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P5M",
+     "flags": [],
+     "key": "b-6d722bc8",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0405",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Fixed introductory rate for the first 5 months. Interest is calculated daily on your account balance up to the second last business day of the month. Interest is paid into the account on the last business day of the month. Balances, including deposits made on or after the last business day of the month, won't count towards that month's interest but will count for the next month's interest."
+     ]
+    },
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "NEW_CUSTOMER",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P5M",
+     "flags": [
+      "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+     ],
+     "key": "b-e2193539",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0055",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Opening a Westpac eSaver when you arrive in Australia lets you save with unlimited withdrawals and bonus interest for the first 5 months."
+     ]
+    },
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "ONLINE_ONLY",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P1M",
+     "flags": [
+      "INTRO_LENGTH_DISAGREES_WITH_TEXT",
+      "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+     ],
+     "key": "b-18d59d4a",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0045",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Fixed online bonus rate for the first 5 months for opening online (eligible for new sole applicants). Interest is calculated daily on your account balance up to the second last business day of the month. Interest is paid into the account on the last business day of the month. Balances, including deposits made on or after the last business day of the month, won't count towards that month's interest but will count for the next month's interest."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": 14,
+   "name": "Westpac eSaver",
+   "other_rates": [],
+   "review_flags": [
+    "INTRO_LENGTH_DISAGREES_WITH_TEXT",
+    "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+   ],
+   "source_url": "https://digital-api.westpac.com.au/cds-au/v1/banking/products/SavESaver",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "SavLife": {
+   "bank_id": "westpac",
+   "bank_name": "Westpac",
+   "bank_page": "https://www.westpac.com.au/bank-accounts/savings-accounts/life",
+   "bank_terms_page": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/pb/PersonalAccounts-tandc.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Bonus interest - You could boost savings each month you grow your balance."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "DEPOSIT_BALANCE_INCREASED",
+       "kind": "monthly",
+       "label": "Have a higher balance at the end of the month, not counting interest",
+       "source": "cdr",
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "unit": "AUD",
+       "value": "0.01"
+      },
+      {
+       "bank_wording": "Account balance must not fall below $0 at any time. Make at least one deposit. Interest paid into the account doesn't count. Account balance on the last business day of the month is higher than the account balance on the last business day of the previous month.",
+       "cdr_type": "MIN_DEPOSITS",
+       "kind": "monthly",
+       "label": "Make at least 1 deposit in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSITS",
+       "unit": "COUNT",
+       "value": "1"
+      }
+     ],
+     "deadline": "second_last_business_day",
+     "deadline_source": "bank_wording",
+     "duration": "P1M",
+     "flags": [
+      "DEADLINE_IN_TEXT"
+     ],
+     "key": "b-e0a1fe71",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "value": "0.01"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.054",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Interest is calculated daily on your account balance up to the second last business day of the month. Interest is paid into the account on the last business day of the month."
+     ]
+    },
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "You must make 20 eligible purchases with the debit card linked to your Westpac Choice account",
+       "cdr_type": "MIN_PURCHASES",
+       "kind": "monthly",
+       "label": "Make at least 20 eligible purchases in the month",
+       "source": "cdr",
+       "type": "MIN_PURCHASES",
+       "unit": "COUNT",
+       "value": "20"
+      },
+      {
+       "bank_wording": "On up to $150,000 Spend&Save variable bonus rate.",
+       "cdr_type": "OTHER",
+       "kind": "unknown",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "deadline": "second_last_business_day",
+     "deadline_source": "bank_wording",
+     "duration": "P1M",
+     "flags": [
+      "WITHDRAWAL_RULE_ONLY_IN_TEXT",
+      "GROWTH_RULE_ONLY_IN_TEXT",
+      "FREE_TEXT_CONDITION",
+      "DEADLINE_IN_TEXT",
+      "DIFFERS_BY_AGE",
+      "OTHER_ACCOUNT_INVOLVED"
+     ],
+     "key": "b-27321bd7",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "value": "0.01"
+      },
+      {
+       "type": "MIN_PURCHASES",
+       "value": "20"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "150000",
+       "method": "WHOLE_BALANCE",
+       "min": "1",
+       "rate": "0.007",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Be aged 18-40 with a Westpac Life and Westpac Choice account in your name (Joint accounts are not eligible and only one Spend&Save offer applies per customer). When you turn 41, you'll still be eligible for the Spend&Save bonus during the month you turn 41 but no longer be eligible for the Spend&Save variable bonus rate in the month following your birthday.If you have multiple Westpac Life accounts, only the earliest opened account is eligible for bonus interest. Make at least 20 eligible purchases with the Debit Mastercard linked to your Westpac Choice account. Purchases must be settled (not pending) by 11:59pm Sydney time on the second last business day within a month. Offer may be varied or withdrawn at any time."
+     ]
+    }
+   ],
+   "brand_label": "Westpac",
+   "cdr_product_id": "SavLife",
+   "checklist_status": "needs_override",
+   "content_hash": "4ad5cbffa294b57b",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "several_bonuses"
+   },
+   "id": "westpac/SavLife",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Westpac Life",
+   "other_rates": [],
+   "review_flags": [
+    "DEADLINE_IN_TEXT",
+    "DIFFERS_BY_AGE",
+    "FREE_TEXT_CONDITION",
+    "GROWTH_RULE_ONLY_IN_TEXT",
+    "OTHER_ACCOUNT_INVOLVED",
+    "SEVERAL_BONUSES",
+    "WITHDRAWAL_RULE_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://digital-api.westpac.com.au/cds-au/v1/banking/products/SavLife",
+   "terms_hash": "e70e8692d33d1799"
+  },
+  "TrBusPremiumCashReserve": {
+   "bank_id": "westpac",
+   "bank_name": "Westpac",
+   "bank_page": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/bb/deposit-accts-bus-customers-tandc.pdf",
+   "bank_terms_page": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/bb/deposit-accts-bus-customers-tandc.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "249999",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999",
+     "method": "WHOLE_BALANCE",
+     "min": "250000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "999999",
+     "method": "WHOLE_BALANCE",
+     "min": "500000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "4999999",
+     "method": "WHOLE_BALANCE",
+     "min": "1000000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999999",
+     "method": "WHOLE_BALANCE",
+     "min": "5000000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "10000001",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Westpac",
+   "cdr_product_id": "TrBusPremiumCashReserve",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "af23d1f3cb4e76f1",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "westpac/TrBusPremiumCashReserve",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Premium Cash Reserve",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://digital-api.westpac.com.au/cds-au/v1/banking/products/TrBusPremiumCashReserve",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "TrChoice55": {
+   "bank_id": "westpac",
+   "bank_name": "Westpac",
+   "bank_page": "https://www.westpac.com.au/bank-accounts/55-and-retired",
+   "bank_terms_page": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/pb/PersonalAccounts-tandc.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "9999",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.0215",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "249999",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.025",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.031",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Westpac",
+   "cdr_product_id": "TrChoice55",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "1bb18212a86b1f7d",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "westpac/TrChoice55",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 55,
+   "name": "Westpac 55+ and Retired",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://digital-api.westpac.com.au/cds-au/v1/banking/products/TrChoice55",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "WestpacCashInvestmentAcc": {
+   "bank_id": "westpac",
+   "bank_name": "Westpac",
+   "bank_page": "https://www.westpac.com.au/personal-banking/share-trading/cash-investment-account/",
+   "bank_terms_page": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/pb/Westpac_Cash_Investment_Account_T_C.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "Interest is calculated daily using a tiered interest rate, meaning the particular interest rate that applies to you will depend on the daily closing balance of your Cash Investment Account. Please refer to the link below for information on the interest rates applicable to the Westpac Cash Investment Account.",
+     "max": "9999",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.013",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily using a tiered interest rate, meaning the particular interest rate that applies to you will depend on the daily closing balance of your Cash Investment Account. Please refer to the link below for information on the interest rates applicable to the Westpac Cash Investment Account.",
+     "max": "19999",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.013",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily using a tiered interest rate, meaning the particular interest rate that applies to you will depend on the daily closing balance of your Cash Investment Account. Please refer to the link below for information on the interest rates applicable to the Westpac Cash Investment Account.",
+     "max": "49999",
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.013",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily using a tiered interest rate, meaning the particular interest rate that applies to you will depend on the daily closing balance of your Cash Investment Account. Please refer to the link below for information on the interest rates applicable to the Westpac Cash Investment Account.",
+     "max": "99999",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.013",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily using a tiered interest rate, meaning the particular interest rate that applies to you will depend on the daily closing balance of your Cash Investment Account. Please refer to the link below for information on the interest rates applicable to the Westpac Cash Investment Account.",
+     "max": "249999",
+     "method": "PER_TIER",
+     "min": "100000",
+     "rate": "0.0175",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily using a tiered interest rate, meaning the particular interest rate that applies to you will depend on the daily closing balance of your Cash Investment Account. Please refer to the link below for information on the interest rates applicable to the Westpac Cash Investment Account.",
+     "max": "499999",
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.0245",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily using a tiered interest rate, meaning the particular interest rate that applies to you will depend on the daily closing balance of your Cash Investment Account. Please refer to the link below for information on the interest rates applicable to the Westpac Cash Investment Account.",
+     "max": "999999",
+     "method": "PER_TIER",
+     "min": "500000",
+     "rate": "0.0245",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily using a tiered interest rate, meaning the particular interest rate that applies to you will depend on the daily closing balance of your Cash Investment Account. Please refer to the link below for information on the interest rates applicable to the Westpac Cash Investment Account.",
+     "max": "4999999",
+     "method": "PER_TIER",
+     "min": "1000000",
+     "rate": "0.032",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Interest is calculated daily using a tiered interest rate, meaning the particular interest rate that applies to you will depend on the daily closing balance of your Cash Investment Account. Please refer to the link below for information on the interest rates applicable to the Westpac Cash Investment Account.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000000",
+     "rate": "0.032",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Westpac",
+   "cdr_product_id": "WestpacCashInvestmentAcc",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "480345be27e87555",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.013",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "westpac/WestpacCashInvestmentAcc",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Cash Investment Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://digital-api.westpac.com.au/cds-au/v1/banking/products/WestpacCashInvestmentAcc",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "WestpacNoticeSaver": {
+   "bank_id": "westpac",
+   "bank_name": "Westpac",
+   "bank_page": "https://www.westpac.com.au/business-banking/bank-accounts/notice-saver-lp/",
+   "bank_terms_page": "https://www.westpac.com.au/content/dam/public/wbc/documents/pdf/bb/Westpac_Notice_Saver_Combined_Financial_Services_Guide_and_PDS.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0515",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.03",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.053",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.054",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0375",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Westpac",
+   "cdr_product_id": "WestpacNoticeSaver",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "f9377a083d6bf738",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0375",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "westpac/WestpacNoticeSaver",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Westpac Notice Saver 31, 60 & 90 days",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://digital-api.westpac.com.au/cds-au/v1/banking/products/WestpacNoticeSaver",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "bank_name": "HSBC Bank Australia Limited – Wholesale Banking",
+ "normaliser_version": 1,
+ "products": {
+  "CUA": {
+   "bank_id": "hsbc-bank-australia-limited-wholesale-banking",
+   "bank_name": "HSBC Bank Australia Limited – Wholesale Banking",
+   "bank_page": "https://www.business.hsbc.com.au/-/media/library/markets-selective/australia/pdf/account-product-schedule.pdf",
+   "bank_terms_page": "https://www.business.hsbc.com.au/en-au/form-downloads-and-interest-rates?DCSext.nav=quick-link",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Corporate and Institutional Banking",
+   "cdr_product_id": "CUA",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "e398f2ce943cd3b1",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "hsbc-bank-australia-limited-wholesale-banking/CUA",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Current Account",
+   "other_rates": [
+    {
+     "bank_wording": "0 to 4999999.99",
+     "cdr_rate_type": "FIXED",
+     "rate": "0"
+    },
+    {
+     "bank_wording": "5000000 to 9999999.99",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.006"
+    },
+    {
+     "bank_wording": "10000000 and above",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.014"
+    }
+   ],
+   "review_flags": [
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://public.ob.business.hsbc.com.au/cds-au/v1/banking/products/CUA",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "CUV": {
+   "bank_id": "hsbc-bank-australia-limited-wholesale-banking",
+   "bank_name": "HSBC Bank Australia Limited – Wholesale Banking",
+   "bank_page": null,
+   "bank_terms_page": "https://www.business.hsbc.com.au/en-au/form-downloads-and-interest-rates?DCSext.nav=quick-link",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Corporate and Institutional Banking",
+   "cdr_product_id": "CUV",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "6d88ab472faede40",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "hsbc-bank-australia-limited-wholesale-banking/CUV",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "International Cash Management Account",
+   "other_rates": [
+    {
+     "bank_wording": "0% Rates applicable to USD deposits up to 499999.99",
+     "cdr_rate_type": "FIXED",
+     "rate": "0"
+    },
+    {
+     "bank_wording": "500000 to 9999999.99",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.001"
+    },
+    {
+     "bank_wording": "10000000 and above",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0085"
+    }
+   ],
+   "review_flags": [
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://public.ob.business.hsbc.com.au/cds-au/v1/banking/products/CUV",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

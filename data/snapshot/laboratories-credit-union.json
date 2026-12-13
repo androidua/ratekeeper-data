@@ -1,0 +1,270 @@
+{
+ "bank_name": "Laboratories Credit Union",
+ "normaliser_version": 1,
+ "products": {
+  "S1_On_Call_Savings_Account": {
+   "bank_id": "laboratories-credit-union",
+   "bank_name": "Laboratories Credit Union",
+   "bank_page": "https://lcu.com.au/product/on-call-savings-account/",
+   "bank_terms_page": "https://lcu.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "LCU",
+   "cdr_product_id": "S1_On_Call_Savings_Account",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "bca25af69ac73ffd",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "laboratories-credit-union/S1_On_Call_Savings_Account",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Everyday Transaction Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://internetbanking.lcu.com.au/OpenBanking/cds-au/v1/banking/products/S1_On_Call_Savings_Account",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S33_YOUNG_AND_FREE_ACCOUNT": {
+   "bank_id": "laboratories-credit-union",
+   "bank_name": "Laboratories Credit Union",
+   "bank_page": "https://lcu.com.au/product/young-free-student-account/",
+   "bank_terms_page": "https://lcu.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "10000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.054",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "10000.01",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "LCU",
+   "cdr_product_id": "S33_YOUNG_AND_FREE_ACCOUNT",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "755d47b3324e19e9",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.054",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "laboratories-credit-union/S33_YOUNG_AND_FREE_ACCOUNT",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 25,
+   "min_age": 8,
+   "name": "Young and Free Student Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://internetbanking.lcu.com.au/OpenBanking/cds-au/v1/banking/products/S33_YOUNG_AND_FREE_ACCOUNT",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S34_SAVVY_SAVER_ACCOUNT": {
+   "bank_id": "laboratories-credit-union",
+   "bank_name": "Laboratories Credit Union",
+   "bank_page": "https://lcu.com.au/product/savvy-saver-account/",
+   "bank_terms_page": "https://lcu.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "100000",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "500000.01",
+     "method": "WHOLE_BALANCE",
+     "min": "100000.01",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "1000000.01",
+     "method": "WHOLE_BALANCE",
+     "min": "500000.02",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1000000.02",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Reach your savings goals faster with bonus interest rate by making a minimum deposit of $200 and no withdrawals during the month"
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "200"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "100000",
+       "method": "WHOLE_BALANCE",
+       "min": "0",
+       "rate": "0.0435",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "500000.01",
+       "method": "WHOLE_BALANCE",
+       "min": "100000.01",
+       "rate": "0.0425",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "1000000.01",
+       "method": "WHOLE_BALANCE",
+       "min": "500000.02",
+       "rate": "0.0415",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "1000000.02",
+       "rate": "0.0405",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "LCU",
+   "cdr_product_id": "S34_SAVVY_SAVER_ACCOUNT",
+   "checklist_status": "needs_override",
+   "content_hash": "3631ed510117c9d8",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": "0.0435",
+    "total_rate": "0.0436",
+    "total_withheld_reason": null
+   },
+   "id": "laboratories-credit-union/S34_SAVVY_SAVER_ACCOUNT",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Savvy Saver",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://internetbanking.lcu.com.au/OpenBanking/cds-au/v1/banking/products/S34_SAVVY_SAVER_ACCOUNT",
+   "terms_hash": "21c9107b86a346fa"
+  },
+  "S50_ESAVER_ACCOUNT": {
+   "bank_id": "laboratories-credit-union",
+   "bank_name": "Laboratories Credit Union",
+   "bank_page": "https://lcu.com.au/product/esaver-account/",
+   "bank_terms_page": "https://lcu.com.au/disclosure-documents",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1000",
+     "rate": "0.01",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "LCU",
+   "cdr_product_id": "S50_ESAVER_ACCOUNT",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "7f9bae7d04ccb53b",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "laboratories-credit-union/S50_ESAVER_ACCOUNT",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Esaver Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://internetbanking.lcu.com.au/OpenBanking/cds-au/v1/banking/products/S50_ESAVER_ACCOUNT",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

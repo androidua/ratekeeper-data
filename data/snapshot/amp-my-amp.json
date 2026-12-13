@@ -1,0 +1,71 @@
+{
+ "bank_name": "AMP - My AMP",
+ "normaliser_version": 1,
+ "products": {
+  "AMP_CASH_MANAGER": {
+   "bank_id": "amp-my-amp",
+   "bank_name": "AMP - My AMP",
+   "bank_page": null,
+   "bank_terms_page": null,
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "10000",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "WHOLE_BALANCE",
+     "min": "10000.01",
+     "rate": "0.045",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "5000000",
+     "method": "WHOLE_BALANCE",
+     "min": "250000.01",
+     "rate": "0.0385",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "5000000.01",
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Lending and bank accounts, both associated with BSB number 939 200",
+   "cdr_product_id": "AMP_CASH_MANAGER",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "6d1dadd5e3c3e843",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "amp-my-amp/AMP_CASH_MANAGER",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "AMP Cash Manager",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.cdr-api.amp.com.au/cds-au/v1/banking/products/AMP_CASH_MANAGER",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

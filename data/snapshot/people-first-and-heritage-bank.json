@@ -1,0 +1,574 @@
+{
+ "bank_name": "People First and Heritage Bank",
+ "normaliser_version": 1,
+ "products": {
+  "02901be8-7e53-49c8-ae99-097c55c11074": {
+   "bank_id": "people-first-and-heritage-bank",
+   "bank_name": "People First and Heritage Bank",
+   "bank_page": "https://www.heritage.com.au/banking/accounts/online-saver",
+   "bank_terms_page": "https://www.heritage.com.au/inbound/brochures/guide-to-deposit-products",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1",
+     "rate": "0.037",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Heritage",
+   "cdr_product_id": "02901be8-7e53-49c8-ae99-097c55c11074",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "e9efb061e131678d",
+   "customer_type": "personal",
+   "effective_from": "2020-08-31T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.037",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "people-first-and-heritage-bank/02901be8-7e53-49c8-ae99-097c55c11074",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "*The Bonus Intro Rate is the current standard variable rate plus a 4 month Bonus Intro Rate, and applies only on balances up to $100,000. The standard variable rate applies to amounts over $100,000.To qualify, new members must open an Online Saver account with a linked eligible account within sixty (60) days of membership opening. An eligible account means a Simply Access (S1), Pension Plus (S65) or Business Access (S13) account. The Bonus Intro Rate applies for 4 months starting on the day the online saver account is opened, after which the Bonus Intro Rate will no longer apply. The Bonus Intro Rate is available only to new members, and is limited to one (1) online saver (S26) account per member (either as a joint or single account holder).",
+       "cdr_type": "OTHER",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": null,
+     "flags": [
+      "INTRO_LENGTH_ONLY_IN_TEXT",
+      "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+     ],
+     "key": "b-c22974a5",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": "100000",
+       "method": "WHOLE_BALANCE",
+       "min": "1",
+       "rate": "0.014",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus Promotional 4 month rate on new accounts up to $100,000"
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Online Saver Account",
+   "other_rates": [],
+   "review_flags": [
+    "INTRO_LENGTH_ONLY_IN_TEXT",
+    "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+   ],
+   "source_url": "https://public.openbanking.peoplefirstbank.com.au/cds-au/v1/banking/products/02901be8-7e53-49c8-ae99-097c55c11074",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "1e57e54b-8df8-4f03-9f61-20ce1ad5b471": {
+   "bank_id": "people-first-and-heritage-bank",
+   "bank_name": "People First and Heritage Bank",
+   "bank_page": "https://www.heritage.com.au/banking/accounts/target-bonus",
+   "bank_terms_page": "https://www.heritage.com.au/inbound/brochures/guide-to-deposit-products",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Bonus Interest applied if at least one deposit and no withdrawals are made during the month. Bonus Interest is calculated on minimum monthly balance.",
+       "cdr_type": "OTHER",
+       "kind": "monthly",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-896b4691",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSITS",
+       "value": "1"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "1",
+       "rate": "0.0474",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus interest will be applied to all balances if at least one deposit and no withdrawals are made",
+      "Bonus Interest applied if at least one deposit and no withdrawals are made during the month. Bonus Interest is calculated on minimum monthly balance."
+     ]
+    }
+   ],
+   "brand_label": "Heritage",
+   "cdr_product_id": "1e57e54b-8df8-4f03-9f61-20ce1ad5b471",
+   "checklist_status": "needs_override",
+   "content_hash": "94150590358c1a91",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": "0.0474",
+    "total_rate": "0.0475",
+    "total_withheld_reason": null
+   },
+   "id": "people-first-and-heritage-bank/1e57e54b-8df8-4f03-9f61-20ce1ad5b471",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Youth Target Bonus Account",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://public.openbanking.peoplefirstbank.com.au/cds-au/v1/banking/products/1e57e54b-8df8-4f03-9f61-20ce1ad5b471",
+   "terms_hash": "cea4c291faab7730"
+  },
+  "202f348a-4888-43c9-a944-c4f3c653c717": {
+   "bank_id": "people-first-and-heritage-bank",
+   "bank_name": "People First and Heritage Bank",
+   "bank_page": "https://www.heritage.com.au/banking/accounts/simply-access",
+   "bank_terms_page": "https://www.heritage.com.au/inbound/brochures/guide-to-deposit-products",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Heritage",
+   "cdr_product_id": "202f348a-4888-43c9-a944-c4f3c653c717",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "ffe78c77d9d7584f",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "people-first-and-heritage-bank/202f348a-4888-43c9-a944-c4f3c653c717",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Youth Simply Access Transaction Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.openbanking.peoplefirstbank.com.au/cds-au/v1/banking/products/202f348a-4888-43c9-a944-c4f3c653c717",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "525d32b2-bade-4a4b-ad84-4dc8353c78a4": {
+   "bank_id": "people-first-and-heritage-bank",
+   "bank_name": "People First and Heritage Bank",
+   "bank_page": "https://www.peoplefirstbank.com.au/business-banking/business-bank-accounts/community-and-business-access",
+   "bank_terms_page": "https://www.peoplefirstbank.com.au/brc-8-6-1",
+   "base_rates": [
+    {
+     "bank_wording": "Credit interest paid on full balance.",
+     "max": "4999",
+     "method": null,
+     "min": "1",
+     "rate": "0.0185",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Credit interest paid on full balance.",
+     "max": null,
+     "method": null,
+     "min": "5000",
+     "rate": "0.0185",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "People First Bank",
+   "cdr_product_id": "525d32b2-bade-4a4b-ad84-4dc8353c78a4",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "66a7194929aadc73",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0185",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "people-first-and-heritage-bank/525d32b2-bade-4a4b-ad84-4dc8353c78a4",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Community and Business Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.openbanking.peoplefirstbank.com.au/cds-au/v1/banking/products/525d32b2-bade-4a4b-ad84-4dc8353c78a4",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "683e6ac4-7cb6-4d1f-a5ae-bddf379a39a5": {
+   "bank_id": "people-first-and-heritage-bank",
+   "bank_name": "People First and Heritage Bank",
+   "bank_page": "https://www.heritage.com.au/banking/accounts/target-bonus",
+   "bank_terms_page": "https://www.heritage.com.au/inbound/brochures/guide-to-deposit-products",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Earn bonus interest when you make regular desposits and no withdrawals with a Heritage Target Bonus Account",
+    "Earn a bonus interest rate above our normal rate for every month you make at least one deposit, and no withdrawals"
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Bonus Interest applied if at least one deposit and no withdrawals are made during the month. Bonus Interest is calculated on minimum monthly balance.",
+       "cdr_type": "OTHER",
+       "kind": "monthly",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-9e439635",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSITS",
+       "value": "1"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": "WHOLE_BALANCE",
+       "min": "1",
+       "rate": "0.0474",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "bonus interest will be applied to all balances if at least one deposit and no withdrawals are made"
+     ]
+    }
+   ],
+   "brand_label": "Heritage",
+   "cdr_product_id": "683e6ac4-7cb6-4d1f-a5ae-bddf379a39a5",
+   "checklist_status": "needs_override",
+   "content_hash": "5b8b9463b23a644f",
+   "customer_type": "personal",
+   "effective_from": "2020-09-30T14:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": "0.0474",
+    "total_rate": "0.0475",
+    "total_withheld_reason": null
+   },
+   "id": "people-first-and-heritage-bank/683e6ac4-7cb6-4d1f-a5ae-bddf379a39a5",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Target Bonus Account",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://public.openbanking.peoplefirstbank.com.au/cds-au/v1/banking/products/683e6ac4-7cb6-4d1f-a5ae-bddf379a39a5",
+   "terms_hash": "ae34bdb1219c8652"
+  },
+  "8e460e86-2487-46fc-bc1b-2c5954fbb71b": {
+   "bank_id": "people-first-and-heritage-bank",
+   "bank_name": "People First and Heritage Bank",
+   "bank_page": "https://www.heritage.com.au/banking/accounts/simply-access",
+   "bank_terms_page": "https://www.heritage.com.au/inbound/brochures/guide-to-deposit-products",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "1",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Heritage",
+   "cdr_product_id": "8e460e86-2487-46fc-bc1b-2c5954fbb71b",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "08f3cfc8fc8567a1",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "people-first-and-heritage-bank/8e460e86-2487-46fc-bc1b-2c5954fbb71b",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Simply Access Transaction Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.openbanking.peoplefirstbank.com.au/cds-au/v1/banking/products/8e460e86-2487-46fc-bc1b-2c5954fbb71b",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "d9772ff5-78d8-46c4-b489-caa0f05d4c98": {
+   "bank_id": "people-first-and-heritage-bank",
+   "bank_name": "People First and Heritage Bank",
+   "bank_page": "https://www.peoplefirstbank.com.au/banking/savings-accounts/dream-fund",
+   "bank_terms_page": "https://www.peoplefirstbank.com.au/brc-8-6-1",
+   "base_rates": [
+    {
+     "bank_wording": "Base rate applies to full balance",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Interest is calculated daily on the portion of the balance within each balance bracket.",
+       "cdr_type": "OTHER",
+       "kind": "unknown",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-a2aba9c5",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "value": "0.01"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "100000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0579",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus interest paid in any month the account balance grows (not including interest credits)",
+      "Applicable on balances up to $100,000"
+     ]
+    },
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Interest is calculated daily on the portion of the balance within each balance bracket.",
+       "cdr_type": "OTHER",
+       "kind": "unknown",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "BONUS_PURPOSE_UNCLEAR"
+     ],
+     "key": "b-9e967a9d",
+     "kind": "unclear",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "100000.01",
+       "rate": "0.0464",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus interest paid in any month the account balance grows (not including interest credits)",
+      "Applicable on the portion of the balance over $100,000"
+     ]
+    }
+   ],
+   "brand_label": "People First Bank",
+   "cdr_product_id": "d9772ff5-78d8-46c4-b489-caa0f05d4c98",
+   "checklist_status": "needs_override",
+   "content_hash": "632a93d5edda910b",
+   "customer_type": "personal",
+   "effective_from": "2021-09-20T00:00:00Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "several_bonuses"
+   },
+   "id": "people-first-and-heritage-bank/d9772ff5-78d8-46c4-b489-caa0f05d4c98",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Dream Fund",
+   "other_rates": [],
+   "review_flags": [
+    "BONUS_PURPOSE_UNCLEAR",
+    "CONDITIONS_ONLY_IN_TEXT",
+    "SEVERAL_BONUSES"
+   ],
+   "source_url": "https://public.openbanking.peoplefirstbank.com.au/cds-au/v1/banking/products/d9772ff5-78d8-46c4-b489-caa0f05d4c98",
+   "terms_hash": "385b6e8a89ddfc95"
+  },
+  "e12f2793-c7ac-41c9-ad93-065ea3db565c": {
+   "bank_id": "people-first-and-heritage-bank",
+   "bank_name": "People First and Heritage Bank",
+   "bank_page": "https://www.heritage.com.au/banking/business-accounts/business-cheque-account",
+   "bank_terms_page": "https://www.heritage.com.au/inbound/brochures/guide-to-deposit-products",
+   "base_rates": [
+    {
+     "bank_wording": "Interest calculated on daily balances and paid 3 monthly",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Heritage",
+   "cdr_product_id": "e12f2793-c7ac-41c9-ad93-065ea3db565c",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "6151f59df09e01cd",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "people-first-and-heritage-bank/e12f2793-c7ac-41c9-ad93-065ea3db565c",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Business Access Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://public.openbanking.peoplefirstbank.com.au/cds-au/v1/banking/products/e12f2793-c7ac-41c9-ad93-065ea3db565c",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

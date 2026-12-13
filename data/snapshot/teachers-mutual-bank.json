@@ -1,0 +1,394 @@
+{
+ "bank_name": "Teachers Mutual Bank",
+ "normaliser_version": 1,
+ "products": {
+  "031f8f9a-4e33-469e-b650-a54873bd3d44": {
+   "bank_id": "teachers-mutual-bank",
+   "bank_name": "Teachers Mutual Bank",
+   "bank_page": "https://www.tmbank.com.au/banking/pension-advantage",
+   "bank_terms_page": "https://www.tmbank.com.au/content/dam/documents/collateral/conditions-of-use.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Teachers Mutual Bank",
+   "cdr_product_id": "031f8f9a-4e33-469e-b650-a54873bd3d44",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "1fdd7410e82b5444",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.035",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "teachers-mutual-bank/031f8f9a-4e33-469e-b650-a54873bd3d44",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Pension Advantage account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ob.tmbl.com.au/tmbank/cds-au/v1/banking/products/031f8f9a-4e33-469e-b650-a54873bd3d44",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "501d1af4-4a3a-4b5f-a90f-c5a0933fb4a5": {
+   "bank_id": "teachers-mutual-bank",
+   "bank_name": "Teachers Mutual Bank",
+   "bank_page": "https://www.tmbank.com.au/banking/starter-saver",
+   "bank_terms_page": "https://www.tmbank.com.au/content/dam/documents/collateral/conditions-of-use.pdf",
+   "base_rates": [
+    {
+     "bank_wording": "The product pays members a higher rate of interest on balances up to $20,000.00, with a stepped down rate for balances $20,000.01 and over. Members have funds available at call, with flexibility to access their funds without forfeiting interest within a calendar month.",
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0575",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "The product pays members a higher rate of interest on balances up to $20,000.00, with a stepped down rate for balances $20,000.01 and over. Members have funds available at call, with flexibility to access their funds without forfeiting interest within a calendar month.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.0475",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Teachers Mutual Bank",
+   "cdr_product_id": "501d1af4-4a3a-4b5f-a90f-c5a0933fb4a5",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "340d7d8ecf6867dc",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0575",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "teachers-mutual-bank/501d1af4-4a3a-4b5f-a90f-c5a0933fb4a5",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 29,
+   "min_age": null,
+   "name": "Starter Saver account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ob.tmbl.com.au/tmbank/cds-au/v1/banking/products/501d1af4-4a3a-4b5f-a90f-c5a0933fb4a5",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "a56e102d-bffe-45c5-a31e-f389cb47d985": {
+   "bank_id": "teachers-mutual-bank",
+   "bank_name": "Teachers Mutual Bank",
+   "bank_page": "https://www.tmbank.com.au/banking/edvest-cash-management-account",
+   "bank_terms_page": "https://www.tmbank.com.au/content/dam/documents/collateral/conditions-of-use.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "2000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Teachers Mutual Bank",
+   "cdr_product_id": "a56e102d-bffe-45c5-a31e-f389cb47d985",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "4b32b54d6251a88a",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.015",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "teachers-mutual-bank/a56e102d-bffe-45c5-a31e-f389cb47d985",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Edvest Cash Management account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ob.tmbl.com.au/tmbank/cds-au/v1/banking/products/a56e102d-bffe-45c5-a31e-f389cb47d985",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "bf4d1da2-6c0c-11f0-ad11-325096b39f47": {
+   "bank_id": "teachers-mutual-bank",
+   "bank_name": "Teachers Mutual Bank",
+   "bank_page": "https://www.tmbank.com.au/banking/momentum-saver",
+   "bank_terms_page": "https://www.tmbank.com.au/content/dam/documents/collateral/conditions-of-use.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "500000.01",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "1000000.01",
+     "method": "PER_TIER",
+     "min": "500000.02",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "1000000.02",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "The Momentum Saver account rewards savers with an ongoing bonus interest rate when you deposit a minimum of $100 and make no withdrawals during the month.",
+    "Bonus interest earned for each month you deposit a minimum of $100, make no withdrawals during the month and the account has a credit balance at all times during that month."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": null,
+       "cdr_type": "MAX_WITHDRAWALS",
+       "kind": "monthly",
+       "label": "Make no withdrawals in the month",
+       "source": "cdr",
+       "type": "MAX_WITHDRAWALS",
+       "unit": "COUNT",
+       "value": "0"
+      },
+      {
+       "bank_wording": null,
+       "cdr_type": "MIN_DEPOSIT_AMOUNT",
+       "kind": "monthly",
+       "label": "Deposit at least $100 in the month",
+       "source": "cdr",
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "unit": "AUD",
+       "value": "100"
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-90f8c299",
+     "kind": "monthly",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "250000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.055",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "500000.01",
+       "method": "PER_TIER",
+       "min": "250000.01",
+       "rate": "0.054",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "1000000.01",
+       "method": "PER_TIER",
+       "min": "500000.02",
+       "rate": "0.054",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "1000000.02",
+       "rate": "0.0515",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus interest earned for each month you deposit a miniumum of $100, make no withdrawals during the month and the account has a credit balance at all times during the month."
+     ]
+    }
+   ],
+   "brand_label": "Teachers Mutual Bank",
+   "cdr_product_id": "bf4d1da2-6c0c-11f0-ad11-325096b39f47",
+   "checklist_status": "structured",
+   "content_hash": "9fce16c0a7837a22",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.055",
+    "total_rate": "0.056",
+    "total_withheld_reason": null
+   },
+   "id": "teachers-mutual-bank/bf4d1da2-6c0c-11f0-ad11-325096b39f47",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "MOMENTUM SAVER",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ob.tmbl.com.au/tmbank/cds-au/v1/banking/products/bf4d1da2-6c0c-11f0-ad11-325096b39f47",
+   "terms_hash": "06cf0cf22d7726bf"
+  },
+  "fbb42c5d-4a77-4dc6-b1f9-7ec45e439493": {
+   "bank_id": "teachers-mutual-bank",
+   "bank_name": "Teachers Mutual Bank",
+   "bank_page": "https://www.tmbank.com.au/banking/essential-saver",
+   "bank_terms_page": "https://www.tmbank.com.au/content/dam/documents/collateral/conditions-of-use.pdf",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "500000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "500000.01",
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "5000000",
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000000.01",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Teachers Mutual Bank",
+   "cdr_product_id": "fbb42c5d-4a77-4dc6-b1f9-7ec45e439493",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "cc3589425f69b8bc",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.055",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "teachers-mutual-bank/fbb42c5d-4a77-4dc6-b1f9-7ec45e439493",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Essential Saver account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ob.tmbl.com.au/tmbank/cds-au/v1/banking/products/fbb42c5d-4a77-4dc6-b1f9-7ec45e439493",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

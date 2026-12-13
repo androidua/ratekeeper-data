@@ -1,0 +1,386 @@
+{
+ "bank_name": "Bankwest",
+ "normaliser_version": 1,
+ "products": {
+  "b54379a0c72b4129887a85e7b629b3af": {
+   "bank_id": "bankwest",
+   "bank_name": "Bankwest",
+   "bank_page": "https://www.bankwest.com.au/bank-accounts/over55",
+   "bank_terms_page": "https://www.bankwest.com.au/bank-accounts/over55",
+   "base_rates": [
+    {
+     "bank_wording": "Variable Credit Interest.",
+     "max": "9999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Variable Credit Interest.",
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.0155",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Variable Credit Interest.",
+     "max": "249999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0205",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Variable Credit Interest.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000",
+     "rate": "0.0255",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bankwest",
+   "cdr_product_id": "b54379a0c72b4129887a85e7b629b3af",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d5bed0d98e20855d",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwest/b54379a0c72b4129887a85e7b629b3af",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 55,
+   "name": "Retirement Advantage Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://open-api.bankwest.com.au/bwpublic/cds-au/v1/banking/products/b54379a0c72b4129887a85e7b629b3af",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "b7c55febbeab43e1b0969f28c617f780": {
+   "bank_id": "bankwest",
+   "bank_name": "Bankwest",
+   "bank_page": "https://www.bankwest.com.au/savings-accounts/bonus-interest",
+   "bank_terms_page": "https://www.bankwest.com.au/savings-accounts/bonus-interest",
+   "base_rates": [
+    {
+     "bank_wording": "Credit interest will be paid in respect of each day at Your Credit Interest Rate current on that day.",
+     "max": "250000.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Credit interest will be paid in respect of each day at Your Credit Interest Rate current on that day.",
+     "max": "5000000.99",
+     "method": "PER_TIER",
+     "min": "250001",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Credit interest will be paid in respect of each day at Your Credit Interest Rate current on that day.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000001",
+     "rate": "0",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "To receive bonus interest, make at least one deposit of any amount (excluding interest) on or before the close of business on the last business day of the month, where you make a withdrawal the total deposits exceeds the total withdrawals made during the month."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Bonus interest will be paid in respect of each day of a month of the year at Your Bonus Interest Rate current on that day if the account balance (excluding interest) at the close of business hours on the last business day of the month is higher than at the first business day of the month. Bonus interest is only applicable for deposit balance up to $250,000.99 and amounts over this amount will not be eligible for the bonus interest.Bonus rates applied may vary. Terms and conditions may apply.",
+       "cdr_type": "DEPOSIT_BALANCE_INCREASED",
+       "kind": "monthly",
+       "label": "Have a higher balance at the end of the month, not counting interest",
+       "source": "cdr",
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "unit": "AUD",
+       "value": "0.01"
+      }
+     ],
+     "deadline": "last_business_day",
+     "deadline_source": "bank_wording",
+     "duration": null,
+     "flags": [
+      "WITHDRAWAL_RULE_ONLY_IN_TEXT",
+      "DEADLINE_IN_TEXT"
+     ],
+     "key": "b-f31e714a",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "value": "0.01"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "250000.99",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.054",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "5000000.99",
+       "method": "PER_TIER",
+       "min": "250001",
+       "rate": "0",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "5000001",
+       "rate": "0",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus interest will be paid in respect of each day of a month of the year at Your Bonus Interest Rate on that day if the total amount of deposits (excluding interest) exceeds the total amount of withdrawals in that month."
+     ]
+    }
+   ],
+   "brand_label": "Bankwest",
+   "cdr_product_id": "b7c55febbeab43e1b0969f28c617f780",
+   "checklist_status": "needs_override",
+   "content_hash": "e06ff18a35d6d469",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.054",
+    "total_rate": "0.055",
+    "total_withheld_reason": null
+   },
+   "id": "bankwest/b7c55febbeab43e1b0969f28c617f780",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 14,
+   "name": "Hero Saver",
+   "other_rates": [],
+   "review_flags": [
+    "DEADLINE_IN_TEXT",
+    "WITHDRAWAL_RULE_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://open-api.bankwest.com.au/bwpublic/cds-au/v1/banking/products/b7c55febbeab43e1b0969f28c617f780",
+   "terms_hash": "d8606ed8efea211f"
+  },
+  "d10438974ab8417bab388149da5053bb": {
+   "bank_id": "bankwest",
+   "bank_name": "Bankwest",
+   "bank_page": "https://www.bankwest.com.au/savings-accounts/high-interest",
+   "bank_terms_page": "https://www.bankwest.com.au/savings-accounts/high-interest",
+   "base_rates": [
+    {
+     "bank_wording": "Variable Credit Interest.",
+     "max": "250000.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Variable Credit Interest.",
+     "max": "1000000.99",
+     "method": "PER_TIER",
+     "min": "250001",
+     "rate": "0.026",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Variable Credit Interest.",
+     "max": "5000000.99",
+     "method": "PER_TIER",
+     "min": "1000001",
+     "rate": "0.026",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Variable Credit Interest.",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000001",
+     "rate": "0.026",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Bonus rates available from time to time for selected customers, bonus rates applied may vary. Terms and conditions may apply.",
+       "cdr_type": "EXISTING_CUST",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "OTHER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [],
+     "key": "b-10cb3c8f",
+     "kind": "other",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "250000.99",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.001",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "1000000.99",
+       "method": "PER_TIER",
+       "min": "250001",
+       "rate": "0.002",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "5000000.99",
+       "method": "PER_TIER",
+       "min": "1000001",
+       "rate": "0.002",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "5000001",
+       "rate": "0.002",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Bonus rates available from time to time for selected customers, bonus rates applied may vary. Terms and conditions may apply."
+     ]
+    }
+   ],
+   "brand_label": "Bankwest",
+   "cdr_product_id": "d10438974ab8417bab388149da5053bb",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "136bd0a019b7c350",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.055",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankwest/d10438974ab8417bab388149da5053bb",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "INTRODUCTORY",
+     "conditions": [
+      {
+       "bank_wording": "The variable introductory rate is paid on a tiered basis on all balances in the account. The Easy Saver variable introductory rate only applies to new accounts. Not available if you've had the introductory rate on an Easy Saver Account in the last two years. Variable introductory rate and term are set out in the welcome letter. At the end of the introductory rate term, the account reverts to the Easy Saver standard variable rate applicable at that time. Only one account allowed per customer (not available for joint accounts).",
+       "cdr_type": "NEW_ACCOUNTS",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      },
+      {
+       "bank_wording": "The variable introductory rate is paid on a tiered basis on all balances in the account. The Easy Saver variable introductory rate only applies to new accounts. Not available if you;ve had the introductory rate on an Easy Saver Account in the last two years. Variable introductory rate and term are set out in the welcome letter. At the end of the introductory rate term, the account reverts to the Easy Saver standard variable rate applicable at that time. Only one account allowed per customer (not available for joint accounts).",
+       "cdr_type": "NEW_ACCOUNTS",
+       "kind": "eligibility",
+       "label": "See the bank's wording",
+       "source": "cdr",
+       "type": "NEW_CUSTOMER",
+       "unit": null,
+       "value": null
+      }
+     ],
+     "duration": "P4M",
+     "flags": [],
+     "key": "b-c09d02c0",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": "250000.99",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0075",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "1000000.99",
+       "method": "PER_TIER",
+       "min": "250001",
+       "rate": "0.027",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": "5000000.99",
+       "method": "PER_TIER",
+       "min": "1000001",
+       "rate": "0.027",
+       "unit": "DOLLAR"
+      },
+      {
+       "max": null,
+       "method": "PER_TIER",
+       "min": "5000001",
+       "rate": "0.027",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "4 month variable introductory rate"
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "Bankwest Easy Saver",
+   "other_rates": [
+    {
+     "bank_wording": "Available only to eligible winners of the Interesting Rates Competition. The fixed promotional rate applies for four months on balances up to $250,000.99, then reverts to the standard variable Easy Saver rate.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.115"
+    }
+   ],
+   "review_flags": [],
+   "source_url": "https://open-api.bankwest.com.au/bwpublic/cds-au/v1/banking/products/d10438974ab8417bab388149da5053bb",
+   "terms_hash": "136e3e29ffa87bf5"
+  }
+ }
+}

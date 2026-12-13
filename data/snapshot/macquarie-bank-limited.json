@@ -1,0 +1,331 @@
+{
+ "bank_name": "Macquarie Bank Limited",
+ "normaliser_version": 1,
+ "products": {
+  "BS001MBLBSA001": {
+   "bank_id": "macquarie-bank-limited",
+   "bank_name": "Macquarie Bank Limited",
+   "bank_page": "https://www.macquarie.com.au/business-banking/business-accounts/savings-account.html",
+   "bank_terms_page": "https://www.macquarie.com.au/digital-banking/bank-accounts-terms-and-conditions.html",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0515",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.0515",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.0465",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Macquarie",
+   "cdr_product_id": "BS001MBLBSA001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "9968731481054adf",
+   "customer_type": "business",
+   "effective_from": "2022-11-28T00:01:00.001Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0515",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "macquarie-bank-limited/BS001MBLBSA001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 15,
+   "name": "Macquarie Business Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.macquariebank.io/cds-au/v1/banking/products/BS001MBLBSA001",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "CM001MBLCMA001": {
+   "bank_id": "macquarie-bank-limited",
+   "bank_name": "Macquarie Bank Limited",
+   "bank_page": "https://www.macquarie.com.au/investing/cash-management-account.html",
+   "bank_terms_page": "https://www.macquarie.com.au/digital-banking/bank-accounts-terms-and-conditions.html",
+   "base_rates": [
+    {
+     "bank_wording": "CMA non-advised accounts",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Rate is available to accounts with a primary financial services professional that is licensed to give financial product advice.",
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Macquarie",
+   "cdr_product_id": "CM001MBLCMA001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "6f98112979c05b4b",
+   "customer_type": "personal",
+   "effective_from": "2018-07-17T00:01:00.001Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0325",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "macquarie-bank-limited/CM001MBLCMA001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Macquarie Cash Management Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.macquariebank.io/cds-au/v1/banking/products/CM001MBLCMA001",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "CM001MBLXLR001": {
+   "bank_id": "macquarie-bank-limited",
+   "bank_name": "Macquarie Bank Limited",
+   "bank_page": "https://www.macquarie.com.au/investing/cash-management-account.html",
+   "bank_terms_page": "https://www.macquarie.com.au/digital-banking/bank-accounts-terms-and-conditions.html",
+   "base_rates": [
+    {
+     "bank_wording": "CMA advised accounts",
+     "max": "1999999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0515",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "CMA non-advised accounts",
+     "max": "1999999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0515",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "CMA advised accounts",
+     "max": "9999999.99",
+     "method": "PER_TIER",
+     "min": "2000000",
+     "rate": "0.0465",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "CMA non-advised accounts",
+     "max": "9999999.99",
+     "method": "PER_TIER",
+     "min": "2000000",
+     "rate": "0.0465",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "CMA advised accounts",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "10000000",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "CMA non-advised accounts",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "10000000",
+     "rate": "0.035",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Macquarie",
+   "cdr_product_id": "CM001MBLXLR001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "18e814d632355516",
+   "customer_type": "personal",
+   "effective_from": "2018-08-10T00:01:00.001Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0515",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "macquarie-bank-limited/CM001MBLXLR001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "Macquarie Cash Management Accelerator Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.macquariebank.io/cds-au/v1/banking/products/CM001MBLXLR001",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "SV001MBLSAV001": {
+   "bank_id": "macquarie-bank-limited",
+   "bank_name": "Macquarie Bank Limited",
+   "bank_page": "https://www.macquarie.com.au/everyday-banking/savings-account.html",
+   "bank_terms_page": "https://www.macquarie.com.au/digital-banking/bank-accounts-terms-and-conditions.html",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "25000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "50000",
+     "method": "PER_TIER",
+     "min": "25000.01",
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "50000.01",
+     "rate": "0.055",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.053",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "5000000",
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.0485",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000000.01",
+     "rate": "0.0485",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Macquarie",
+   "cdr_product_id": "SV001MBLSAV001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "5a88516e45c2e8af",
+   "customer_type": "personal",
+   "effective_from": "2015-03-06T00:01:00.001Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.055",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "macquarie-bank-limited/SV001MBLSAV001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 12,
+   "name": "Macquarie Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.macquariebank.io/cds-au/v1/banking/products/SV001MBLSAV001",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "TX001MBLPLT001": {
+   "bank_id": "macquarie-bank-limited",
+   "bank_name": "Macquarie Bank Limited",
+   "bank_page": "https://www.macquarie.com.au/everyday-banking/transaction-account.html",
+   "bank_terms_page": "https://www.macquarie.com.au/digital-banking/bank-accounts-terms-and-conditions.html",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "2000000",
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "2000000.01",
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Macquarie",
+   "cdr_product_id": "TX001MBLPLT001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "65563985e976fefb",
+   "customer_type": "personal",
+   "effective_from": "2015-03-06T00:01:00.001Z",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0325",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "macquarie-bank-limited/TX001MBLPLT001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 12,
+   "name": "Macquarie Transaction Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://api.macquariebank.io/cds-au/v1/banking/products/TX001MBLPLT001",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

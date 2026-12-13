@@ -1,0 +1,323 @@
+{
+ "bank_name": "BankVic",
+ "normaliser_version": 1,
+ "products": {
+  "S10_Savings_Pension": {
+   "bank_id": "bankvic",
+   "bank_name": "BankVic",
+   "bank_page": "https://www.bankvic.com.au/savings?filter=Regular-Savings&product=Pension-Plus",
+   "bank_terms_page": "https://cdn.intelligencebank.com/au/share/NZw2/RVzr/yzJw/original/BankVic+Terms+%2526+Conditions",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "51800",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.046",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "51800.01",
+     "rate": "0.049",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankVic",
+   "cdr_product_id": "S10_Savings_Pension",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "8a5d098ab0c8b9f2",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.046",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankvic/S10_Savings_Pension",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Pension Plus",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ib.bankvic.com.au/openbanking/cds-au/v1/banking/products/S10_Savings_Pension",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S1_Txn_Everyday": {
+   "bank_id": "bankvic",
+   "bank_name": "BankVic",
+   "bank_page": "https://www.bankvic.com.au/savings/",
+   "bank_terms_page": "https://cdn.intelligencebank.com/au/share/NZw2/RVzr/yzJw/original/BankVic+Terms+%2526+Conditions",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankVic",
+   "cdr_product_id": "S1_Txn_Everyday",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "ec85fe79480b47ce",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankvic/S1_Txn_Everyday",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Everyday Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ib.bankvic.com.au/openbanking/cds-au/v1/banking/products/S1_Txn_Everyday",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S3_Savings_Little_Copper_Club": {
+   "bank_id": "bankvic",
+   "bank_name": "BankVic",
+   "bank_page": "https://www.bankvic.com.au/savings/",
+   "bank_terms_page": "https://cdn.intelligencebank.com/au/share/NZw2/RVzr/yzJw/original/BankVic+Terms+%2526+Conditions",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.052",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankVic",
+   "cdr_product_id": "S3_Savings_Little_Copper_Club",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "307c52896317a4c0",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.052",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankvic/S3_Savings_Little_Copper_Club",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 18,
+   "min_age": null,
+   "name": "Little Copper Club",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ib.bankvic.com.au/openbanking/cds-au/v1/banking/products/S3_Savings_Little_Copper_Club",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S40_Savings_SMSF": {
+   "bank_id": "bankvic",
+   "bank_name": "BankVic",
+   "bank_page": "https://www.bankvic.com.au/savings/",
+   "bank_terms_page": "https://cdn.intelligencebank.com/au/share/NZw2/RVzr/yzJw/original/BankVic+Terms+%2526+Conditions",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "5000000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0515",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000000.01",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankVic",
+   "cdr_product_id": "S40_Savings_SMSF",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "8b179b066aae06d7",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0515",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankvic/S40_Savings_SMSF",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "SMSF Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ib.bankvic.com.au/openbanking/cds-au/v1/banking/products/S40_Savings_SMSF",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S7_Savings_Online": {
+   "bank_id": "bankvic",
+   "bank_name": "BankVic",
+   "bank_page": "https://www.bankvic.com.au/savings/",
+   "bank_terms_page": "https://cdn.intelligencebank.com/au/share/NZw2/RVzr/yzJw/original/BankVic+Terms+%2526+Conditions",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "5000000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0325",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000000.01",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "BankVic",
+   "cdr_product_id": "S7_Savings_Online",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "e603017f7d73914d",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0325",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bankvic/S7_Savings_Online",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "EasyInvest",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ib.bankvic.com.au/openbanking/cds-au/v1/banking/products/S7_Savings_Online",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S8_Savings_Bonus": {
+   "bank_id": "bankvic",
+   "bank_name": "BankVic",
+   "bank_page": "https://www.bankvic.com.au/savings/",
+   "bank_terms_page": "https://cdn.intelligencebank.com/au/share/NZw2/RVzr/yzJw/original/BankVic+Terms+%2526+Conditions",
+   "base_rates": [
+    {
+     "bank_wording": "Deposit $100 per month and make no withdrawals to earn bonus interest",
+     "max": "5000000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "Deposit $100 per month and make no withdrawals to earn bonus interest",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000000.01",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "CONDITIONS_ONLY_IN_TEXT"
+     ],
+     "key": "b-77feabce",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "100"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "5000000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0555",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Deposit $100 per month and make no withdrawals to earn bonus interest"
+     ]
+    }
+   ],
+   "brand_label": "BankVic",
+   "cdr_product_id": "S8_Savings_Bonus",
+   "checklist_status": "needs_override",
+   "content_hash": "2af8187cd80611ad",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": "0.0555",
+    "total_rate": "0.056",
+    "total_withheld_reason": null
+   },
+   "id": "bankvic/S8_Savings_Bonus",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bonus Saver",
+   "other_rates": [],
+   "review_flags": [
+    "CONDITIONS_ONLY_IN_TEXT"
+   ],
+   "source_url": "https://ib.bankvic.com.au/openbanking/cds-au/v1/banking/products/S8_Savings_Bonus",
+   "terms_hash": "edc07ccaa3263ce0"
+  }
+ }
+}

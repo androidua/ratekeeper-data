@@ -1,0 +1,143 @@
+{
+ "bank_name": "ANZ Plus",
+ "normaliser_version": 1,
+ "products": {
+  "SAVING01": {
+   "bank_id": "anz-plus",
+   "bank_name": "ANZ Plus",
+   "bank_page": "https://anz.com/plus/products",
+   "bank_terms_page": "https://anz.com/plus/terms",
+   "base_rates": [
+    {
+     "bank_wording": "ANZ Plus Growth Saver Rates",
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [
+      {
+       "bank_wording": "Grow your savings by $100 or more (on top of any interest you receive) each month to earn a bonus rate with ANZ Plus Growth Saver",
+       "cdr_type": "DEPOSIT_BALANCE_INCREASED",
+       "kind": "monthly",
+       "label": "Grow your balance by at least $100 in the month, not counting interest",
+       "source": "cdr",
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "unit": "AUD",
+       "value": "100"
+      }
+     ],
+     "deadline": "last_business_day",
+     "deadline_source": "bank_wording",
+     "duration": null,
+     "flags": [
+      "DEADLINE_IN_TEXT"
+     ],
+     "key": "b-da15d07c",
+     "kind": "monthly",
+     "suggested_conditions": [
+      {
+       "type": "DEPOSIT_BALANCE_INCREASED",
+       "value": "100"
+      }
+     ],
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.055",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Grow your savings by $100 or more (on top of any interest you receive) each month to earn a bonus rate with ANZ Plus Growth Saver.",
+      "Grow $100 by last business day of month"
+     ]
+    }
+   ],
+   "brand_label": "ANZ Plus",
+   "cdr_product_id": "SAVING01",
+   "checklist_status": "needs_override",
+   "content_hash": "43c363c754ddb2ac",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.055",
+    "total_rate": "0.056",
+    "total_withheld_reason": null
+   },
+   "id": "anz-plus/SAVING01",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 15,
+   "name": "ANZ Plus Growth Saver",
+   "other_rates": [],
+   "review_flags": [
+    "DEADLINE_IN_TEXT"
+   ],
+   "source_url": "https://cdr.apix.anz/cds-au/v1/banking/products/SAVING01",
+   "terms_hash": "a004825b587bf7bc"
+  },
+  "SAVING02": {
+   "bank_id": "anz-plus",
+   "bank_name": "ANZ Plus",
+   "bank_page": "https://www.anz.com.au/plus/accounts/anz-plus-flex-saver/",
+   "bank_terms_page": "https://anz.com/plus/terms",
+   "base_rates": [
+    {
+     "bank_wording": "ANZ Plus Flex Saver Rates",
+     "max": "5000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0535",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": "ANZ Plus Flex Saver Rates",
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000.01",
+     "rate": "0.0235",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "ANZ Plus",
+   "cdr_product_id": "SAVING02",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "dc3e62c86fd10e7c",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0535",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "anz-plus/SAVING02",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 15,
+   "name": "ANZ Plus Flex Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://cdr.apix.anz/cds-au/v1/banking/products/SAVING02",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

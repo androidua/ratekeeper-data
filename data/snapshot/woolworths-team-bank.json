@@ -1,0 +1,165 @@
+{
+ "bank_name": "Woolworths Team Bank",
+ "normaliser_version": 1,
+ "products": {
+  "S10": {
+   "bank_id": "woolworths-team-bank",
+   "bank_name": "Woolworths Team Bank",
+   "bank_page": "https://woolworthsteambank.com.au/savings/",
+   "bank_terms_page": "https://woolworthsteambank.com.au/savings/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.02",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "WOOLWORTHS TEAM BANK",
+   "cdr_product_id": "S10",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "2f98fd9001043af7",
+   "customer_type": "personal",
+   "effective_from": "2020-09-17T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.02",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "woolworths-team-bank/S10",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "NETPLUS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://online.woolworthsteambank.com.au/OpenBanking/cds-au/v1/banking/products/S10",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S2": {
+   "bank_id": "woolworths-team-bank",
+   "bank_name": "Woolworths Team Bank",
+   "bank_page": "https://woolworthsteambank.com.au/savings/",
+   "bank_terms_page": "https://woolworthsteambank.com.au/savings/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.021",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "WOOLWORTHS TEAM BANK",
+   "cdr_product_id": "S2",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "8d8684dae7c151d4",
+   "customer_type": "personal",
+   "effective_from": "2020-09-17T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.021",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "woolworths-team-bank/S2",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "CHRISTMAS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://online.woolworthsteambank.com.au/OpenBanking/cds-au/v1/banking/products/S2",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S26": {
+   "bank_id": "woolworths-team-bank",
+   "bank_name": "Woolworths Team Bank",
+   "bank_page": "https://woolworthsteambank.com.au/savings/",
+   "bank_terms_page": "https://woolworthsteambank.com.au/savings/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "100000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "100000.01",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [],
+     "tiers": [
+      {
+       "max": "100000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.048",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "WOOLWORTHS TEAM BANK",
+   "cdr_product_id": "S26",
+   "checklist_status": "needs_override",
+   "content_hash": "083d265eca446eb4",
+   "customer_type": "personal",
+   "effective_from": "2026-04-01T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.001",
+    "bonus_rate": "0.048",
+    "total_rate": "0.049",
+    "total_withheld_reason": null
+   },
+   "id": "woolworths-team-bank/S26",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bonus Saver Account",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://online.woolworthsteambank.com.au/OpenBanking/cds-au/v1/banking/products/S26",
+   "terms_hash": "b2a4387c1b9ea6df"
+  }
+ }
+}
