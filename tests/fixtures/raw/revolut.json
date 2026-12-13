@@ -1,0 +1,214 @@
+{
+ "bank": {
+  "slug": "revolut",
+  "name": "Revolut",
+  "base_uri": "https://au-cdr-public.revolut.com/public"
+ },
+ "listed": [
+  "550e8400-e29b-41d4-a716-446655440003"
+ ],
+ "details": {
+  "550e8400-e29b-41d4-a716-446655440003": {
+   "productId": "550e8400-e29b-41d4-a716-446655440003",
+   "lastUpdated": "2026-11-10T10:23:36.299449Z",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "Revolut Instant Access Savings",
+   "brand": "Revolut",
+   "description": "A savings account that earns variable interest on AUD balances. Interest accrues and is applied daily. Features and fees will vary based on paid plan tier (Standard, Plus, Premium, Metal, Ultra).",
+   "eligibility": [
+    {
+     "additionalValue": "18",
+     "eligibilityType": "MIN_AGE"
+    },
+    {
+     "additionalInfo": "Available to eligible customers only. Business customers should apply for a Revolut Business account.",
+     "eligibilityType": "NATURAL_PERSON"
+    },
+    {
+     "additionalValue": "Must be an Australian resident with a valid Australian residential address",
+     "additionalInfo": "Australian residents including temporary visa holders are eligible. Non-residents are not eligible for an Australian Revolut account.",
+     "eligibilityType": "RESIDENCY_STATUS"
+    }
+   ],
+   "features": [],
+   "depositRates": [
+    {
+     "additionalInfo": "Standard Plan p.a. variable interest rate. Interest is earnt and paid daily. Rates may change at any time.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "VARIABLE",
+     "rate": "0.03",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "Standard Plan",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.0",
+       "maximumValue": "1000000.0",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "additionalInfo": "Plus Plan p.a. variable interest rate. Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "VARIABLE",
+     "rate": "0.03",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "Plus Plan",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.0",
+       "maximumValue": "1000000.0",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "additionalInfo": "Premium Plan p.a. variable interest rate (balances up to $250,000). Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "VARIABLE",
+     "rate": "0.0415",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "Premium Plan (balances up to $250,000)",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.0",
+       "maximumValue": "250000.0",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "additionalInfo": "Premium Plan p.a. variable interest rate (balances from $250,001 up to $1,000,000). Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "VARIABLE",
+     "rate": "0.03",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "Premium Plan (balances from $250,001 up to $1,000,000)",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "250001.0",
+       "maximumValue": "1000000.0",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "additionalInfo": "Metal Plan p.a. variable interest rate (balances up to $250,000). Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "VARIABLE",
+     "rate": "0.0485",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "Metal Plan (balances up to $250,000)",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.0",
+       "maximumValue": "250000.0",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "additionalInfo": "Metal Plan p.a. variable interest rate (balances from $250,001 up to $1,000,000). Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "VARIABLE",
+     "rate": "0.0415",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "Metal Plan (balances from $250,001 up to $1,000,000)",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "250001.0",
+       "maximumValue": "1000000.0",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "additionalInfo": "Ultra Plan p.a. variable interest rate. Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "VARIABLE",
+     "rate": "0.0555",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "Ultra Plan (balances up to $250,000)",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.0",
+       "maximumValue": "250000.0",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "additionalInfo": "Ultra Plan p.a. variable interest rate. Interest is earnt and paid daily. Lower interest rates apply based on the total balance across all your personal savings accounts. Rates may change at any time.",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "VARIABLE",
+     "rate": "0.0485",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "Ultra Plan (balances from $250,001 up to $1,000,000)",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "250001.0",
+       "maximumValue": "1000000.0",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "additionalValue": "P3M",
+     "additionalInfo": "Boosted promotional rate for 3 months on balances up to $50,000, available to new Revolut AU retail customers subject to specific conditions. After 3 months, rate will revert to your default plan rate",
+     "additionalInfoUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/",
+     "depositRateType": "INTRODUCTORY",
+     "rate": "0.065",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1D",
+     "tiers": [
+      {
+       "name": "High Yield Savings Promotional Rate (balances up to $50,000)",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.0",
+       "maximumValue": "50000.0",
+       "rateApplicationMethod": "PER_TIER",
+       "applicabilityConditions": [
+        {
+         "additionalValue": "P3M",
+         "additionalInfo": "Available to new Revolut customers who create a Revolut Instant Access Savings account within 1 month of completing KYC verification, during the promotional sign-up window. The promotional rate applies for 3 months from savings account creation, after which the default plan rate applies.",
+         "rateApplicabilityType": "NEW_CUSTOMER"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "additionalInformation": {
+    "termsUri": "https://www.revolut.com/en-AU/legal/savings-account/",
+    "overviewUri": "https://www.revolut.com/en-AU/savings/",
+    "eligibilityUri": "https://www.revolut.com/en-AU/legal/savings-account/",
+    "feesAndPricingUri": "https://www.revolut.com/en-AU/legal/interest-rates-and-fees/"
+   }
+  }
+ }
+}

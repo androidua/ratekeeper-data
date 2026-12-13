@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "override.schema.json",
+  "title": "Override",
+  "description": "One hand-checked file per product in overrides/. Every value is read as text. Rates are not allowed here, because rates change and these files don't.",
+  "type": "object",
+  "required": ["product_id", "product_name", "status", "bank_page", "checked_against", "bonuses"],
+  "additionalProperties": false,
+  "properties": {
+    "product_id": { "type": "string", "pattern": "^[a-z0-9-]+/.+$" },
+    "product_name": { "type": "string" },
+    "status": { "enum": ["draft", "checked"] },
+    "checked_by": { "type": "string", "description": "The person who compared this file with the bank's page." },
+    "checked_on": { "type": "string" },
+    "minutes_taken": { "type": "string", "pattern": "^\\d*$" },
+    "bank_page": { "type": "string" },
+    "checked_against": { "type": "string", "description": "Fingerprint of the bank's wording at the time. If the bank changes its wording, the override is marked for a fresh check." },
+    "notes": { "type": "string" },
+    "rate_rule": {
+      "type": "object",
+      "description": "How to work out the total from the live rates, when base + one bonus isn't right.",
+      "required": ["method", "bonuses"],
+      "additionalProperties": false,
+      "properties": {
+        "method": { "enum": ["add_to_base", "bonus_is_total"] },
+        "bonuses": { "type": "array", "minItems": 1, "items": { "type": "string" } }
+      }
+    },
+    "bonuses": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["key"],
+        "additionalProperties": false,
+        "properties": {
+          "key": { "type": "string", "pattern": "^b-[0-9a-f]{8}$" },
+          "kind": { "enum": ["monthly", "other"], "description": "other: an optional extra, such as a lock feature, that isn't a monthly task." },
+          "ignore": { "enum": ["true", "false"], "description": "true removes a duplicate the bank published by mistake." },
+          "conditions": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["type"],
+              "additionalProperties": false,
+              "properties": {
+                "type": { "enum": ["MIN_DEPOSIT_AMOUNT", "MIN_DEPOSITS", "DEPOSIT_BALANCE_INCREASED", "MIN_PURCHASES", "MAX_WITHDRAWALS", "NEW_CUSTOMER", "OTHER"] },
+                "kind": { "enum": ["monthly", "eligibility"] },
+                "value": { "type": "string", "pattern": "^\\d+(\\.\\d+)?$" },
+                "label": { "type": "string", "minLength": 3 },
+                "bank_wording": { "type": "string" }
+              }
+            }
+          },
+          "deadline": { "enum": ["month_end", "last_business_day", "second_last_business_day", "third_last_business_day"] },
+          "bonus_paid": { "enum": ["not_stated", "same_month", "next_month"] },
+          "balance_cap": { "type": "string", "pattern": "^\\d+(\\.\\d+)?$" }
+        },
+        "if": { "properties": { "ignore": { "const": "true" } }, "required": ["ignore"] },
+        "else": { "required": ["conditions", "deadline"] }
+      }
+    }
+  },
+  "if": { "properties": { "status": { "const": "checked" } } },
+  "then": {
+    "required": ["checked_by", "checked_on", "minutes_taken"],
+    "properties": {
+      "checked_by": { "minLength": 2 },
+      "checked_on": { "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+      "minutes_taken": { "minLength": 1 },
+      "bank_page": { "pattern": "^https://" }
+    }
+  }
+}

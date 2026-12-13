@@ -1,0 +1,6 @@
+# Products that closed to new customers before this pipeline's first run on 2026-12-13.
+# Banks stop listing closed products, but usually keep answering for them by ID, and people still hold them.
+# The pipeline remembers everything it sees from now on, so this list only needs products it never saw listed.
+# Find a missing ID from an official CDR response only. Never from a bank's website.
+ing-bank-australia-ltd:
+  - b7bb9da4-3913-484c-8d2d-3fc99b9b4a72 # Savings Maximiser, closed to new customers on 1 December 2026

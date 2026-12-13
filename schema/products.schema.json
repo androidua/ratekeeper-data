@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "products.schema.json",
+  "title": "Savings products",
+  "description": "The contract between this pipeline and every app that reads it. Rates and dollars are decimal text, never floating point: \"0.054\" means 5.40% p.a. If a field is null, the bank did not publish it.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "region", "source", "currency", "deadline_time_zone", "disclaimer", "affiliation", "products"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "generated_at": { "$ref": "#/$defs/timestamp" },
+    "region": { "const": "AU" },
+    "source": { "const": "au-cdr" },
+    "currency": { "const": "AUD" },
+    "deadline_time_zone": { "type": "string", "description": "Month-end deadlines are worked out in this time zone." },
+    "disclaimer": { "type": "string", "description": "Must be shown on every screen that shows a rate." },
+    "affiliation": { "type": "string" },
+    "products": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/product" } }
+  },
+  "$defs": {
+    "timestamp": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$" },
+    "decimal": { "type": "string", "pattern": "^\\d+(\\.\\d+)?$" },
+    "decimalOrNull": { "anyOf": [{ "$ref": "#/$defs/decimal" }, { "type": "null" }] },
+    "textOrNull": { "type": ["string", "null"] },
+    "flags": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z_]+$" }, "uniqueItems": true },
+    "conditionType": {
+      "enum": ["MIN_DEPOSIT_AMOUNT", "MIN_DEPOSITS", "DEPOSIT_BALANCE_INCREASED", "MIN_PURCHASES", "MAX_WITHDRAWALS", "NEW_CUSTOMER", "OTHER"]
+    },
+    "band": {
+      "description": "One rate and the balances it applies to. A null min or max means no limit was published.",
+      "type": "object",
+      "required": ["rate", "unit", "min", "max", "method"],
+      "properties": {
+        "rate": { "$ref": "#/$defs/decimal" },
+        "unit": { "type": "string", "description": "Usually DOLLAR. A few banks publish bands in MONTH or PERCENT." },
+        "min": { "$ref": "#/$defs/decimalOrNull" },
+        "max": { "$ref": "#/$defs/decimalOrNull" },
+        "method": { "type": ["string", "null"], "description": "WHOLE_BALANCE: the rate covers the whole balance. PER_TIER: only the part inside the band." },
+        "bank_wording": { "$ref": "#/$defs/textOrNull" }
+      },
+      "additionalProperties": false
+    },
+    "condition": {
+      "type": "object",
+      "required": ["type", "cdr_type", "kind", "value", "unit", "label", "bank_wording", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "$ref": "#/$defs/conditionType" },
+        "cdr_type": { "type": ["string", "null"], "description": "The bank's original CDR condition type. Null when a person wrote the condition." },
+        "kind": { "enum": ["monthly", "eligibility", "unknown"], "description": "monthly: something to do each month. eligibility: who can get the rate." },
+        "value": { "$ref": "#/$defs/decimalOrNull" },
+        "unit": { "enum": ["AUD", "COUNT", null] },
+        "label": { "type": "string", "description": "Our neutral plain-English version." },
+        "bank_wording": { "$ref": "#/$defs/textOrNull", "description": "The bank's own words, unchanged." },
+        "source": { "enum": ["cdr", "override"] }
+      }
+    },
+    "rateGroup": {
+      "type": "object",
+      "required": ["key", "kind", "cdr_rate_type", "duration", "tiers", "conditions", "wording", "flags", "balance_caps_in_text"],
+      "properties": {
+        "key": { "type": "string", "pattern": "^b-[0-9a-f]{8}$", "description": "Stable while the bank's rules stay the same." },
+        "cdr_rate_type": { "type": "string" },
+        "duration": { "type": ["string", "null"], "pattern": "^P(\\d+[YMWD])+$", "description": "Length of an introductory offer, for example P4M for four months." },
+        "tiers": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/band" } },
+        "conditions": { "type": "array", "items": { "$ref": "#/$defs/condition" } },
+        "wording": { "type": "array", "items": { "type": "string" } },
+        "flags": { "$ref": "#/$defs/flags" },
+        "balance_caps_in_text": { "type": "array", "items": { "$ref": "#/$defs/decimal" }, "description": "Balance limits found only in the bank's free text, not in its structured bands." }
+      }
+    },
+    "bonus": {
+      "allOf": [{ "$ref": "#/$defs/rateGroup" }],
+      "required": ["deadline", "deadline_source", "bonus_paid"],
+      "properties": {
+        "kind": { "enum": ["monthly", "other", "unclear"] },
+        "deadline": { "enum": ["month_end", "last_business_day", "second_last_business_day", "third_last_business_day"] },
+        "deadline_source": { "enum": ["assumed", "bank_wording", "override"], "description": "assumed: the bank named no day, so month end is our assumption. bank_wording: spotted in text, not yet checked by a person." },
+        "bonus_paid": { "enum": ["not_stated", "same_month", "next_month"], "description": "next_month: conditions met this month earn the bonus next month." }
+      },
+      "unevaluatedProperties": false
+    },
+    "introRate": {
+      "allOf": [{ "$ref": "#/$defs/rateGroup" }],
+      "required": ["offer_effective_to"],
+      "properties": {
+        "kind": { "const": "introductory" },
+        "offer_effective_to": { "$ref": "#/$defs/textOrNull", "description": "When the bank says these terms end. This is not the date a customer's own intro period ends, which depends on when they opened the account." }
+      },
+      "unevaluatedProperties": false
+    },
+    "product": {
+      "type": "object",
+      "required": ["id", "cdr_product_id", "bank_id", "bank_name", "brand_label", "name", "customer_type", "min_age", "max_age", "listed", "effective_from", "effective_to", "headline", "base_rates", "bonuses", "bonus_notes", "intro_rates", "other_rates", "checklist_status", "review_flags", "override", "source_url", "bank_page", "bank_terms_page", "fetched_at", "content_hash"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+/.+$", "description": "Our permanent ID: bank_id + / + the bank's product ID." },
+        "cdr_product_id": { "type": "string" },
+        "bank_id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "bank_name": { "type": "string", "description": "As written in the CDR Register." },
+        "brand_label": { "$ref": "#/$defs/textOrNull", "description": "The brand name inside the product record, often tidier than bank_name." },
+        "name": { "type": "string", "minLength": 1 },
+        "customer_type": { "enum": ["personal", "business"] },
+        "min_age": { "type": ["integer", "null"] },
+        "max_age": { "type": ["integer", "null"] },
+        "listed": { "type": "boolean", "description": "False when the bank no longer lists it for new customers. Existing customers may still hold it, and its rates may no longer be kept up to date." },
+        "effective_from": { "$ref": "#/$defs/textOrNull" },
+        "effective_to": { "$ref": "#/$defs/textOrNull" },
+        "headline": {
+          "type": "object",
+          "description": "Rates for the lowest balance band that earns a bonus. total_rate is null, with a reason, whenever adding base and bonus might be wrong.",
+          "required": ["base_rate", "bonus_rate", "total_rate", "total_withheld_reason"],
+          "additionalProperties": false,
+          "properties": {
+            "base_rate": { "$ref": "#/$defs/decimalOrNull" },
+            "bonus_rate": { "$ref": "#/$defs/decimalOrNull" },
+            "total_rate": { "$ref": "#/$defs/decimalOrNull" },
+            "total_withheld_reason": { "enum": [null, "no_monthly_bonus", "several_bonuses", "no_base_rate_published", "bonus_may_already_be_a_total", "override_needs_recheck"] }
+          }
+        },
+        "base_rates": { "type": "array", "items": { "$ref": "#/$defs/band" } },
+        "bonuses": { "type": "array", "items": { "$ref": "#/$defs/bonus" } },
+        "bonus_notes": { "type": "array", "items": { "type": "string" }, "description": "The bank's wording from elsewhere in the record that talks about earning the bonus." },
+        "intro_rates": { "type": "array", "items": { "$ref": "#/$defs/introRate" } },
+        "other_rates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["cdr_rate_type", "rate", "bank_wording"],
+            "additionalProperties": false,
+            "properties": { "cdr_rate_type": { "$ref": "#/$defs/textOrNull" }, "rate": { "$ref": "#/$defs/decimal" }, "bank_wording": { "$ref": "#/$defs/textOrNull" } }
+          }
+        },
+        "checklist_status": {
+          "enum": ["no_monthly_bonus", "structured", "needs_override", "override", "override_needs_recheck"],
+          "description": "structured: the bank's data gives a full checklist and its wording agrees. needs_override: do not show a checklist yet, show the bank's wording and link. override: checked by a person. override_needs_recheck: checked, but the bank's wording has changed since."
+        },
+        "review_flags": { "$ref": "#/$defs/flags" },
+        "override": {
+          "anyOf": [
+            { "type": "null" },
+            {
+              "type": "object",
+              "required": ["checked_on", "bank_page", "needs_recheck"],
+              "additionalProperties": false,
+              "properties": { "checked_on": { "type": "string", "format": "date" }, "bank_page": { "type": "string" }, "needs_recheck": { "type": "boolean" } }
+            }
+          ]
+        },
+        "source_url": { "type": "string", "description": "The public CDR address this came from." },
+        "bank_page": { "$ref": "#/$defs/textOrNull", "description": "The bank's own web page for this product. Always link to it beside the rates." },
+        "bank_terms_page": { "$ref": "#/$defs/textOrNull" },
+        "fetched_at": { "$ref": "#/$defs/timestamp", "description": "The \"as at\" time. Always show it beside the rates." },
+        "content_hash": { "type": "string" }
+      }
+    }
+  }
+}

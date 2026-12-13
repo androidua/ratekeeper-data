@@ -1,0 +1,155 @@
+{
+ "bank": {
+  "slug": "qudos-bank",
+  "name": "Qudos Bank",
+  "base_uri": "https://public.cdr.qudosbank.com.au"
+ },
+ "listed": [
+  "3f147739-6090-4a17-9690-05284e62a820"
+ ],
+ "details": {
+  "3f147739-6090-4a17-9690-05284e62a820": {
+   "productId": "3f147739-6090-4a17-9690-05284e62a820",
+   "effectiveFrom": "2009-09-22T14:30:00.000Z",
+   "lastUpdated": "2026-12-10T05:00:27.237Z",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "Bonus Saver",
+   "brand": "Qudos Bank",
+   "description": "Boost your savings when you make no withdrawals in a calendar month. Start building a strong financial future with no minimum deposit.",
+   "eligibility": [
+    {
+     "additionalInfo": "One personal account or one personal joint account per person can be applied",
+     "eligibilityType": "OTHER"
+    },
+    {
+     "additionalInfo": "This product is only available to members who have a residential address in Australia.",
+     "additionalValue": "Australian Resident",
+     "eligibilityType": "RESIDENCY_STATUS"
+    }
+   ],
+   "features": [],
+   "depositRates": [
+    {
+     "additionalInfo": "Earn a base rate on all balances, plus if you deposit at least $100 and make no withdrawals in a calendar month you'll receive the bonus rate on your savings.",
+     "additionalInfoUri": "https://www.qudosbank.com.au/products/savings-accounts/bonus-saver",
+     "applicationFrequency": "P1M",
+     "applicationType": "PERIODIC",
+     "calculationFrequency": "P1D",
+     "depositRateType": "VARIABLE",
+     "rate": "0.001"
+    },
+    {
+     "additionalInfo": "Deposit at least $100 and make no withdrawals in a calendar month to receive the bonus rate on your savings.",
+     "additionalInfoUri": "https://www.qudosbank.com.au/products/savings-accounts/bonus-saver",
+     "additionalValue": "Deposit at least $100 and make no withdrawals in a calendar month to receive the bonus rate on your savings.",
+     "applicabilityConditions": [
+      {
+       "additionalInfo": "Bonus interest when you deposit at least $100 in a calendar month.",
+       "additionalValue": "100.00",
+       "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT"
+      },
+      {
+       "additionalInfo": "Bonus interest when you make no withdrawals in a calendar month.",
+       "additionalValue": "0.00",
+       "rateApplicabilityType": "MAX_WITHDRAWAL_AMOUNT"
+      },
+      {
+       "additionalInfo": "Earn this bonus rate by depositing at least $100 and making no withdrawals in a calendar month",
+       "additionalValue": "0",
+       "rateApplicabilityType": "MAX_WITHDRAWALS"
+      }
+     ],
+     "applicationFrequency": "P1M",
+     "applicationType": "PERIODIC",
+     "calculationFrequency": "P1M",
+     "depositRateType": "BONUS",
+     "rate": "0.055",
+     "tiers": [
+      {
+       "maximumValue": "100000.00",
+       "minimumValue": "0.00",
+       "name": "$0 - $100,000",
+       "rateApplicationMethod": "PER_TIER",
+       "unitOfMeasure": "DOLLAR"
+      }
+     ]
+    },
+    {
+     "additionalInfo": "Deposit at least $100 and make no withdrawals in a calendar month to receive the bonus rate on your savings.",
+     "additionalValue": "Deposit at least $100 and make no withdrawals in a calendar month to receive the bonus rate on your savings.",
+     "applicabilityConditions": [
+      {
+       "additionalInfo": "Bonus interest when you deposit at least $100 in a calendar month.",
+       "additionalValue": "100.00",
+       "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT"
+      },
+      {
+       "additionalInfo": "Bonus interest when you make no withdrawals in a calendar month.",
+       "additionalValue": "0.00",
+       "rateApplicabilityType": "MAX_WITHDRAWAL_AMOUNT"
+      },
+      {
+       "additionalInfo": "Earn this bonus rate by depositing at least $100 and making no withdrawals in a calendar month",
+       "additionalValue": "0",
+       "rateApplicabilityType": "MAX_WITHDRAWALS"
+      }
+     ],
+     "applicationFrequency": "P1M",
+     "applicationType": "PERIODIC",
+     "calculationFrequency": "P1M",
+     "depositRateType": "BONUS",
+     "rate": "0.0515",
+     "tiers": [
+      {
+       "maximumValue": "1999999.99",
+       "minimumValue": "100000.01",
+       "name": "$100,000.01 - $1,999,999.99",
+       "rateApplicationMethod": "PER_TIER",
+       "unitOfMeasure": "DOLLAR"
+      }
+     ]
+    },
+    {
+     "additionalInfo": "Deposit at least $100 and make no withdrawals in a calendar month to receive the bonus rate on your savings.",
+     "additionalValue": "Deposit at least $100 and make no withdrawals in a calendar month to receive the bonus rate on your savings.",
+     "applicabilityConditions": [
+      {
+       "additionalInfo": "Bonus interest when you deposit at least $100 in a calendar month.",
+       "additionalValue": "100.00",
+       "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT"
+      },
+      {
+       "additionalInfo": "Bonus interest when you make no withdrawals in a calendar month.",
+       "additionalValue": "0.00",
+       "rateApplicabilityType": "MAX_WITHDRAWAL_AMOUNT"
+      },
+      {
+       "additionalInfo": "Earn this bonus rate by depositing at least $100 and making no withdrawals in a calendar month",
+       "additionalValue": "0",
+       "rateApplicabilityType": "MAX_WITHDRAWALS"
+      }
+     ],
+     "applicationFrequency": "P1M",
+     "applicationType": "PERIODIC",
+     "calculationFrequency": "P1M",
+     "depositRateType": "BONUS",
+     "rate": "0.0315",
+     "tiers": [
+      {
+       "minimumValue": "2000000.00",
+       "name": "$2000000+",
+       "rateApplicationMethod": "PER_TIER",
+       "unitOfMeasure": "DOLLAR"
+      }
+     ]
+    }
+   ],
+   "additionalInformation": {
+    "eligibilityUri": "https://www.qudosbank.com.au/products/savings-accounts/bonus-saver",
+    "feesAndPricingUri": "https://www.qudosbank.com.au/products/savings-accounts/bonus-saver",
+    "overviewUri": "https://www.qudosbank.com.au/products/savings-accounts/bonus-saver",
+    "termsUri": "https://www.qudosbank.com.au/support/legal/new-to-bank-terms-and-conditions"
+   }
+  }
+ }
+}

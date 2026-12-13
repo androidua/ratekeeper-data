@@ -1,0 +1,78 @@
+# Runs the whole pipeline every morning, saves what changed, and publishes public/ to GitHub Pages.
+#
+# The schedule, explained:
+# - GitHub schedules default to UTC. 5:30am in Sydney is 18:30 UTC the day before during daylight saving (UTC+11)
+#   and 19:30 UTC the day before for the rest of the year (UTC+10).
+# - A fixed UTC time would therefore drift by an hour twice a year. The `timezone` line avoids that: GitHub works
+#   out the UTC time for us. 5:30am is also clear of the 2am to 3am hour that daylight saving skips or repeats.
+# - "About" 5:30am: GitHub can start scheduled jobs late when it is busy.
+name: Daily data
+
+on:
+  schedule:
+    - cron: "30 5 * * *"
+      timezone: "Australia/Sydney"
+  # The "Run workflow" button on the Actions tab.
+  workflow_dispatch:
+  # A merged override or code change republishes straight away, without calling the banks again.
+  push:
+    branches: [main]
+    paths: ["overrides/**", "config/**", "schema/**", "src/**"]
+
+# Never let two runs write to data/ at the same time.
+concurrency:
+  group: daily-data
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write # to commit data/ and reports/
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --locked
+      - name: Test before touching any data
+        run: uv run pytest -q
+      - name: Fetch from every bank
+        if: github.event_name != 'push'
+        run: uv run cdr-savings update
+      # If any check fails here the job stops, nothing is saved, and yesterday's data stays published.
+      - name: Build and validate
+        run: |
+          uv run cdr-savings build
+          uv run cdr-savings survey
+      - name: Save the snapshot and changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data reports
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Data for $(TZ=Australia/Sydney date +%F)"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

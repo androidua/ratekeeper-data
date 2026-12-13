@@ -1,0 +1,98 @@
+{
+ "bank": {
+  "slug": "beyond-bank-australia",
+  "name": "Beyond Bank Australia",
+  "base_uri": "https://public.cdr.api.beyondbank.com.au"
+ },
+ "listed": [
+  "32"
+ ],
+ "details": {
+  "32": {
+   "productId": "32",
+   "effectiveFrom": "2016-01-07T13:30:00.0000000Z",
+   "lastUpdated": "2026-11-16T12:00:30.1886177Z",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "Purple Bonus Saver",
+   "brand": "BYD",
+   "brandName": "Beyond Bank Australia",
+   "description": "The Purple Bonus Saver Account is designed to assist you to grow your savings and achieve your goals.",
+   "eligibility": [
+    {
+     "eligibilityType": "NATURAL_PERSON"
+    },
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "Membership: You must be or become a Beyond Bank Australia member"
+    }
+   ],
+   "features": [],
+   "depositRates": [
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0514",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Tier 1",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "200000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
+       "additionalValue": "50.00",
+       "additionalInfo": "Deposit at least $50 into the account each month."
+      }
+     ],
+     "additionalValue": "BONUS TIERS",
+     "additionalInfo": "You will become eligible for bonus interest if you: a) deposit at least $50 during the month; and b) do not make a withdrawal during the same month. Interest is paid monthly."
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0001",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Tier 2",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "200000.01",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ],
+     "additionalValue": "BONUS TIERS",
+     "additionalInfo": "No bonus interest is earned on balances greater than $200,000.01 the base rate will apply. Interest is paid monthly."
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0001",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Floating Balance Tier 1",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ],
+     "additionalInfo": "Interest is paid monthly.  If bonus conditions are not met, the rate of interest will be the base rate."
+    }
+   ],
+   "additionalInformation": {
+    "overviewUri": "https://www.beyondbank.com.au/bank-and-save/accounts/savings-accounts/purple-bonus-saver-account/",
+    "termsUri": "https://www.beyondbank.com.au/bank-and-save/accounts/savings-accounts/purple-bonus-saver-account/",
+    "eligibilityUri": "https://www.beyondbank.com.au/bank-and-save/accounts/savings-accounts/purple-bonus-saver-account/",
+    "feesAndPricingUri": "https://www.beyondbank.com.au/bank-and-save/accounts/savings-accounts/purple-bonus-saver-account/"
+   }
+  }
+ }
+}

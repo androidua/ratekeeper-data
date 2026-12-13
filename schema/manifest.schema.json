@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "manifest.schema.json",
+  "title": "Manifest",
+  "description": "A small file to download first. If a file's sha256 matches the copy on the phone, there is nothing new to fetch.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "region", "source", "disclaimer", "affiliation", "counts", "files", "banks"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "region": { "const": "AU" },
+    "source": { "const": "au-cdr" },
+    "disclaimer": { "type": "string" },
+    "affiliation": { "type": "string" },
+    "counts": {
+      "type": "object",
+      "required": ["banks", "banks_up_to_date", "products", "products_open_to_new_customers", "checklist_status", "changes"]
+    },
+    "files": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["bytes", "sha256"],
+        "properties": { "bytes": { "type": "integer" }, "sha256": { "type": "string" } }
+      }
+    },
+    "banks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["bank_id", "bank_name", "last_success", "up_to_date"],
+        "properties": {
+          "last_success": { "type": ["string", "null"], "description": "When this bank last answered. Null if it never has." },
+          "up_to_date": { "type": "boolean", "description": "False when the latest run failed, so the last good copy is being used." }
+        }
+      }
+    }
+  }
+}

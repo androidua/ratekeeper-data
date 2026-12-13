@@ -1,0 +1,186 @@
+{
+ "bank": {
+  "slug": "traditional-credit-union",
+  "name": "Traditional Credit Union",
+  "base_uri": "https://prd.tcu.com.au"
+ },
+ "listed": [
+  "TCU001",
+  "TCU0028"
+ ],
+ "details": {
+  "TCU001": {
+   "productId": "TCU001",
+   "effectiveFrom": "2023-03-01T00:00:00.000+11:00",
+   "effectiveTo": "2027-10-31T00:00:00.000+11:00",
+   "lastUpdated": "2025-10-31T00:00:00.000+11:00",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "S1 Everyday Account",
+   "brand": "TCU",
+   "description": "Everyday transaction and savings account.for members who utilse branch and online banknig channels",
+   "eligibility": [],
+   "features": [],
+   "depositRates": [
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.01",
+     "calculationFrequency": "P1D",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "S1 Interest Rate Tier 1",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": 1.0,
+       "maximumValue": 999.99,
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "2.00",
+     "calculationFrequency": "P1D",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "S1 Interest Rate Tier 2",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": 1000.0,
+       "maximumValue": 0.0,
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    }
+   ],
+   "additionalInformation": {
+    "overviewUri": "https://tcu.com.au/personal-banking-2/",
+    "termsUri": "https://tcu.com.au/wp-content/uploads/2025/10/Account-Access-Facility-Conditions-of-Use-PB-Accounts-v23-011125.pdf",
+    "feesAndPricingUri": "https://tcu.com.au/wp-content/uploads/2025/10/Savings-and-Investment-accounts-IFC-v26-011125.pdf",
+    "additionalOverviewUris": [],
+    "additionalTermsUris": [],
+    "additionalEligibilityUris": [],
+    "additionalFeesAndPricingUris": [],
+    "additionalBundleUris": []
+   }
+  },
+  "TCU0028": {
+   "productId": "TCU0028",
+   "effectiveFrom": "2023-03-01T00:00:00.000+11:00",
+   "effectiveTo": "2027-10-31T00:00:00.000+11:00",
+   "lastUpdated": "2025-10-31T00:00:00.000+11:00",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "S28 Benevolent Account",
+   "brand": "TCU",
+   "description": "Day to day transaction account for charitable and 'not for profit' organisations ",
+   "eligibility": [
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "Benevolent Organisations"
+    }
+   ],
+   "features": [],
+   "depositRates": [
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "2.25",
+     "calculationFrequency": "P1D",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "S28 Interest Tier 6",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": 500000.0,
+       "maximumValue": 0.0,
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ]
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": ".25",
+     "calculationFrequency": "P1D",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "S28 Interest Rate Tier 2",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": 20000.0,
+       "maximumValue": 49999.99,
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ]
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": ".50",
+     "calculationFrequency": "P1D",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "S28 Interest Rate Tier 3",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": 50000.0,
+       "maximumValue": 99999.99,
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ]
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "1",
+     "calculationFrequency": "P1D",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "S28 Interest Rate Tier 4",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": 100000.0,
+       "maximumValue": 249999.99,
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ]
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.01",
+     "calculationFrequency": "P1D",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "S28 Interest Rate Tier 1",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": 1.0,
+       "maximumValue": 19999.99,
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ]
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "2",
+     "calculationFrequency": "P1D",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "S28 Interest Rate Tier 5",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": 250000.0,
+       "maximumValue": 499999.99,
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ]
+    }
+   ],
+   "additionalInformation": {
+    "overviewUri": "https://tcu.com.au/business-banking-2/",
+    "termsUri": "https://tcu.com.au/wp-content/uploads/2025/10/Account-Access-Facility-Conditions-of-Use-PB-Accounts-v23-011125.pdf",
+    "feesAndPricingUri": "https://tcu.com.au/wp-content/uploads/2025/10/Business-account-IFC-v10-011125.pdf",
+    "additionalOverviewUris": [],
+    "additionalTermsUris": [],
+    "additionalEligibilityUris": [],
+    "additionalFeesAndPricingUris": [],
+    "additionalBundleUris": []
+   }
+  }
+ }
+}

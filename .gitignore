@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+
+# Raw bank responses, kept locally so the normaliser can be re-run without calling banks again
+.cache/
+
+# Built output. Rebuild it any time from data/ and overrides/ with: uv run cdr-savings build
+public/
+
+# Never commit secrets (this repo needs none)
+.env
+.env.*
+.DS_Store

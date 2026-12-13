@@ -1,0 +1,209 @@
+{
+ "bank": {
+  "slug": "mystate-bank",
+  "name": "MyState Bank",
+  "base_uri": "https://public.cdr.mystate.com.au"
+ },
+ "listed": [
+  "13002307",
+  "f2c94853-abb7-4c8e-ae43-66427d186380"
+ ],
+ "details": {
+  "13002307": {
+   "productId": "13002307",
+   "effectiveFrom": "2025-12-03T07:00:00Z",
+   "effectiveTo": null,
+   "lastUpdated": "2026-11-11T19:00:00.241954Z",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "Hello Saver account",
+   "brand": "MyState Bank",
+   "brandName": "My State PM Production",
+   "description": "A savings account that doesn't require a linked transaction account or for you to grow your account balance or deposit a defined amount of money each month or penalise you for making a withdrawal. Pay bills straight from your savings using BPAY, direct debit, PayID or automatic transfers.",
+   "eligibility": [],
+   "features": [],
+   "depositRates": [
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0325",
+     "additionalInfo": "Variable interest rate paid on portion of balance",
+     "additionalInfoUri": "https://mystate.com.au/wp-content/uploads/rates_savings.pdf",
+     "additionalValue": null,
+     "applicationFrequency": "P1M",
+     "calculationFrequency": "P1D",
+     "tiers": [
+      {
+       "minimumValue": 500000.01,
+       "name": ">$500k",
+       "unitOfMeasure": "DOLLAR",
+       "additionalInfo": "rates calculated daily and paid monthly",
+       "additionalInfoUri": "https://mystate.com.au/wp-content/uploads/rates_savings.pdf",
+       "applicabilityConditions": {
+        "additionalInfo": "https://mystate.com.au/legal/",
+        "additionalInfoUri": null
+       },
+       "maximumValue": null,
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.055",
+     "additionalInfo": "Variable interest rate paid on the portion of the balance for existing customers and introductory period expiration",
+     "additionalInfoUri": "https://mystate.com.au/wp-content/uploads/rates_savings.pdf",
+     "additionalValue": null,
+     "applicationFrequency": "P1M",
+     "calculationFrequency": "P1D",
+     "tiers": [
+      {
+       "minimumValue": 1,
+       "name": "<$500k",
+       "unitOfMeasure": "DOLLAR",
+       "additionalInfo": "Rates calculated daily, paid monthly",
+       "additionalInfoUri": "https://mystate.com.au/wp-content/uploads/rates_savings.pdf",
+       "applicabilityConditions": {
+        "additionalInfo": null,
+        "additionalInfoUri": "https://mystate.com.au/legal/"
+       },
+       "maximumValue": 500000,
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "depositRateType": "INTRODUCTORY",
+     "rate": "0.003",
+     "additionalInfo": "Variable interest rate paid for the first four months for new customers",
+     "additionalInfoUri": "https://mystate.com.au/wp-content/uploads/terms.pdf",
+     "additionalValue": "P4M",
+     "applicationFrequency": "P1M",
+     "calculationFrequency": "P1D",
+     "tiers": [
+      {
+       "minimumValue": 1,
+       "name": "Welcome Rate",
+       "unitOfMeasure": "DOLLAR",
+       "additionalInfo": null,
+       "additionalInfoUri": null,
+       "applicabilityConditions": {
+        "additionalInfo": null,
+        "additionalInfoUri": "https://mystate.com.au/legal/"
+       },
+       "maximumValue": 500000,
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    }
+   ],
+   "additionalInformation": {
+    "overviewUri": null,
+    "termsUri": "https://mystate.com.au/wp-content/uploads/terms.pdf",
+    "eligibilityUri": null,
+    "feesAndPricingUri": "https://mystate.com.au/wp-content/uploads/fees_savings.pdf",
+    "bundleUri": null,
+    "additionalOverviewUris": [],
+    "additionalTermsUris": [],
+    "additionalEligibilityUris": [],
+    "additionalFeesAndPricingUris": [],
+    "additionalBundleUris": []
+   }
+  },
+  "f2c94853-abb7-4c8e-ae43-66427d186380": {
+   "productId": "f2c94853-abb7-4c8e-ae43-66427d186380",
+   "effectiveFrom": null,
+   "effectiveTo": null,
+   "lastUpdated": "2026-11-11T19:00:00.224594Z",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "Bonus Saver",
+   "brand": "MYSTATE",
+   "brandName": "My State PM Production",
+   "description": "Enjoy bonus interest when you deposit $20 or more in to your Bonus Saver Account and make 5 or more eligible VISA Debit card transactions from your linked account each month.\nTake your money out as often as you need without losing the bonus interest you've already earned. ",
+   "eligibility": [
+    {
+     "eligibilityType": "NATURAL_PERSON",
+     "additionalInfo": "The Bonus Saver Account can be opened in a personal name however it can't be opened or operated on behalf of a deceased estate, for trustee purposes, superannuation or a business name.",
+     "additionalInfoUri": "https://mystate.com.au/legal/",
+     "additionalValue": null
+    },
+    {
+     "eligibilityType": "MIN_AGE",
+     "additionalInfo": "The minimum age to open a transaction or savings account in person is 13 years or to open an account online is 16 years",
+     "additionalInfoUri": "https://mystate.com.au/legal/",
+     "additionalValue": "13"
+    },
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "To be linked to a MyState Bank Glide Account, Everyday Account or Basic Account.",
+     "additionalInfoUri": "https://mystate.com.au/legal/",
+     "additionalValue": null
+    }
+   ],
+   "features": [],
+   "depositRates": [
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0545",
+     "additionalInfo": "Eligible deposit and Visa transactions are described on our web site.",
+     "additionalInfoUri": "https://mystate.com.au/bank-accounts/saving-accounts/bonus-saver-account/",
+     "additionalValue": "Enjoy bonus interest when an eligible deposit of $20 or more in to your Bonus Saver Account and make 5 or more eligible VISA Debit card transactions from your linked account each month.",
+     "applicationFrequency": "P1M",
+     "calculationFrequency": "P1D",
+     "tiers": []
+    },
+    {
+     "depositRateType": "BUNDLE_BONUS",
+     "rate": "0.055",
+     "additionalInfo": "Enjoy bonus interest when an eligible deposit of $20 or more in to your Bonus Saver Account and make 5 or more eligible VISA Debit card transactions from your linked account each month.",
+     "additionalInfoUri": "https://mystate.com.au/bank-accounts/saving-accounts/bonus-saver-account/",
+     "additionalValue": "Linked MyState Bank Glide Account or Basic Account",
+     "applicationFrequency": "P1M",
+     "calculationFrequency": "P1D",
+     "tiers": [
+      {
+       "minimumValue": 0,
+       "name": "Bonus_Rate",
+       "unitOfMeasure": "DOLLAR",
+       "additionalInfo": null,
+       "additionalInfoUri": null,
+       "applicabilityConditions": null,
+       "maximumValue": 500000,
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      },
+      {
+       "minimumValue": 0,
+       "name": "Base_Rate",
+       "unitOfMeasure": "PERCENT",
+       "additionalInfo": null,
+       "additionalInfoUri": null,
+       "applicabilityConditions": null,
+       "maximumValue": 0,
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      },
+      {
+       "minimumValue": 0.05,
+       "name": "Tier1",
+       "unitOfMeasure": "PERCENT",
+       "additionalInfo": null,
+       "additionalInfoUri": null,
+       "applicabilityConditions": null,
+       "maximumValue": 0.05,
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    }
+   ],
+   "additionalInformation": {
+    "overviewUri": "https://mystate.com.au/bank-accounts/saving-accounts/bonus-saver-account/",
+    "termsUri": "https://mystate.com.au/legal/",
+    "eligibilityUri": "https://mystate.com.au/legal/",
+    "feesAndPricingUri": "https://mystate.com.au/legal/",
+    "bundleUri": "https://mystate.com.au/bank-accounts/transaction-accounts/",
+    "additionalOverviewUris": [],
+    "additionalTermsUris": null,
+    "additionalEligibilityUris": null,
+    "additionalFeesAndPricingUris": null,
+    "additionalBundleUris": null
+   }
+  }
+ }
+}

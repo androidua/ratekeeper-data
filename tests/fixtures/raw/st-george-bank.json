@@ -1,0 +1,355 @@
+{
+ "bank": {
+  "slug": "st-george-bank",
+  "name": "St.George Bank",
+  "base_uri": "https://digital-api.stgeorge.com.au"
+ },
+ "listed": [
+  "STGSavIncentiveSaver"
+ ],
+ "details": {
+  "STGSavIncentiveSaver": {
+   "productId": "STGSavIncentiveSaver",
+   "lastUpdated": "2026-11-20T00:43:32Z",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "Incentive Saver",
+   "brand": "St. George Bank",
+   "description": "An account that rewards you with bonus interest for regular saving to help you save faster.",
+   "eligibility": [
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "An account may be opened in a child's name when the child is under 14, with a parent, guardian, or grandparent as authorised signatory."
+    },
+    {
+     "eligibilityType": "RESIDENCY_STATUS",
+     "additionalValue": "Those with an Australian residential address and who are currently in Australia."
+    }
+   ],
+   "features": [],
+   "depositRates": [
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0564",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "0 - 19999.99",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "19999.99",
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
+       "additionalValue": "00.01",
+       "additionalInfo": "To earn Bonus interest rates, grow your account by at least $0.01 a month for customers under 21 and keep your balance above $0."
+      },
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "50.00",
+       "additionalInfo": "To earn Bonus interest rates, grow your account by at least $50 a month for customers 21 or over and keep your balance above $0."
+      }
+     ],
+     "additionalValue": "P1M",
+     "additionalInfo": "Add money to your account (interest payments don't count). Grow your balance before the last business day of the month"
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0001",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "0 - 19999.99",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "19999.99",
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
+       "additionalValue": "0.00"
+      }
+     ],
+     "additionalInfo": "Standard variable rate"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0564",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "20000 - 99999.99",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "20000.00",
+       "maximumValue": "99999.99",
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
+       "additionalValue": "00.01",
+       "additionalInfo": "To earn Bonus interest rates, grow your account by at least $0.01 a month for customers under 21 and keep your balance above $0."
+      },
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "50.00",
+       "additionalInfo": "To earn Bonus interest rates, grow your account by at least $50 a month for customers 21 or over and keep your balance above $0."
+      }
+     ],
+     "additionalValue": "P1M",
+     "additionalInfo": "Add money to your account (interest payments don't count). Grow your balance before the last business day of the month"
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0001",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "20000 - 99999.99",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "20000.00",
+       "maximumValue": "99999.99",
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
+       "additionalValue": "20000.00"
+      }
+     ],
+     "additionalInfo": "Standard variable rate"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0564",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "100000 - 249999.99",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "100000.00",
+       "maximumValue": "249999.99",
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
+       "additionalValue": "00.01",
+       "additionalInfo": "To earn Bonus interest rates, grow your account by at least $0.01 a month for customers under 21 and keep your balance above $0."
+      },
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "50.00",
+       "additionalInfo": "To earn Bonus interest rates, grow your account by at least $50 a month for customers 21 or over and keep your balance above $0."
+      }
+     ],
+     "additionalValue": "P1M",
+     "additionalInfo": "Add money to your account (interest payments don't count). Grow your balance before the last business day of the month"
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0001",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "100000 - 249999.99",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "100000.00",
+       "maximumValue": "249999.99",
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
+       "additionalValue": "100000.00"
+      }
+     ],
+     "additionalInfo": "Standard variable rate"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0564",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "250000 - 499999.99",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "250000.00",
+       "maximumValue": "499999.99",
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
+       "additionalValue": "00.01",
+       "additionalInfo": "To earn Bonus interest rates, grow your account by at least $0.01 a month for customers under 21 and keep your balance above $0."
+      },
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "50.00",
+       "additionalInfo": "To earn Bonus interest rates, grow your account by at least $50 a month for customers 21 or over and keep your balance above $0."
+      }
+     ],
+     "additionalValue": "P1M",
+     "additionalInfo": "Add money to your account (interest payments don't count). Grow your balance before the last business day of the month"
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0001",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "250000 - 499999.99",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "250000.00",
+       "maximumValue": "499999.99",
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
+       "additionalValue": "250000.00"
+      }
+     ],
+     "additionalInfo": "Standard variable rate"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0564",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "500000 - 1000000",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "500000.00",
+       "maximumValue": "1000000.00",
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
+       "additionalValue": "00.01",
+       "additionalInfo": "To earn Bonus interest rates, grow your account by at least $0.01 a month for customers under 21 and keep your balance above $0."
+      },
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "50.00",
+       "additionalInfo": "To earn Bonus interest rates, grow your account by at least $50 a month for customers 21 or over and keep your balance above $0."
+      }
+     ],
+     "additionalValue": "P1M",
+     "additionalInfo": "Add money to your account (interest payments don't count). Grow your balance before the last business day of the month"
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0001",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "500000 - 1000000",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "500000.00",
+       "maximumValue": "1000000.00",
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
+       "additionalValue": "500000.00"
+      }
+     ],
+     "additionalInfo": "Standard variable rate"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0564",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "1000000+",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "1000001.00",
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
+       "additionalValue": "00.01",
+       "additionalInfo": "To earn Bonus interest rates, grow your account by at least $0.01 a month for customers under 21 and keep your balance above $0."
+      },
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "50.00",
+       "additionalInfo": "To earn Bonus interest rates, grow your account by at least $50 a month for customers 21 or over and keep your balance above $0."
+      }
+     ],
+     "additionalValue": "P1M",
+     "additionalInfo": "Add money to your account (interest payments don't count). Grow your balance before the last business day of the month"
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0001",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "1000000+",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "1000001.00",
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
+       "additionalValue": "1000000.00"
+      }
+     ],
+     "additionalInfo": "Standard variable rate"
+    }
+   ],
+   "additionalInformation": {
+    "overviewUri": "https://www.stgeorge.com.au/personal/bank-accounts/savings-accounts/incentive-saver",
+    "termsUri": "https://www.stgeorge.com.au/content/dam/stg/downloads/personal/bank-accounts/SavInvesTransAccounts_Terms.pdf",
+    "eligibilityUri": "https://www.stgeorge.com.au/personal/bank-accounts/savings-accounts/incentive-saver",
+    "feesAndPricingUri": "https://www.stgeorge.com.au/content/dam/stg/downloads/personal/bank-accounts/SavInvesTransAccounts_Terms.pdf"
+   }
+  }
+ }
+}

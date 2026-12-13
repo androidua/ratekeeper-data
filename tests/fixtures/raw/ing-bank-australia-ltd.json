@@ -1,0 +1,222 @@
+{
+ "bank": {
+  "slug": "ing-bank-australia-ltd",
+  "name": "ING BANK (Australia) Ltd",
+  "base_uri": "https://id.ob.ing.com.au"
+ },
+ "listed": [
+  "68a5c23f-36d8-42fe-b55b-a4849b815448"
+ ],
+ "details": {
+  "68a5c23f-36d8-42fe-b55b-a4849b815448": {
+   "productId": "68a5c23f-36d8-42fe-b55b-a4849b815448",
+   "effectiveFrom": "2026-07-26T23:00:00.000Z",
+   "effectiveTo": "9999-12-30T13:00:00.000Z",
+   "lastUpdated": "2026-11-12T13:00:00.000Z",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "Savings Booster",
+   "brand": "ING",
+   "description": "A variable savings account offering bonus interest for eligible customers",
+   "eligibility": [
+    {
+     "eligibilityType": "MIN_AGE",
+     "additionalValue": "18",
+     "additionalInfo": "You must be aged 18 or over."
+    },
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "You must be an Australian resident for taxation purposes."
+    },
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "You must maintain an active Orange Everyday in the same name.",
+     "additionalInfoUri": "https://www.ing.com.au/rates-and-fees/savings-interest-rates.html"
+    }
+   ],
+   "features": [],
+   "depositRates": [
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0275",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "2000000.00",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0000",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "2000000.01",
+       "maximumValue": "999999999999.99",
+       "rateApplicationMethod": "PER_TIER"
+      }
+     ]
+    },
+    {
+     "depositRateType": "INTRODUCTORY",
+     "rate": "0.0060",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "500000.00",
+       "rateApplicationMethod": "PER_TIER",
+       "applicabilityConditions": [
+        {
+         "rateApplicabilityType": "NEW_ACCOUNTS",
+         "additionalInfo": "This offer applies to new accounts opened within the first four months."
+        }
+       ]
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "NEW_ACCOUNTS",
+       "additionalInfo": "This offer applies to new accounts opened within the first four months."
+      }
+     ],
+     "additionalValue": "P1M",
+     "additionalInfo": "On balances up to $500,000, if you haven't previously held a personal savings account with ING, for a period of 4 months from the date of account opening. The Welcome rate applies in addition to the Base rate and, if applicable, the Boost rate."
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0315",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "500000.00",
+       "rateApplicationMethod": "PER_TIER",
+       "applicabilityConditions": [
+        {
+         "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+         "additionalValue": "100.00",
+         "additionalInfo": "Grow your account balance by at least $100 this month (not including any interest earned)."
+        }
+       ]
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "100.00",
+       "additionalInfo": "Grow your account balance by at least $100 this month (not including any interest earned)."
+      }
+     ],
+     "additionalValue": "Grow your account balance by at least $100 this month (not including any interest earned). Eligibility is assessed at the end of the month."
+    }
+   ],
+   "additionalInformation": {
+    "overviewUri": "https://www.ing.com.au/savings/savings-booster.html"
+   }
+  },
+  "b7bb9da4-3913-484c-8d2d-3fc99b9b4a72": {
+   "productId": "b7bb9da4-3913-484c-8d2d-3fc99b9b4a72",
+   "effectiveFrom": "1999-08-01T23:00:00.000Z",
+   "effectiveTo": "2026-11-30T14:00:00.000Z",
+   "lastUpdated": "2026-11-12T13:00:00.000Z",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "Savings Maximiser",
+   "brand": "ING",
+   "description": "High variable interest rate. And no fees or penalties on withdrawals.",
+   "eligibility": [
+    {
+     "eligibilityType": "MIN_AGE",
+     "additionalValue": "18",
+     "additionalInfo": "You must be aged 18 or over."
+    },
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "You must be an Australian resident for taxation purposes."
+    }
+   ],
+   "features": [],
+   "depositRates": [
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0001",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0599",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "1000.00",
+       "rateApplicationMethod": "WHOLE_BALANCE",
+       "applicabilityConditions": [
+        {
+         "rateApplicabilityType": "MIN_PURCHASES",
+         "additionalValue": "5",
+         "additionalInfo": "For customers who also have an Orange Everyday bank account and do this each month: Make 5 or more settled (not pending) eligible ING card purchases"
+        },
+        {
+         "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
+         "additionalValue": "1000.00",
+         "additionalInfo": "For customers who also have an Orange Everyday bank account and do this each month: Deposit at least $1,000 from an external source to an Orange Everyday, Savings Maximiser, Savings Accelerator, Personal Term Deposit, ING Personal Loan or ING Home Loan in your name."
+        },
+        {
+         "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+         "additionalValue": "0.01",
+         "additionalInfo": "For customers who also have an Orange Everyday bank account and do this each month: Grow their nominated Savings Maximiser balance (excluding interest earned for the current month)."
+        }
+       ]
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_PURCHASES",
+       "additionalValue": "5",
+       "additionalInfo": "For customers who also have an Orange Everyday bank account and do this each month: Make 5 or more settled (not pending) eligible ING card purchases"
+      },
+      {
+       "rateApplicabilityType": "MIN_DEPOSIT_AMOUNT",
+       "additionalValue": "1000.00",
+       "additionalInfo": "For customers who also have an Orange Everyday bank account and do this each month: Deposit at least $1,000 from an external source to an Orange Everyday, Savings Maximiser, Savings Accelerator, Personal Term Deposit, ING Personal Loan or ING Home Loan in your name."
+      },
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "0.01",
+       "additionalInfo": "For customers who also have an Orange Everyday bank account and do this each month: Grow their nominated Savings Maximiser balance (excluding interest earned for the current month)."
+      }
+     ],
+     "additionalValue": "P1M",
+     "additionalInfo": "When the criteria is met in a calendar month, the benefits and additional variable rate will apply in the next calendar month. Available on one account for balances up to $100,000."
+    }
+   ],
+   "additionalInformation": {
+    "overviewUri": "https://www.ing.com.au/savings/savings-maximiser.html"
+   }
+  }
+ }
+}

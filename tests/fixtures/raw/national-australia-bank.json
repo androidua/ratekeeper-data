@@ -1,0 +1,134 @@
+{
+ "bank": {
+  "slug": "national-australia-bank",
+  "name": "NATIONAL AUSTRALIA BANK",
+  "base_uri": "https://openbank.api.nab.com.au"
+ },
+ "listed": [
+  "2d188a0a-4e27-4c0f-9a6c-2eccdf534f91",
+  "a97fad3e-9d44-4b4e-8279-3722edefae52"
+ ],
+ "details": {
+  "2d188a0a-4e27-4c0f-9a6c-2eccdf534f91": {
+   "productId": "2d188a0a-4e27-4c0f-9a6c-2eccdf534f91",
+   "lastUpdated": "2026-11-18T13:59:59Z",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "NAB Reward Saver",
+   "brand": "NAB",
+   "description": "Grow your savings faster with bonus interest for regular deposits and no withdrawals.",
+   "eligibility": [
+    {
+     "eligibilityType": "RESIDENCY_STATUS",
+     "additionalValue": "A copy of your Visa or VEVO printout evidencing Visa entitlement and status required for all non-resident customers",
+     "additionalInfoUri": "https://www.nab.com.au/personal/accounts/savings-accounts/nab-reward-saver"
+    },
+    {
+     "eligibilityType": "NATURAL_PERSON"
+    }
+   ],
+   "features": [
+    {
+     "featureType": "UNLIMITED_TXNS",
+     "additionalInfo": "Earn the base interest rate even if you withdraw your savings. Earn bonus interest for each month that you make at least one deposit on or before the second last banking day of that month and no withdrawals during that month"
+    }
+   ],
+   "depositRates": [
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0001",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "OTHER",
+       "additionalInfo": "Not applicable"
+      }
+     ],
+     "additionalValue": "Earn the base interest rate even if you withdraw your savings",
+     "additionalInfoUri": "https://www.nab.com.au/personal/accounts/savings-accounts/nab-reward-saver"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.0549",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "OTHER",
+       "additionalInfo": "To receive bonus interest for the month, customer must make at least one deposit on or before the second last banking day and no withdrawals."
+      }
+     ],
+     "additionalValue": "Earn bonus interest for each month that you make at least one deposit before the second last banking day of that month and no withdrawals during that month",
+     "additionalInfoUri": "https://www.nab.com.au/personal/accounts/savings-accounts/nab-reward-saver"
+    }
+   ],
+   "additionalInformation": {
+    "overviewUri": "https://www.nab.com.au/personal/accounts/savings-accounts/nab-reward-saver",
+    "termsUri": "https://www.nab.com.au/personal/help-and-guidance/terms-and-conditions-for-personal-products/personal-transaction-and-savings-products",
+    "feesAndPricingUri": "https://www.nab.com.au/personal/interest-rates-fees-and-charges"
+   }
+  },
+  "a97fad3e-9d44-4b4e-8279-3722edefae52": {
+   "productId": "a97fad3e-9d44-4b4e-8279-3722edefae52",
+   "lastUpdated": "2026-11-18T13:59:59Z",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "NAB iSaver",
+   "brand": "NAB",
+   "description": "Access your savings whenever you need them, without affecting your interest rate.",
+   "eligibility": [
+    {
+     "eligibilityType": "RESIDENCY_STATUS",
+     "additionalValue": "A copy of your Visa or VEVO printout evidencing Visa entitlement and status required for all non-resident customers",
+     "additionalInfoUri": "https://www.nab.com.au/personal/accounts/savings-accounts/nab-isaver"
+    },
+    {
+     "eligibilityType": "NATURAL_PERSON"
+    },
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "You’ll need to link a NAB transaction account such as a NAB Classic Banking or NAB Retirement Account to access your iSaver account via NAB Internet Banking, NAB Telephone Banking and the NAB App."
+    }
+   ],
+   "features": [],
+   "depositRates": [
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.0185",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "OTHER",
+       "additionalInfo": "Not applicable"
+      }
+     ],
+     "additionalValue": "At a minimum, you'll get this rate (subject to change) on your balance, regardless of how many transactions you make.",
+     "additionalInfoUri": "https://www.nab.com.au/personal/accounts/savings-accounts/nab-isaver"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.039",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "OTHER",
+       "additionalInfo": "Introductory bonus margin is only available for a period of 4 months to customers who have not held a NAB iSaver in the last 12 months (on balances up to $20 million)."
+      }
+     ],
+     "additionalValue": "In addition, you'll also get this for the first four months after opening your first NAB iSaver account for balances up to $20 million.",
+     "additionalInfoUri": "https://www.nab.com.au/personal/accounts/savings-accounts/nab-isaver"
+    }
+   ],
+   "additionalInformation": {
+    "overviewUri": "https://www.nab.com.au/personal/accounts/savings-accounts/nab-isaver",
+    "termsUri": "https://www.nab.com.au/personal/help-and-guidance/terms-and-conditions-for-personal-products/personal-transaction-and-savings-products",
+    "feesAndPricingUri": "https://www.nab.com.au/personal/interest-rates-fees-and-charges"
+   }
+  }
+ }
+}

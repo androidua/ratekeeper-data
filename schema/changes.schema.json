@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "changes.schema.json",
+  "title": "Recent changes",
+  "description": "What changed in banks' published data, newest first. The app compares this with the user's own list on the phone, so no server ever learns which accounts they hold.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "region", "source", "disclaimer", "affiliation", "window_days", "changes"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "region": { "const": "AU" },
+    "source": { "const": "au-cdr" },
+    "disclaimer": { "type": "string" },
+    "affiliation": { "type": "string" },
+    "window_days": { "type": "integer" },
+    "changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "detected_at", "detected_on", "product_id", "bank_name", "product_name", "type", "summary"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string" },
+          "detected_at": { "type": "string" },
+          "detected_on": { "type": "string", "description": "Sydney date on which we noticed. The bank may have made the change earlier." },
+          "product_id": { "type": "string" },
+          "bank_name": { "type": "string" },
+          "product_name": { "type": "string" },
+          "type": {
+            "enum": ["rate_changed", "rate_structure_changed", "conditions_changed", "wording_changed", "end_date_changed", "name_changed", "closed_to_new_customers", "open_to_new_customers", "product_added", "product_id_changed"]
+          },
+          "component": { "enum": ["base", "bonus", "intro"] },
+          "old": {},
+          "new": {},
+          "bands": { "type": "array" },
+          "unusual": { "type": "boolean", "description": "True when the move is large enough to be a data mistake. Check before alerting anyone." },
+          "summary": { "type": "string", "description": "A neutral sentence. Never says whether a change is good or bad." }
+        }
+      }
+    }
+  }
+}

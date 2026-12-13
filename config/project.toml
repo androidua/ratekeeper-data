@@ -1,0 +1,53 @@
+# THE ONE PLACE FOR NAMES.
+# "RateKeeper" is a code name and will change. When it does, edit this file (and rename the GitHub
+# repo if you want to). No Python code, schema or workflow has the app name written into it.
+
+[app]
+code_name = "RateKeeper"
+display_name = "RateKeeper"
+# Placeholder. Choose the real prefix in milestone 2. Do not create an App Store Connect record yet.
+bundle_id_prefix = "com.example"
+
+[repo]
+url = "https://github.com/androidua/ratekeeper-data"
+pages_url = "https://androidua.github.io/ratekeeper-data"
+
+[http]
+# Sent with every request so banks can see who is calling and how to reach us.
+# About 39 banks block Python's default User-Agent, so never remove this.
+user_agent = "RateKeeperData/0.1 (+https://github.com/androidua/ratekeeper-data)"
+timeout_seconds = 30
+max_concurrent_requests = 12
+max_concurrent_per_host = 2
+max_attempts = 4
+page_size = 100
+
+[cdr]
+register_url = "https://api.cdr.gov.au/cdr-register/v1/banking/data-holders/brands/summary"
+register_version = 2
+product_category = "TRANS_AND_SAVINGS_ACCOUNTS"
+# We ask for the first version and accept anything down to the last one.
+list_versions = [5, 4, 3]
+detail_versions = [7, 6, 5, 4, 3]
+
+[output]
+region = "AU"
+source = "au-cdr"
+currency = "AUD"
+deadline_time_zone = "Australia/Sydney"
+# How many days of changes public/changes.json carries, so an app opened after a break still catches up.
+changes_window_days = 90
+
+[sanity]
+# A single rate above this is treated as a mistake and held for review instead of being published.
+max_plausible_rate = "0.15"
+# If base + bonus comes to more than this, the bank has probably published a total instead of a bonus, so
+# the total is withheld. Raise it if savings rates ever climb this high.
+max_plausible_total = "0.07"
+# Refuse to publish if this share of brands fails in one run, or if products vanish in bulk.
+max_failed_brand_share = 0.25
+max_product_drop_share = 0.10
+
+[copy]
+disclaimer = "{display_name} shows information published by banks. It is not financial advice and does not consider your circumstances. Rates can change; confirm with your bank."
+affiliation = "Not affiliated with or endorsed by any bank."

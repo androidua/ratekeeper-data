@@ -1,0 +1,179 @@
+{
+ "bank": {
+  "slug": "commbank",
+  "name": "CommBank",
+  "base_uri": "https://api.commbank.com.au/public"
+ },
+ "listed": [
+  "72f214498c7f47a98fe59b794e7c01ab"
+ ],
+ "details": {
+  "72f214498c7f47a98fe59b794e7c01ab": {
+   "productId": "72f214498c7f47a98fe59b794e7c01ab",
+   "lastUpdated": "2026-12-13T02:15:35.000Z",
+   "productCategory": "TRANS_AND_SAVINGS_ACCOUNTS",
+   "name": "GoalSaver",
+   "brand": "CBA",
+   "brandName": "CommBank",
+   "description": "Be rewarded with a variable bonus interest rate for saving regularly each month.",
+   "eligibility": [
+    {
+     "eligibilityType": "MIN_AGE",
+     "additionalValue": "18"
+    },
+    {
+     "eligibilityType": "NATURAL_PERSON"
+    },
+    {
+     "eligibilityType": "OTHER",
+     "additionalInfo": "For customers wanting to apply online, they will require an Australian residential address."
+    }
+   ],
+   "features": [],
+   "depositRates": [
+    {
+     "depositRateType": "VARIABLE",
+     "rate": "0.001",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "additionalInfo": "The standard variable rate applies if the bonus conditions are not met. The standard variable credit interest rate is paid on your entire account balance.",
+     "additionalInfoUri": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/TSI_interest_rates.pdf"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.054",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "0.00",
+       "maximumValue": "49999.99",
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_DEPOSITS",
+       "additionalValue": "1",
+       "additionalInfo": "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you make at least one deposit each calendar month into your account.",
+       "additionalInfoUri": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/TSI_interest_rates.pdf"
+      },
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "0.01",
+       "additionalInfo": "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you have a higher account balance at the end of the month compared to the account balance at the start of the month (excluding interest and bank-initiated transactions).",
+       "additionalInfoUri": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/TSI_interest_rates.pdf"
+      }
+     ],
+     "additionalValue": "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you: 1) Make at least one deposit each calendar month into your account; and 2) Have a higher account balance at the end of the month compared to the account balance at the start of the month (excluding interest and bank-initiated transactions). One variable bonus interest rate applies to your entire balance. The interest rate depends on how much you have in your account.",
+     "additionalInfoUri": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/TSI_interest_rates.pdf"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.054",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "50000.00",
+       "maximumValue": "249999.99",
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_DEPOSITS",
+       "additionalValue": "1",
+       "additionalInfo": "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you make at least one deposit each calendar month into your account.",
+       "additionalInfoUri": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/TSI_interest_rates.pdf"
+      },
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "0.01",
+       "additionalInfo": "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you have a higher account balance at the end of the month compared to the account balance at the start of the month (excluding interest and bank-initiated transactions).",
+       "additionalInfoUri": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/TSI_interest_rates.pdf"
+      }
+     ],
+     "additionalValue": "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you: 1) Make at least one deposit each calendar month into your account; and 2) Have a higher account balance at the end of the month compared to the account balance at the start of the month (excluding interest and bank-initiated transactions). One variable bonus interest rate applies to your entire balance. The interest rate depends on how much you have in your account.",
+     "additionalInfoUri": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/TSI_interest_rates.pdf"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.054",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "250000.00",
+       "maximumValue": "999999.99",
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_DEPOSITS",
+       "additionalValue": "1",
+       "additionalInfo": "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you make at least one deposit each calendar month into your account.",
+       "additionalInfoUri": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/TSI_interest_rates.pdf"
+      },
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "0.01",
+       "additionalInfo": "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you have a higher account balance at the end of the month compared to the account balance at the start of the month (excluding interest and bank-initiated transactions).",
+       "additionalInfoUri": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/TSI_interest_rates.pdf"
+      }
+     ],
+     "additionalValue": "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you: 1) Make at least one deposit each calendar month into your account; and 2) Have a higher account balance at the end of the month compared to the account balance at the start of the month (excluding interest and bank-initiated transactions). One variable bonus interest rate applies to your entire balance. The interest rate depends on how much you have in your account.",
+     "additionalInfoUri": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/TSI_interest_rates.pdf"
+    },
+    {
+     "depositRateType": "BONUS",
+     "rate": "0.054",
+     "calculationFrequency": "P1D",
+     "applicationType": "PERIODIC",
+     "applicationFrequency": "P1M",
+     "tiers": [
+      {
+       "name": "Amount",
+       "unitOfMeasure": "DOLLAR",
+       "minimumValue": "1000000.00",
+       "rateApplicationMethod": "WHOLE_BALANCE"
+      }
+     ],
+     "applicabilityConditions": [
+      {
+       "rateApplicabilityType": "MIN_DEPOSITS",
+       "additionalValue": "1",
+       "additionalInfo": "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you make at least one deposit each calendar month into your account.",
+       "additionalInfoUri": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/TSI_interest_rates.pdf"
+      },
+      {
+       "rateApplicabilityType": "DEPOSIT_BALANCE_INCREASED",
+       "additionalValue": "0.01",
+       "additionalInfo": "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you have a higher account balance at the end of the month compared to the account balance at the start of the month (excluding interest and bank-initiated transactions).",
+       "additionalInfoUri": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/TSI_interest_rates.pdf"
+      }
+     ],
+     "additionalValue": "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you: 1) Make at least one deposit each calendar month into your account; and 2) Have a higher account balance at the end of the month compared to the account balance at the start of the month (excluding interest and bank-initiated transactions). One variable bonus interest rate applies to your entire balance. The interest rate depends on how much you have in your account.",
+     "additionalInfoUri": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/TSI_interest_rates.pdf"
+    }
+   ],
+   "additionalInformation": {
+    "overviewUri": "https://www.commbank.com.au/banking/goal-saver.html",
+    "termsUri": "https://www.commbank.com.au/content/dam/commbank/personal/apply-online/download-printed-forms/SavingsInvestment_ADB2852.pdf",
+    "eligibilityUri": "https://www.commbank.com.au/banking/goal-saver.html#applyhow",
+    "feesAndPricingUri": "https://www.commbank.com.au/banking/goal-saver.html#rates"
+   }
+  }
+ }
+}
