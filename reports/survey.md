@@ -18,7 +18,7 @@ Data as at 2026-12-13 (UTC), from banks' public CDR product APIs. RateKeeper sho
 
 **Data gate:** at least 25 of the 30 become accurate checklists with under 15 minutes of checking each.
 
-**Status: on track, not yet proven.** The estimates pass, but only 0 have been checked by a person and timed. Estimates can't pass the gate.
+**Status: on track, not yet proven.** The estimates pass. Accounts checked by a person in under 15 minutes so far: 0. Estimates can't pass the gate.
 
 "Fully structured" means the data is complete and agrees with itself. It does not mean a person has compared it with the bank's website.
 
