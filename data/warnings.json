@@ -6,12 +6,6 @@
   "product": ""
  },
  {
-  "brand": "bank-of-china",
-  "code": "BANK_DID_NOT_ANSWER",
-  "detail": "HTTP 502 after 4 attempts",
-  "product": ""
- },
- {
   "brand": "bank-of-melbourne",
   "code": "DEPOSIT_CONDITION_IGNORED",
   "detail": "value 0",

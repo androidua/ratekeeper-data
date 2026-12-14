@@ -560,7 +560,88 @@
  "bank-of-china": {
   "brand_id": "457ab798-5811-ec11-a826-000d3a884a20",
   "name": "Bank of China",
-  "products": {}
+  "products": {
+   "55020001": {
+    "first_seen": "2026-12-14",
+    "name": "PassbookSaving CNY Statement",
+    "unlisted_since": null
+   },
+   "55020125": {
+    "first_seen": "2026-12-14",
+    "name": "PassbookSaving HKD Statement ",
+    "unlisted_since": null
+   },
+   "55020185": {
+    "first_seen": "2026-12-14",
+    "name": "PassbookSaving USD Statement ",
+    "unlisted_since": null
+   },
+   "55020621": {
+    "first_seen": "2026-12-14",
+    "name": "PassbookSaving CNY",
+    "unlisted_since": null
+   },
+   "55020633": {
+    "first_seen": "2026-12-14",
+    "name": "PassbookSaving HKD",
+    "unlisted_since": null
+   },
+   "55020637": {
+    "first_seen": "2026-12-14",
+    "name": "PassbookSaving USD",
+    "unlisted_since": null
+   },
+   "55020656": {
+    "first_seen": "2026-12-14",
+    "name": "PassbookSaving AUD Statement ",
+    "unlisted_since": null
+   },
+   "55020657": {
+    "first_seen": "2026-12-14",
+    "name": "PassbookSaving AUD",
+    "unlisted_since": null
+   },
+   "55880485": {
+    "first_seen": "2026-12-14",
+    "name": "Home Loan Offset Account",
+    "unlisted_since": null
+   },
+   "55920656": {
+    "first_seen": "2026-12-14",
+    "name": "Overseas Student Statement ",
+    "unlisted_since": null
+   },
+   "55920657": {
+    "first_seen": "2026-12-14",
+    "name": "Overseas Student",
+    "unlisted_since": null
+   },
+   "55940656": {
+    "first_seen": "2026-12-14",
+    "name": "Online Saver Statement",
+    "unlisted_since": null
+   },
+   "55940657": {
+    "first_seen": "2026-12-14",
+    "name": "Online Saver",
+    "unlisted_since": null
+   },
+   "56060485": {
+    "first_seen": "2026-12-14",
+    "name": "Basic Transaction Account",
+    "unlisted_since": null
+   },
+   "56150485": {
+    "first_seen": "2026-12-14",
+    "name": "Current Account Statement ",
+    "unlisted_since": null
+   },
+   "56150657": {
+    "first_seen": "2026-12-14",
+    "name": "Current Account",
+    "unlisted_since": null
+   }
+  }
  },
  "bank-of-melbourne": {
   "brand_id": "5570db5a-e5ae-eb11-a822-000d3a884a20",

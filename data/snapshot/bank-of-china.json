@@ -1,0 +1,624 @@
+{
+ "bank_name": "Bank of China",
+ "normaliser_version": 1,
+ "products": {
+  "55020001": {
+   "bank_id": "bank-of-china",
+   "bank_name": "Bank of China",
+   "bank_page": "https://www.bankofchina.com/au/en/pbservice/pb1/201712/t20171214_10912637.html",
+   "bank_terms_page": "https://www.bankofchina.com/au/en/bocinfo/bi3/201906/t20190627_15531087.html",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of China",
+   "cdr_product_id": "55020001",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "1f43d8d8e5e6d853",
+   "customer_type": "personal",
+   "effective_from": "2021-03-02T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-china/55020001",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "PassbookSaving CNY Statement",
+   "other_rates": [
+    {
+     "bank_wording": "base rate 0.01% apply for more than 5000 CNY deposit otherwise no interest.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0001"
+    }
+   ],
+   "review_flags": [
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://api-gateway.bankofchina.com.au/cds-au/v1/banking/products/55020001",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "55020125": {
+   "bank_id": "bank-of-china",
+   "bank_name": "Bank of China",
+   "bank_page": "https://www.bankofchina.com/au/en/pbservice/pb1/201712/t20171214_10912637.html",
+   "bank_terms_page": "https://www.bankofchina.com/au/en/bocinfo/bi3/201906/t20190627_15531087.html",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of China",
+   "cdr_product_id": "55020125",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "3ce57242bda9292d",
+   "customer_type": "personal",
+   "effective_from": "2021-03-04T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-china/55020125",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "PassbookSaving HKD Statement",
+   "other_rates": [
+    {
+     "bank_wording": "base rate 0.01% apply for more than 5000 HKD deposit otherwise no interest.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0001"
+    }
+   ],
+   "review_flags": [
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://api-gateway.bankofchina.com.au/cds-au/v1/banking/products/55020125",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "55020185": {
+   "bank_id": "bank-of-china",
+   "bank_name": "Bank of China",
+   "bank_page": "https://www.bankofchina.com/au/en/pbservice/pb1/201712/t20171214_10912637.html",
+   "bank_terms_page": "https://www.bankofchina.com/au/en/bocinfo/bi3/201906/t20190627_15531087.html",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of China",
+   "cdr_product_id": "55020185",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "90e86fa40669e61a",
+   "customer_type": "personal",
+   "effective_from": "2021-02-28T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-china/55020185",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "PassbookSaving USD Statement",
+   "other_rates": [
+    {
+     "bank_wording": "base rate 0.01% apply for more than 500 USD deposit otherwise no interest.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0001"
+    }
+   ],
+   "review_flags": [
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://api-gateway.bankofchina.com.au/cds-au/v1/banking/products/55020185",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "55020621": {
+   "bank_id": "bank-of-china",
+   "bank_name": "Bank of China",
+   "bank_page": "https://www.bankofchina.com/au/en/pbservice/pb1/201712/t20171214_10912637.html",
+   "bank_terms_page": "https://www.bankofchina.com/au/en/bocinfo/bi3/201906/t20190627_15531087.html",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of China",
+   "cdr_product_id": "55020621",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "0a3afb5c02e86cc2",
+   "customer_type": "personal",
+   "effective_from": "2021-03-03T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-china/55020621",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "PassbookSaving CNY",
+   "other_rates": [
+    {
+     "bank_wording": "base rate 0.01% apply for more than 5000 CNY deposit otherwise no interest.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0001"
+    }
+   ],
+   "review_flags": [
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://api-gateway.bankofchina.com.au/cds-au/v1/banking/products/55020621",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "55020633": {
+   "bank_id": "bank-of-china",
+   "bank_name": "Bank of China",
+   "bank_page": "https://www.bankofchina.com/au/en/pbservice/pb1/201712/t20171214_10912637.html",
+   "bank_terms_page": "https://www.bankofchina.com/au/en/bocinfo/bi3/201906/t20190627_15531087.html",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of China",
+   "cdr_product_id": "55020633",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "41e2eaea2ba67068",
+   "customer_type": "personal",
+   "effective_from": "2021-03-05T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-china/55020633",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "PassbookSaving HKD",
+   "other_rates": [
+    {
+     "bank_wording": "base rate 0.01% apply for more than 5000 HKD deposit otherwise no interest.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0001"
+    }
+   ],
+   "review_flags": [
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://api-gateway.bankofchina.com.au/cds-au/v1/banking/products/55020633",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "55020637": {
+   "bank_id": "bank-of-china",
+   "bank_name": "Bank of China",
+   "bank_page": "https://www.bankofchina.com/au/en/pbservice/pb1/201712/t20171214_10912637.html",
+   "bank_terms_page": "https://www.bankofchina.com/au/en/bocinfo/bi3/201906/t20190627_15531087.html",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of China",
+   "cdr_product_id": "55020637",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "2740e549361baddf",
+   "customer_type": "personal",
+   "effective_from": "2021-03-01T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-china/55020637",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "PassbookSaving USD",
+   "other_rates": [
+    {
+     "bank_wording": "base rate 0.01% apply for more than 500 USD deposit otherwise no interest.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0001"
+    }
+   ],
+   "review_flags": [
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://api-gateway.bankofchina.com.au/cds-au/v1/banking/products/55020637",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "55020656": {
+   "bank_id": "bank-of-china",
+   "bank_name": "Bank of China",
+   "bank_page": "https://www.bankofchina.com/au/en/pbservice/pb1/201712/t20171214_10912637.html",
+   "bank_terms_page": "https://www.bankofchina.com/au/en/bocinfo/bi3/201906/t20190627_15531087.html",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of China",
+   "cdr_product_id": "55020656",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "6cb4f44b6bad4705",
+   "customer_type": "personal",
+   "effective_from": "2009-02-05T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-china/55020656",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "PassbookSaving AUD Statement",
+   "other_rates": [
+    {
+     "bank_wording": "base rate 0.05% apply for more than 1000 AUD deposit otherwise no interest.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0005"
+    },
+    {
+     "bank_wording": "base rate 0.10% apply for more than 100000 AUD deposit.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.001"
+    }
+   ],
+   "review_flags": [
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://api-gateway.bankofchina.com.au/cds-au/v1/banking/products/55020656",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "55020657": {
+   "bank_id": "bank-of-china",
+   "bank_name": "Bank of China",
+   "bank_page": "https://www.bankofchina.com/au/en/pbservice/pb1/201712/t20171214_10912637.html",
+   "bank_terms_page": "https://www.bankofchina.com/au/en/bocinfo/bi3/201906/t20190627_15531087.html",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of China",
+   "cdr_product_id": "55020657",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "626d40973f8747dc",
+   "customer_type": "personal",
+   "effective_from": "2009-02-05T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-china/55020657",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "PassbookSaving AUD",
+   "other_rates": [
+    {
+     "bank_wording": "base rate 0.05% apply for more than 1000 AUD deposit otherwise no interest.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0005"
+    },
+    {
+     "bank_wording": "base rate 0.10% apply for more than 100000 AUD deposit.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.001"
+    }
+   ],
+   "review_flags": [
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://api-gateway.bankofchina.com.au/cds-au/v1/banking/products/55020657",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "55920656": {
+   "bank_id": "bank-of-china",
+   "bank_name": "Bank of China",
+   "bank_page": "https://www.bankofchina.com/au/en/pbservice/pb1/201712/t20171214_10912619.html",
+   "bank_terms_page": "https://www.bankofchina.com/au/en/bocinfo/bi3/201906/t20190627_15531087.html",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of China",
+   "cdr_product_id": "55920656",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "4f08f93b31e015ef",
+   "customer_type": "personal",
+   "effective_from": "2009-02-05T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-china/55920656",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "Overseas Student Statement",
+   "other_rates": [
+    {
+     "bank_wording": "base rate 0.05% applies to deposit over 1000.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0005"
+    },
+    {
+     "bank_wording": "base rate 0.1% applies to deposit over 100000.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.001"
+    }
+   ],
+   "review_flags": [
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://api-gateway.bankofchina.com.au/cds-au/v1/banking/products/55920656",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "55920657": {
+   "bank_id": "bank-of-china",
+   "bank_name": "Bank of China",
+   "bank_page": "https://www.bankofchina.com/au/en/pbservice/pb1/201712/t20171214_10912619.html",
+   "bank_terms_page": "https://www.bankofchina.com/au/en/bocinfo/bi3/201906/t20190627_15531087.html",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of China",
+   "cdr_product_id": "55920657",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d5a944ddeba9c11a",
+   "customer_type": "personal",
+   "effective_from": "2009-02-05T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-china/55920657",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "Overseas Student",
+   "other_rates": [
+    {
+     "bank_wording": "base rate 0.05% applies to deposit over 1000.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0005"
+    },
+    {
+     "bank_wording": "base rate 0.1% applies to deposit over 100000.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.001"
+    }
+   ],
+   "review_flags": [
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://api-gateway.bankofchina.com.au/cds-au/v1/banking/products/55920657",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "55940656": {
+   "bank_id": "bank-of-china",
+   "bank_name": "Bank of China",
+   "bank_page": "https://www.bankofchina.com/au/en/pbservice/pb1/201712/t20171214_10912637.html",
+   "bank_terms_page": "https://www.bankofchina.com/au/en/bocinfo/bi3/201906/t20190627_15531087.html",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of China",
+   "cdr_product_id": "55940656",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "f9830849028fb6e3",
+   "customer_type": "personal",
+   "effective_from": "2021-07-02T02:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-china/55940656",
+   "intro_rates": [
+    {
+     "balance_caps_in_text": [],
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "duration": null,
+     "flags": [
+      "INTRO_LENGTH_ONLY_IN_TEXT",
+      "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+     ],
+     "key": "b-f52fa97c",
+     "kind": "introductory",
+     "offer_effective_to": null,
+     "tiers": [
+      {
+       "max": null,
+       "method": null,
+       "min": null,
+       "rate": "0.0325",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": [
+      "Online Saver Statement, new account bonus rate 3.25% for first 4 months for balance $3,000 to $499,999.99, only new customer can enjoy this bonus rate."
+     ]
+    }
+   ],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "Online Saver Statement",
+   "other_rates": [
+    {
+     "bank_wording": "Online Saver Statement, base rate for balance < $3,000 or =$5,000,000.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0005"
+    },
+    {
+     "bank_wording": "Online Saver Statement, base rate for balance between $3,000 and $4,999,999.99.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0235"
+    }
+   ],
+   "review_flags": [
+    "INTRO_LENGTH_ONLY_IN_TEXT",
+    "NO_BASE_RATE_PUBLISHED",
+    "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+   ],
+   "source_url": "https://api-gateway.bankofchina.com.au/cds-au/v1/banking/products/55940656",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "55940657": {
+   "bank_id": "bank-of-china",
+   "bank_name": "Bank of China",
+   "bank_page": "https://www.bankofchina.com/au/en/pbservice/pb1/201712/t20171214_10912637.html",
+   "bank_terms_page": "https://www.bankofchina.com/au/en/bocinfo/bi3/201906/t20190627_15531087.html",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of China",
+   "cdr_product_id": "55940657",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "e68b585c12e59ada",
+   "customer_type": "personal",
+   "effective_from": "2021-07-01T00:00:00.000+10:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-china/55940657",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "Online Saver",
+   "other_rates": [
+    {
+     "bank_wording": "Online Saver, base rate for balance < $3,000 or =$5,000,000.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0005"
+    },
+    {
+     "bank_wording": "Online Saver, base rate for balance between $3,000 and $4,999,999.99.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0235"
+    }
+   ],
+   "review_flags": [
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://api-gateway.bankofchina.com.au/cds-au/v1/banking/products/55940657",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "56150485": {
+   "bank_id": "bank-of-china",
+   "bank_name": "Bank of China",
+   "bank_page": "https://www.bankofchina.com/au/en/pbservice/pb1/201712/t20171214_10912760.html",
+   "bank_terms_page": "https://www.bankofchina.com/au/en/bocinfo/bi3/201906/t20190627_15531087.html",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of China",
+   "cdr_product_id": "56150485",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "8ac920194a1782f8",
+   "customer_type": "personal",
+   "effective_from": "2009-02-05T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-china/56150485",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "Current Account Statement",
+   "other_rates": [
+    {
+     "bank_wording": "base rate 0.01% applies to deposit over 2000.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0001"
+    }
+   ],
+   "review_flags": [
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://api-gateway.bankofchina.com.au/cds-au/v1/banking/products/56150485",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "56150657": {
+   "bank_id": "bank-of-china",
+   "bank_name": "Bank of China",
+   "bank_page": "https://www.bankofchina.com/au/en/pbservice/pb1/201712/t20171214_10912760.html",
+   "bank_terms_page": "https://www.bankofchina.com/au/en/bocinfo/bi3/201906/t20190627_15531087.html",
+   "base_rates": [],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "Bank of China",
+   "cdr_product_id": "56150657",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "860b77b0fc36fde2",
+   "customer_type": "personal",
+   "effective_from": "2009-02-05T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": null,
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "bank-of-china/56150657",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 16,
+   "name": "Current Account",
+   "other_rates": [
+    {
+     "bank_wording": "base rate 0.01% applies to deposit over 2000.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0001"
+    }
+   ],
+   "review_flags": [
+    "NO_BASE_RATE_PUBLISHED"
+   ],
+   "source_url": "https://api-gateway.bankofchina.com.au/cds-au/v1/banking/products/56150657",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}
