@@ -1303,7 +1303,7 @@
    "brand_label": "Rabobank",
    "cdr_product_id": "c84e2ce6-f927-4783-aa0d-84073bc090f7",
    "checklist_status": "no_monthly_bonus",
-   "content_hash": "a61fb5beef2a65f8",
+   "content_hash": "29adbb52d3743b14",
    "customer_type": "personal",
    "effective_from": null,
    "effective_to": null,
@@ -1340,7 +1340,7 @@
        "max": "250000",
        "method": "PER_TIER",
        "min": "0",
-       "rate": "0.021",
+       "rate": "0.0225",
        "unit": "DOLLAR"
       }
      ],

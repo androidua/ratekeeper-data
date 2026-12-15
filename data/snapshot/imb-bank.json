@@ -69,7 +69,7 @@
    "brand_label": "IMB Bank",
    "cdr_product_id": "TSA-22-1",
    "checklist_status": "structured",
-   "content_hash": "5a540553b2500585",
+   "content_hash": "7aff0f4e175c1b89",
    "customer_type": "personal",
    "effective_from": "2020-10-01T00:00:00+10:00",
    "effective_to": null,
@@ -127,28 +127,6 @@
        "method": "PER_TIER",
        "min": "0",
        "rate": "0.0215",
-       "unit": "DOLLAR"
-      }
-     ],
-     "wording": [
-      "Introductory Fixed Bonus Interest Rate is payable for the first 4 interest payments for new accounts opened from 18th March 2026, for new or existing members who have not held a Reward Saver account before. To earn bonus interest account holder must make a minimum $50 deposit and no withdrawals per month. If bonus interest criteria are not met for the calendar month, both the Standard Variable Bonus Interest and Introductory Fixed Bonus Interest Rate are forfeited. This offer is available for a limited time only."
-     ]
-    },
-    {
-     "balance_caps_in_text": [],
-     "cdr_rate_type": "INTRODUCTORY",
-     "conditions": [],
-     "duration": "P4M",
-     "flags": [],
-     "key": "b-030efcba",
-     "kind": "introductory",
-     "offer_effective_to": null,
-     "tiers": [
-      {
-       "max": null,
-       "method": "PER_TIER",
-       "min": "1000000.01",
-       "rate": "0",
        "unit": "DOLLAR"
       }
      ],
@@ -225,16 +203,9 @@
        "unit": "DOLLAR"
       },
       {
-       "max": "100000",
-       "method": "PER_TIER",
-       "min": "0",
-       "rate": "0.037",
-       "unit": "DOLLAR"
-      },
-      {
        "max": "1000000",
        "method": "PER_TIER",
-       "min": "100000.01",
+       "min": "0",
        "rate": "0.037",
        "unit": "DOLLAR"
       }
@@ -248,7 +219,7 @@
    "brand_label": "IMB Bank",
    "cdr_product_id": "TSA-22-2",
    "checklist_status": "structured",
-   "content_hash": "baf7ebcd73656eed",
+   "content_hash": "26a6ccce5730489f",
    "customer_type": "personal",
    "effective_from": "2020-10-01T00:00:00+10:00",
    "effective_to": null,
@@ -293,17 +264,9 @@
     },
     {
      "bank_wording": null,
-     "max": "19999",
+     "max": "49999.99",
      "method": "WHOLE_BALANCE",
      "min": "10000",
-     "rate": "0.017",
-     "unit": "DOLLAR"
-    },
-    {
-     "bank_wording": null,
-     "max": "49999",
-     "method": "WHOLE_BALANCE",
-     "min": "20000",
      "rate": "0.017",
      "unit": "DOLLAR"
     },
@@ -317,17 +280,9 @@
     },
     {
      "bank_wording": null,
-     "max": "249999",
-     "method": "WHOLE_BALANCE",
-     "min": "100000",
-     "rate": "0.0225",
-     "unit": "DOLLAR"
-    },
-    {
-     "bank_wording": null,
      "max": null,
      "method": "WHOLE_BALANCE",
-     "min": "250000",
+     "min": "100000",
      "rate": "0.0225",
      "unit": "DOLLAR"
     }
@@ -337,7 +292,7 @@
    "brand_label": "IMB Bank",
    "cdr_product_id": "TSA-23-1",
    "checklist_status": "no_monthly_bonus",
-   "content_hash": "13ce303e3ae42c09",
+   "content_hash": "180abc08653320ba",
    "customer_type": "personal",
    "effective_from": "2020-10-01T00:00:00+10:00",
    "effective_to": null,
@@ -361,46 +316,14 @@
   "TSA-24-1": {
    "bank_id": "imb-bank",
    "bank_name": "IMB Bank",
-   "bank_page": null,
+   "bank_page": "https://www.imb.com.au/business/real-estate-account",
    "bank_terms_page": "https://www.imb.com.au/important-information",
    "base_rates": [
     {
      "bank_wording": null,
-     "max": "4999",
-     "method": "WHOLE_BALANCE",
-     "min": "0",
-     "rate": "0.0001",
-     "unit": "DOLLAR"
-    },
-    {
-     "bank_wording": null,
-     "max": "19999",
-     "method": "WHOLE_BALANCE",
-     "min": "5000",
-     "rate": "0.0001",
-     "unit": "DOLLAR"
-    },
-    {
-     "bank_wording": null,
-     "max": "49999",
-     "method": "WHOLE_BALANCE",
-     "min": "20000",
-     "rate": "0.0001",
-     "unit": "DOLLAR"
-    },
-    {
-     "bank_wording": null,
-     "max": "99999",
-     "method": "WHOLE_BALANCE",
-     "min": "50000",
-     "rate": "0.0001",
-     "unit": "DOLLAR"
-    },
-    {
-     "bank_wording": null,
      "max": null,
      "method": "WHOLE_BALANCE",
-     "min": "100000",
+     "min": "0",
      "rate": "0.0001",
      "unit": "DOLLAR"
     }
@@ -410,7 +333,7 @@
    "brand_label": "IMB Bank",
    "cdr_product_id": "TSA-24-1",
    "checklist_status": "no_monthly_bonus",
-   "content_hash": "675ef7973bd8dfab",
+   "content_hash": "08b1ae0e41782506",
    "customer_type": "business",
    "effective_from": "2020-10-01T00:00:00+10:00",
    "effective_to": null,
@@ -475,46 +398,14 @@
   "TSA-28-1": {
    "bank_id": "imb-bank",
    "bank_name": "IMB Bank",
-   "bank_page": null,
+   "bank_page": "https://www.imb.com.au/business/business-accounts#Tax-Management-Account",
    "bank_terms_page": "https://www.imb.com.au/important-information",
    "base_rates": [
     {
      "bank_wording": null,
-     "max": "4999",
-     "method": "WHOLE_BALANCE",
-     "min": "0",
-     "rate": "0.0001",
-     "unit": "DOLLAR"
-    },
-    {
-     "bank_wording": null,
-     "max": "19999",
-     "method": "WHOLE_BALANCE",
-     "min": "5000",
-     "rate": "0.0001",
-     "unit": "DOLLAR"
-    },
-    {
-     "bank_wording": null,
-     "max": "49999",
-     "method": "WHOLE_BALANCE",
-     "min": "20000",
-     "rate": "0.0001",
-     "unit": "DOLLAR"
-    },
-    {
-     "bank_wording": null,
-     "max": "99999",
-     "method": "WHOLE_BALANCE",
-     "min": "50000",
-     "rate": "0.0001",
-     "unit": "DOLLAR"
-    },
-    {
-     "bank_wording": null,
      "max": null,
      "method": "WHOLE_BALANCE",
-     "min": "100000",
+     "min": "0",
      "rate": "0.0001",
      "unit": "DOLLAR"
     }
@@ -524,7 +415,7 @@
    "brand_label": "IMB Bank",
    "cdr_product_id": "TSA-28-1",
    "checklist_status": "no_monthly_bonus",
-   "content_hash": "3e28e76890ae6209",
+   "content_hash": "9468bc0faca0b8e6",
    "customer_type": "business",
    "effective_from": "2020-10-01T00:00:00+10:00",
    "effective_to": null,
@@ -701,7 +592,7 @@
    "brand_label": "IMB Bank",
    "cdr_product_id": "TSA-33-1",
    "checklist_status": "no_monthly_bonus",
-   "content_hash": "806961400a445f11",
+   "content_hash": "ca66f9c2ed7ab9f2",
    "customer_type": "business",
    "effective_from": "2020-10-01T00:00:00+10:00",
    "effective_to": null,
@@ -735,30 +626,9 @@
      "offer_effective_to": null,
      "tiers": [
       {
-       "max": "49999",
-       "method": "WHOLE_BALANCE",
-       "min": "20000",
-       "rate": "0.02",
-       "unit": "DOLLAR"
-      },
-      {
-       "max": "99999",
-       "method": "WHOLE_BALANCE",
-       "min": "50000",
-       "rate": "0.02",
-       "unit": "DOLLAR"
-      },
-      {
-       "max": "249999",
-       "method": "WHOLE_BALANCE",
-       "min": "100000",
-       "rate": "0.02",
-       "unit": "DOLLAR"
-      },
-      {
        "max": null,
        "method": "WHOLE_BALANCE",
-       "min": "250000",
+       "min": "20000",
        "rate": "0.02",
        "unit": "DOLLAR"
       }
@@ -834,41 +704,9 @@
    "base_rates": [
     {
      "bank_wording": null,
-     "max": "4999",
-     "method": "WHOLE_BALANCE",
-     "min": "0",
-     "rate": "0.0001",
-     "unit": "DOLLAR"
-    },
-    {
-     "bank_wording": null,
-     "max": "19999",
-     "method": "WHOLE_BALANCE",
-     "min": "5000",
-     "rate": "0.0001",
-     "unit": "DOLLAR"
-    },
-    {
-     "bank_wording": null,
-     "max": "49999",
-     "method": "WHOLE_BALANCE",
-     "min": "20000",
-     "rate": "0.0001",
-     "unit": "DOLLAR"
-    },
-    {
-     "bank_wording": null,
-     "max": "99999",
-     "method": "WHOLE_BALANCE",
-     "min": "50000",
-     "rate": "0.0001",
-     "unit": "DOLLAR"
-    },
-    {
-     "bank_wording": null,
      "max": null,
      "method": "WHOLE_BALANCE",
-     "min": "100000",
+     "min": "0",
      "rate": "0.0001",
      "unit": "DOLLAR"
     }
@@ -878,7 +716,7 @@
    "brand_label": "IMB Bank",
    "cdr_product_id": "TSA-4-1",
    "checklist_status": "no_monthly_bonus",
-   "content_hash": "7e4476f64184bd63",
+   "content_hash": "8ec6775e8ec9a5ce",
    "customer_type": "personal",
    "effective_from": "2020-10-01T00:00:00+10:00",
    "effective_to": null,

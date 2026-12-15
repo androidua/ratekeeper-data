@@ -43,7 +43,7 @@
        "max": null,
        "method": null,
        "min": null,
-       "rate": "0.0565",
+       "rate": "0.0555",
        "unit": "DOLLAR"
       }
      ],
@@ -56,14 +56,14 @@
    "brand_label": "Defence Bank Limited",
    "cdr_product_id": "110",
    "checklist_status": "needs_override",
-   "content_hash": "e2396256104bbffc",
+   "content_hash": "507af8f00c29d401",
    "customer_type": "personal",
    "effective_from": "2026-04-01T00:00:00.000+11:00",
    "effective_to": "2029-12-31T00:00:00.000+11:00",
    "headline": {
     "base_rate": "0.001",
-    "bonus_rate": "0.0565",
-    "total_rate": "0.0575",
+    "bonus_rate": "0.0555",
+    "total_rate": "0.0565",
     "total_withheld_reason": null
    },
    "id": "defence-bank/110",
@@ -140,7 +140,7 @@
    "brand_label": "Defence Bank Limited",
    "cdr_product_id": "117",
    "checklist_status": "no_monthly_bonus",
-   "content_hash": "aaaeee2abca75f88",
+   "content_hash": "5cafc3b427362888",
    "customer_type": "personal",
    "effective_from": "2026-04-01T00:00:00.000+11:00",
    "effective_to": "2029-12-31T00:00:00.000+11:00",
@@ -156,14 +156,13 @@
      "balance_caps_in_text": [
       "250000"
      ],
-     "cdr_rate_type": "BONUS",
+     "cdr_rate_type": "INTRODUCTORY",
      "conditions": [],
      "duration": null,
      "flags": [
-      "INTRO_LENGTH_ONLY_IN_TEXT",
-      "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+      "INTRO_LENGTH_ONLY_IN_TEXT"
      ],
-     "key": "b-fc751f88",
+     "key": "b-160bd250",
      "kind": "introductory",
      "offer_effective_to": "2029-12-31T00:00:00.000+11:00",
      "tiers": [
@@ -171,7 +170,7 @@
        "max": null,
        "method": null,
        "min": null,
-       "rate": "0.0585",
+       "rate": "0.0535",
        "unit": "DOLLAR"
       }
      ],
@@ -187,8 +186,7 @@
    "name": "iSaver",
    "other_rates": [],
    "review_flags": [
-    "INTRO_LENGTH_ONLY_IN_TEXT",
-    "WELCOME_OFFER_PUBLISHED_AS_BONUS"
+    "INTRO_LENGTH_ONLY_IN_TEXT"
    ],
    "source_url": "https://product.defencebank.com.au/cds-au/v1/banking/products/117",
    "terms_hash": "cf1cbb66a638b486"
