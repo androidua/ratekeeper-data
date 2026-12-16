@@ -2,7 +2,7 @@
 
 This file is generated. Edit `config/survey_accounts.yaml` or `overrides/`, not this page.
 
-Data as at 2026-12-15 (UTC), from banks' public CDR product APIs. RateKeeper shows information published by banks. It is not financial advice and does not consider your circumstances. Rates can change; confirm with your bank.
+Data as at 2026-12-16 (UTC), from banks' public CDR product APIs. RateKeeper shows information published by banks. It is not financial advice and does not consider your circumstances. Rates can change; confirm with your bank.
 
 ## Result
 
@@ -363,7 +363,7 @@ Product ID `p-n-bank/280`, [bank page](https://www.pnbank.com.au/bank-and-save/s
 
 ## Beyond the 30
 
-Across every bank that answered, 107 personal accounts have a monthly bonus. 29 are fully structured and 78 need an override before the app could show them a checklist.
+Across every bank that answered, 108 personal accounts have a monthly bonus. 29 are fully structured and 79 need an override before the app could show them a checklist.
 
 ## How the accounts were chosen and timed
 

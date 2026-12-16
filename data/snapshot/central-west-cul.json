@@ -1,0 +1,698 @@
+{
+ "bank_name": "Central West CUL",
+ "normaliser_version": 1,
+ "products": {
+  "Cash_Management": {
+   "bank_id": "central-west-cul",
+   "bank_name": "Central West CUL",
+   "bank_page": "https://www.cwcu.com.au/savings/cash-management-account",
+   "bank_terms_page": "https://www.cwcu.com.au/disclosure-documents/conditions-of-use",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.013",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "24999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.014",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "25000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.022",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL WEST CREDIT UNION LTD",
+   "cdr_product_id": "Cash_Management",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "caddc639f01b9a4d",
+   "customer_type": "personal",
+   "effective_from": "2021-03-01T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0125",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-west-cul/Cash_Management",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S10 Cash Management Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ib.cwcu.com.au/openbanking/cds-au/v1/banking/products/Cash_Management",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Christmas_Account": {
+   "bank_id": "central-west-cul",
+   "bank_name": "Central West CUL",
+   "bank_page": "https://www.cwcu.com.au/savings/other-savings-accounts",
+   "bank_terms_page": "https://www.cwcu.com.au/disclosure-documents/conditions-of-use",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.019",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL WEST CREDIT UNION LTD",
+   "cdr_product_id": "Christmas_Account",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "0e3bfe29bf223a43",
+   "customer_type": "business",
+   "effective_from": "2021-03-01T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.019",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-west-cul/Christmas_Account",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S4 Christmas Club Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ib.cwcu.com.au/openbanking/cds-au/v1/banking/products/Christmas_Account",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Community_Proud": {
+   "bank_id": "central-west-cul",
+   "bank_name": "Central West CUL",
+   "bank_page": "https://www.cwcu.com.au/savings/community-proud",
+   "bank_terms_page": "https://www.cwcu.com.au/disclosure-documents/conditions-of-use",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "199.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "200",
+     "rate": "0.013",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.022",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL WEST CREDIT UNION LTD",
+   "cdr_product_id": "Community_Proud",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "38f0b6552842acb5",
+   "customer_type": "personal",
+   "effective_from": "2021-03-01T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-west-cul/Community_Proud",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S5 Community Proud Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ib.cwcu.com.au/openbanking/cds-au/v1/banking/products/Community_Proud",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "E_Access": {
+   "bank_id": "central-west-cul",
+   "bank_name": "Central West CUL",
+   "bank_page": "https://www.cwcu.com.au/savings/eaccess-saver",
+   "bank_terms_page": "https://www.cwcu.com.au/disclosure-documents/conditions-of-use",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0135",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.0155",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL WEST CREDIT UNION LTD",
+   "cdr_product_id": "E_Access",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "a840d05a19c7d092",
+   "customer_type": "personal",
+   "effective_from": "2021-03-01T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0135",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-west-cul/E_Access",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S8 E Access Saver Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ib.cwcu.com.au/openbanking/cds-au/v1/banking/products/E_Access",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Golden_Account": {
+   "bank_id": "central-west-cul",
+   "bank_name": "Central West CUL",
+   "bank_page": "https://www.cwcu.com.au/savings/other-savings-accounts",
+   "bank_terms_page": "https://www.cwcu.com.au/disclosure-documents/conditions-of-use",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "24999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.013",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "25000",
+     "rate": "0.0205",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL WEST CREDIT UNION LTD",
+   "cdr_product_id": "Golden_Account",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "1ea3f6af29783ef1",
+   "customer_type": "personal",
+   "effective_from": "2021-03-01T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.013",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-west-cul/Golden_Account",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S6 Golden Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ib.cwcu.com.au/openbanking/cds-au/v1/banking/products/Golden_Account",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Investment_Savings": {
+   "bank_id": "central-west-cul",
+   "bank_name": "Central West CUL",
+   "bank_page": "https://www.cwcu.com.au/savings/investment-savings-account",
+   "bank_terms_page": "https://www.cwcu.com.au/savings/investment-savings-account",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "199.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "200",
+     "rate": "0.013",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "20000",
+     "rate": "0.015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.022",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL WEST CREDIT UNION LTD",
+   "cdr_product_id": "Investment_Savings",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "2ce0ca7fb5d079c1",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-west-cul/Investment_Savings",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "INVESTMENT SAVINGS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ib.cwcu.com.au/openbanking/cds-au/v1/banking/products/Investment_Savings",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "No_2_Deposit_account": {
+   "bank_id": "central-west-cul",
+   "bank_name": "Central West CUL",
+   "bank_page": "https://www.cwcu.com.au/savings/other-savings-accounts",
+   "bank_terms_page": "https://www.cwcu.com.au/disclosure-documents/conditions-of-use",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL WEST CREDIT UNION LTD",
+   "cdr_product_id": "No_2_Deposit_account",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "68806d3ea8bbe40a",
+   "customer_type": "personal",
+   "effective_from": "2021-03-01T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-west-cul/No_2_Deposit_account",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "No 2 Deposit Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ib.cwcu.com.au/openbanking/cds-au/v1/banking/products/No_2_Deposit_account",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "On_Call": {
+   "bank_id": "central-west-cul",
+   "bank_name": "Central West CUL",
+   "bank_page": "https://www.cwcu.com.au/savings/on-call-savings",
+   "bank_terms_page": "https://www.cwcu.com.au/disclosure-documents/conditions-of-use",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL WEST CREDIT UNION LTD",
+   "cdr_product_id": "On_Call",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "6db38a1e057be5e1",
+   "customer_type": "personal",
+   "effective_from": "2021-03-01T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-west-cul/On_Call",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S1 On Call Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ib.cwcu.com.au/openbanking/cds-au/v1/banking/products/On_Call",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S12_Smart": {
+   "bank_id": "central-west-cul",
+   "bank_name": "Central West CUL",
+   "bank_page": "https://www.cwcu.com.au/savings/on-call-savings",
+   "bank_terms_page": "https://www.cwcu.com.au/disclosure-documents/conditions-of-use",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0125",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.013",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "24999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.014",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "25000",
+     "rate": "0.0145",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.022",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL WEST CREDIT UNION LTD",
+   "cdr_product_id": "S12_Smart",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "41599930e46e98e9",
+   "customer_type": "personal",
+   "effective_from": "2021-03-25T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0125",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-west-cul/S12_Smart",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": 18,
+   "name": "S12 Smart",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ib.cwcu.com.au/openbanking/cds-au/v1/banking/products/S12_Smart",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S2_Budget_Deposit_Account": {
+   "bank_id": "central-west-cul",
+   "bank_name": "Central West CUL",
+   "bank_page": "https://www.cwcu.com.au/savings/other-savings-accounts",
+   "bank_terms_page": "https://www.cwcu.com.au/disclosure-documents/conditions-of-use",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL WEST CREDIT UNION LTD",
+   "cdr_product_id": "S2_Budget_Deposit_Account",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "df56fe06600bb2ad",
+   "customer_type": "personal",
+   "effective_from": "2021-03-01T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-west-cul/S2_Budget_Deposit_Account",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S2 Budget Savings Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ib.cwcu.com.au/openbanking/cds-au/v1/banking/products/S2_Budget_Deposit_Account",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S90_Business": {
+   "bank_id": "central-west-cul",
+   "bank_name": "Central West CUL",
+   "bank_page": "https://www.cwcu.com.au/savings/on-call-savings",
+   "bank_terms_page": "https://www.cwcu.com.au/disclosure-documents/conditions-of-use",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "0",
+     "rate": "0.0115",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "5000",
+     "rate": "0.012",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "24999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "10000",
+     "rate": "0.013",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "WHOLE_BALANCE",
+     "min": "25000",
+     "rate": "0.014",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "WHOLE_BALANCE",
+     "min": "50000",
+     "rate": "0.0175",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL WEST CREDIT UNION LTD",
+   "cdr_product_id": "S90_Business",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "86ecbd0206c7b8d2",
+   "customer_type": "business",
+   "effective_from": "2021-03-25T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0115",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-west-cul/S90_Business",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S90 Business Smart",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ib.cwcu.com.au/openbanking/cds-au/v1/banking/products/S90_Business",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "Whole_of_Pay": {
+   "bank_id": "central-west-cul",
+   "bank_name": "Central West CUL",
+   "bank_page": "https://www.cwcu.com.au/savings/other-savings-accounts",
+   "bank_terms_page": "https://www.cwcu.com.au/disclosure-documents/conditions-of-use",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL WEST CREDIT UNION LTD",
+   "cdr_product_id": "Whole_of_Pay",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "e8ec3fac43d54ef0",
+   "customer_type": "personal",
+   "effective_from": "2021-03-01T00:00:00.000+11:00",
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0005",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-west-cul/Whole_of_Pay",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "S7 Whole of Pay Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://ib.cwcu.com.au/openbanking/cds-au/v1/banking/products/Whole_of_Pay",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

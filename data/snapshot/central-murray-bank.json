@@ -1,0 +1,591 @@
+{
+ "bank_name": "Central Murray Bank",
+ "normaliser_version": 1,
+ "products": {
+  "S11_Std": {
+   "bank_id": "central-murray-bank",
+   "bank_name": "Central Murray Bank",
+   "bank_page": "https://www.centralmurray.bank/business-banking/business-account/",
+   "bank_terms_page": "https://www.centralmurray.bank/support/regulatory/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL MURRAY CREDIT UNION LIMITED",
+   "cdr_product_id": "S11_Std",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "80ae907f7699feb6",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-murray-bank/S11_Std",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "BUSINESS ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.centralmurray.bank/openbanking/cds-au/v1/banking/products/S11_Std",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S12_Std": {
+   "bank_id": "central-murray-bank",
+   "bank_name": "Central Murray Bank",
+   "bank_page": "https://www.centralmurray.bank/business-banking/gst-account/",
+   "bank_terms_page": "https://www.centralmurray.bank/support/regulatory/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL MURRAY CREDIT UNION LIMITED",
+   "cdr_product_id": "S12_Std",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "e0be0a31f126267f",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-murray-bank/S12_Std",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "GST ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.centralmurray.bank/openbanking/cds-au/v1/banking/products/S12_Std",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S15_Std": {
+   "bank_id": "central-murray-bank",
+   "bank_name": "Central Murray Bank",
+   "bank_page": "https://www.centralmurray.bank/personal-banking/savings-accounts/notice-of-withdrawal/",
+   "bank_terms_page": "https://www.centralmurray.bank/support/regulatory/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "9999.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "PER_TIER",
+     "min": "10000",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.0015",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL MURRAY CREDIT UNION LIMITED",
+   "cdr_product_id": "S15_Std",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "05421d79964bba7c",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-murray-bank/S15_Std",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "NOTICE OF WITHDRAWAL",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.centralmurray.bank/openbanking/cds-au/v1/banking/products/S15_Std",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S1_Std": {
+   "bank_id": "central-murray-bank",
+   "bank_name": "Central Murray Bank",
+   "bank_page": "https://www.centralmurray.bank/personal-banking/",
+   "bank_terms_page": "https://www.centralmurray.bank/support/regulatory/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL MURRAY CREDIT UNION LIMITED",
+   "cdr_product_id": "S1_Std",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d5ece5df64ff76ba",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-murray-bank/S1_Std",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "AT CALL SAVINGS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.centralmurray.bank/openbanking/cds-au/v1/banking/products/S1_Std",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S4_Std": {
+   "bank_id": "central-murray-bank",
+   "bank_name": "Central Murray Bank",
+   "bank_page": "https://www.centralmurray.bank/personal-banking/transactional-accounts/budget-account/",
+   "bank_terms_page": "https://www.centralmurray.bank/support/regulatory/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL MURRAY CREDIT UNION LIMITED",
+   "cdr_product_id": "S4_Std",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d5ece5df64ff76ba",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-murray-bank/S4_Std",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "AT CALL SAVINGS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.centralmurray.bank/openbanking/cds-au/v1/banking/products/S4_Std",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S5_Std": {
+   "bank_id": "central-murray-bank",
+   "bank_name": "Central Murray Bank",
+   "bank_page": "https://www.centralmurray.bank/personal-banking/savings-accounts/christmas-club/",
+   "bank_terms_page": "https://www.centralmurray.bank/support/regulatory/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0055",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL MURRAY CREDIT UNION LIMITED",
+   "cdr_product_id": "S5_Std",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "4eb012e18ebf7007",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0055",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-murray-bank/S5_Std",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "CHRISTMAS CLUB ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.centralmurray.bank/openbanking/cds-au/v1/banking/products/S5_Std",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S6_Std": {
+   "bank_id": "central-murray-bank",
+   "bank_name": "Central Murray Bank",
+   "bank_page": "https://www.centralmurray.bank/personal-banking/youth-accounts/youth-saver-account/",
+   "bank_terms_page": "https://www.centralmurray.bank/support/regulatory/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0225",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL MURRAY CREDIT UNION LIMITED",
+   "cdr_product_id": "S6_Std",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "87d9b232b0be8d54",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0225",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-murray-bank/S6_Std",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 18,
+   "min_age": null,
+   "name": "SUPER SAVER ACCOUNT",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.centralmurray.bank/openbanking/cds-au/v1/banking/products/S6_Std",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S7_Std": {
+   "bank_id": "central-murray-bank",
+   "bank_name": "Central Murray Bank",
+   "bank_page": "https://www.centralmurray.bank/business-banking/premium-business-account/",
+   "bank_terms_page": "https://www.centralmurray.bank/support/regulatory/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "99999.99",
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "199999.99",
+     "method": "PER_TIER",
+     "min": "100000",
+     "rate": "0.0015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "299999.99",
+     "method": "PER_TIER",
+     "min": "200000",
+     "rate": "0.0015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "399999.99",
+     "method": "PER_TIER",
+     "min": "300000",
+     "rate": "0.0015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "499999.99",
+     "method": "PER_TIER",
+     "min": "400000",
+     "rate": "0.0015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "599999.99",
+     "method": "PER_TIER",
+     "min": "500000",
+     "rate": "0.0015",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "600000",
+     "rate": "0.0015",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL MURRAY CREDIT UNION LIMITED",
+   "cdr_product_id": "S7_Std",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "059bf9b603a20c6a",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-murray-bank/S7_Std",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "PREMIUM BUSINESS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.centralmurray.bank/openbanking/cds-au/v1/banking/products/S7_Std",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S8_Std": {
+   "bank_id": "central-murray-bank",
+   "bank_name": "Central Murray Bank",
+   "bank_page": "https://www.centralmurray.bank/personal-banking/transactional-accounts/everyday-access/",
+   "bank_terms_page": "https://www.centralmurray.bank/support/regulatory/disclosure-statements/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "19999.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "20000",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0005",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "CENTRAL MURRAY CREDIT UNION LIMITED",
+   "cdr_product_id": "S8_Std",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "b1d152c9b8f55f00",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "central-murray-bank/S8_Std",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "EVERYDAY ACCESS",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://secure.centralmurray.bank/openbanking/cds-au/v1/banking/products/S8_Std",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

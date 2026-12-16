@@ -1,0 +1,364 @@
+{
+ "bank_name": "QBANK",
+ "normaliser_version": 1,
+ "products": {
+  "S12_Pension": {
+   "bank_id": "qbank",
+   "bank_name": "QBANK",
+   "bank_page": "https://www.qbank.com.au/products/accounts/retirement-accounts",
+   "bank_terms_page": "https://www.qbank.com.au/terms-conditions",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "4999.99",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": "49999.99",
+     "method": "PER_TIER",
+     "min": "5000",
+     "rate": "0.0195",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "50000",
+     "rate": "0.0335",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "QBANK",
+   "cdr_product_id": "S12_Pension",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "9f99b8545456c8e4",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "qbank/S12_Pension",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Pension Plus Account",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://banking.qbank.com.au/openbanking/cds-au/v1/banking/products/S12_Pension",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S18_Teen_Netlink": {
+   "bank_id": "qbank",
+   "bank_name": "QBANK",
+   "bank_page": "https://www.qbank.com.au/products/accounts/junior-and-teen-accounts/teen-netlink-direct-savings",
+   "bank_terms_page": "https://www.qbank.com.au/terms-conditions",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0335",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "QBANK",
+   "cdr_product_id": "S18_Teen_Netlink",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "778f9cbf7df344de",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0335",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "qbank/S18_Teen_Netlink",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Teen Netlink Direct Savings",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://banking.qbank.com.au/openbanking/cds-au/v1/banking/products/S18_Teen_Netlink",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S19_Intro": {
+   "bank_id": "qbank",
+   "bank_name": "QBANK",
+   "bank_page": "https://www.qbank.com.au/banking-accounts/savings-accounts/intro-saver/",
+   "bank_terms_page": "https://www.qbank.com.au/terms-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "250000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0585",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "250000.01",
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "QBANK",
+   "cdr_product_id": "S19_Intro",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "e3ab39bbea0bc15c",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0585",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "qbank/S19_Intro",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Intro Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://banking.qbank.com.au/openbanking/cds-au/v1/banking/products/S19_Intro",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S20_Netlink": {
+   "bank_id": "qbank",
+   "bank_name": "QBANK",
+   "bank_page": "https://www.qbank.com.au/products/accounts/savings-accounts/netlink-direct/",
+   "bank_terms_page": "https://www.qbank.com.au/terms-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.027",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "QBANK",
+   "cdr_product_id": "S20_Netlink",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "5cb2a173359617ce",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.027",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "qbank/S20_Netlink",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Netlink",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://banking.qbank.com.au/openbanking/cds-au/v1/banking/products/S20_Netlink",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S70_Bonus": {
+   "bank_id": "qbank",
+   "bank_name": "QBANK",
+   "bank_page": "https://www.qbank.com.au/products/accounts/savings-accounts/bonus-saver/",
+   "bank_terms_page": "https://www.qbank.com.au/terms-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": "1000000",
+     "method": "PER_TIER",
+     "min": "0",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    },
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": "PER_TIER",
+     "min": "1000000.01",
+     "rate": "0.0001",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [
+    "Bonus Interest paid if you deposit $200 or more in a month and no withdrawals."
+   ],
+   "bonuses": [
+    {
+     "balance_caps_in_text": [],
+     "bonus_paid": "not_stated",
+     "cdr_rate_type": "BONUS",
+     "conditions": [],
+     "deadline": "month_end",
+     "deadline_source": "assumed",
+     "duration": null,
+     "flags": [
+      "NO_CONDITIONS_PUBLISHED"
+     ],
+     "key": "b-82031d74",
+     "kind": "unclear",
+     "suggested_conditions": [
+      {
+       "type": "MIN_DEPOSIT_AMOUNT",
+       "value": "200"
+      },
+      {
+       "type": "MAX_WITHDRAWALS",
+       "value": "0"
+      }
+     ],
+     "tiers": [
+      {
+       "max": "1000000",
+       "method": "PER_TIER",
+       "min": "0",
+       "rate": "0.0544",
+       "unit": "DOLLAR"
+      }
+     ],
+     "wording": []
+    }
+   ],
+   "brand_label": "QBANK",
+   "cdr_product_id": "S70_Bonus",
+   "checklist_status": "needs_override",
+   "content_hash": "5c89e264fd39acfd",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0001",
+    "bonus_rate": "0.0544",
+    "total_rate": "0.0545",
+    "total_withheld_reason": null
+   },
+   "id": "qbank/S70_Bonus",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Bonus Saver",
+   "other_rates": [],
+   "review_flags": [
+    "NO_CONDITIONS_PUBLISHED"
+   ],
+   "source_url": "https://banking.qbank.com.au/openbanking/cds-au/v1/banking/products/S70_Bonus",
+   "terms_hash": "29f925c4b06607ec"
+  },
+  "S7_Junior": {
+   "bank_id": "qbank",
+   "bank_name": "QBANK",
+   "bank_page": "https://qbank.com.au/banking-accounts/savings-accounts/junior-saver/",
+   "bank_terms_page": "https://www.qbank.com.au/terms-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.0295",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "QBANK",
+   "cdr_product_id": "S7_Junior",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "d3cd9c6491f4fd41",
+   "customer_type": "personal",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.0295",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "qbank/S7_Junior",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": 12,
+   "min_age": null,
+   "name": "Junior Saver",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://banking.qbank.com.au/openbanking/cds-au/v1/banking/products/S7_Junior",
+   "terms_hash": "cf1cbb66a638b486"
+  },
+  "S8_Xmas": {
+   "bank_id": "qbank",
+   "bank_name": "QBANK",
+   "bank_page": "https://www.qbank.com.au/products/accounts/savings-accounts/christmas-club-account/",
+   "bank_terms_page": "https://www.qbank.com.au/terms-conditions/",
+   "base_rates": [
+    {
+     "bank_wording": null,
+     "max": null,
+     "method": null,
+     "min": null,
+     "rate": "0.029",
+     "unit": "DOLLAR"
+    }
+   ],
+   "bonus_notes": [],
+   "bonuses": [],
+   "brand_label": "QBANK",
+   "cdr_product_id": "S8_Xmas",
+   "checklist_status": "no_monthly_bonus",
+   "content_hash": "4d4cc6afe3831ab8",
+   "customer_type": "business",
+   "effective_from": null,
+   "effective_to": null,
+   "headline": {
+    "base_rate": "0.029",
+    "bonus_rate": null,
+    "total_rate": null,
+    "total_withheld_reason": "no_monthly_bonus"
+   },
+   "id": "qbank/S8_Xmas",
+   "intro_rates": [],
+   "listed": true,
+   "max_age": null,
+   "min_age": null,
+   "name": "Christmas Club",
+   "other_rates": [],
+   "review_flags": [],
+   "source_url": "https://banking.qbank.com.au/openbanking/cds-au/v1/banking/products/S8_Xmas",
+   "terms_hash": "cf1cbb66a638b486"
+  }
+ }
+}

@@ -1537,12 +1537,139 @@
  "central-murray-bank": {
   "brand_id": "f9ccd1f0-04a7-eb11-a822-000d3a884a20",
   "name": "Central Murray Bank",
-  "products": {}
+  "products": {
+   "S10_Std": {
+    "first_seen": "2026-12-16",
+    "name": "MORTGAGE OFFSET ACCOUNT",
+    "unlisted_since": null
+   },
+   "S11_Std": {
+    "first_seen": "2026-12-16",
+    "name": "BUSINESS ACCOUNT",
+    "unlisted_since": null
+   },
+   "S12_Std": {
+    "first_seen": "2026-12-16",
+    "name": "GST ACCOUNT",
+    "unlisted_since": null
+   },
+   "S15_Std": {
+    "first_seen": "2026-12-16",
+    "name": "NOTICE OF WITHDRAWAL",
+    "unlisted_since": null
+   },
+   "S1_Std": {
+    "first_seen": "2026-12-16",
+    "name": "AT CALL SAVINGS",
+    "unlisted_since": null
+   },
+   "S4_Std": {
+    "first_seen": "2026-12-16",
+    "name": "AT CALL SAVINGS",
+    "unlisted_since": null
+   },
+   "S5_Std": {
+    "first_seen": "2026-12-16",
+    "name": "CHRISTMAS CLUB ACCOUNT",
+    "unlisted_since": null
+   },
+   "S65_Std": {
+    "first_seen": "2026-12-16",
+    "name": "PENSIONER SINGLE",
+    "unlisted_since": null
+   },
+   "S66_Std": {
+    "first_seen": "2026-12-16",
+    "name": "PENSIONER JOINT",
+    "unlisted_since": null
+   },
+   "S6_Std": {
+    "first_seen": "2026-12-16",
+    "name": "SUPER SAVER ACCOUNT",
+    "unlisted_since": null
+   },
+   "S7_Std": {
+    "first_seen": "2026-12-16",
+    "name": "PREMIUM BUSINESS",
+    "unlisted_since": null
+   },
+   "S8_Std": {
+    "first_seen": "2026-12-16",
+    "name": "EVERYDAY ACCESS",
+    "unlisted_since": null
+   }
+  }
  },
  "central-west-cul": {
   "brand_id": "a8fcc391-7625-ec11-a827-000d3a884a20",
   "name": "Central West CUL",
-  "products": {}
+  "products": {
+   "Cash_Management": {
+    "first_seen": "2026-12-16",
+    "name": "S10 Cash Management Account",
+    "unlisted_since": null
+   },
+   "Christmas_Account": {
+    "first_seen": "2026-12-16",
+    "name": "S4 Christmas Club Account",
+    "unlisted_since": null
+   },
+   "Community_Proud": {
+    "first_seen": "2026-12-16",
+    "name": "S5 Community Proud Account",
+    "unlisted_since": null
+   },
+   "E_Access": {
+    "first_seen": "2026-12-16",
+    "name": "S8 E Access Saver Account",
+    "unlisted_since": null
+   },
+   "Golden_Account": {
+    "first_seen": "2026-12-16",
+    "name": "S6 Golden Account",
+    "unlisted_since": null
+   },
+   "Investment_Savings": {
+    "first_seen": "2026-12-16",
+    "name": "INVESTMENT SAVINGS",
+    "unlisted_since": null
+   },
+   "Mortgage_Offset_Account": {
+    "first_seen": "2026-12-16",
+    "name": "S11 Mortgage Offset Account",
+    "unlisted_since": null
+   },
+   "No_2_Deposit_account": {
+    "first_seen": "2026-12-16",
+    "name": "No 2 Deposit Account",
+    "unlisted_since": null
+   },
+   "On_Call": {
+    "first_seen": "2026-12-16",
+    "name": "S1 On Call Account",
+    "unlisted_since": null
+   },
+   "S12_Smart": {
+    "first_seen": "2026-12-16",
+    "name": "S12 Smart",
+    "unlisted_since": null
+   },
+   "S2_Budget_Deposit_Account": {
+    "first_seen": "2026-12-16",
+    "name": "S2 Budget Savings Account",
+    "unlisted_since": null
+   },
+   "S90_Business": {
+    "first_seen": "2026-12-16",
+    "name": "S90 Business Smart",
+    "unlisted_since": null
+   },
+   "Whole_of_Pay": {
+    "first_seen": "2026-12-16",
+    "name": "S7 Whole of Pay Account",
+    "unlisted_since": null
+   }
+  }
  },
  "coastline-bank": {
   "brand_id": "439e1c2a-b0be-eb11-a823-000d3a884a20",
@@ -3704,7 +3831,53 @@
  "qbank": {
   "brand_id": "2830e32a-4edd-eb11-a824-000d3a884a20",
   "name": "QBANK",
-  "products": {}
+  "products": {
+   "S12_Pension": {
+    "first_seen": "2026-12-16",
+    "name": "Pension Plus Account",
+    "unlisted_since": null
+   },
+   "S18_Teen_Netlink": {
+    "first_seen": "2026-12-16",
+    "name": "Teen Netlink Direct Savings",
+    "unlisted_since": null
+   },
+   "S19_Intro": {
+    "first_seen": "2026-12-16",
+    "name": "Intro Saver",
+    "unlisted_since": null
+   },
+   "S1_Oncall": {
+    "first_seen": "2026-12-16",
+    "name": "On Call",
+    "unlisted_since": null
+   },
+   "S20_Netlink": {
+    "first_seen": "2026-12-16",
+    "name": "Netlink",
+    "unlisted_since": null
+   },
+   "S6_Everyday": {
+    "first_seen": "2026-12-16",
+    "name": "Everyday Plus",
+    "unlisted_since": null
+   },
+   "S70_Bonus": {
+    "first_seen": "2026-12-16",
+    "name": "Bonus Saver",
+    "unlisted_since": null
+   },
+   "S7_Junior": {
+    "first_seen": "2026-12-16",
+    "name": "Junior Saver",
+    "unlisted_since": null
+   },
+   "S8_Xmas": {
+    "first_seen": "2026-12-16",
+    "name": "Christmas Club",
+    "unlisted_since": null
+   }
+  }
  },
  "qudos-bank": {
   "brand_id": "ac4892a0-44ad-eb11-a822-000d3a884a20",
