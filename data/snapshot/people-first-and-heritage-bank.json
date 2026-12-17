@@ -224,9 +224,9 @@
    "base_rates": [
     {
      "bank_wording": "Credit interest paid on full balance.",
-     "max": "4999",
+     "max": "4999.99",
      "method": null,
-     "min": "1",
+     "min": "0",
      "rate": "0.0185",
      "unit": "DOLLAR"
     },
@@ -244,7 +244,7 @@
    "brand_label": "People First Bank",
    "cdr_product_id": "525d32b2-bade-4a4b-ad84-4dc8353c78a4",
    "checklist_status": "no_monthly_bonus",
-   "content_hash": "66a7194929aadc73",
+   "content_hash": "9f054c9db31d9c34",
    "customer_type": "business",
    "effective_from": null,
    "effective_to": null,

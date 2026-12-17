@@ -725,7 +725,7 @@
      "max": "499999.99",
      "method": "WHOLE_BALANCE",
      "min": "250000",
-     "rate": "0.02825",
+     "rate": "0.03625",
      "unit": "DOLLAR"
     },
     {
@@ -733,7 +733,7 @@
      "max": "2499999.99",
      "method": "WHOLE_BALANCE",
      "min": "500000",
-     "rate": "0.03825",
+     "rate": "0.04625",
      "unit": "DOLLAR"
     },
     {
@@ -749,7 +749,7 @@
      "max": null,
      "method": "WHOLE_BALANCE",
      "min": "2500000",
-     "rate": "0.04825",
+     "rate": "0.05625",
      "unit": "DOLLAR"
     }
    ],
@@ -758,7 +758,7 @@
    "brand_label": "CommBank",
    "cdr_product_id": "8bba7e425a5a4eeb8ecb7eec4daadf0c",
    "checklist_status": "no_monthly_bonus",
-   "content_hash": "a7c2e4c315ff760e",
+   "content_hash": "413addd6d52a3831",
    "customer_type": "personal",
    "effective_from": null,
    "effective_to": null,
@@ -1053,7 +1053,7 @@
      "max": "499999.99",
      "method": "WHOLE_BALANCE",
      "min": "250000",
-     "rate": "0.02825",
+     "rate": "0.03625",
      "unit": "DOLLAR"
     },
     {
@@ -1061,7 +1061,7 @@
      "max": "2499999.99",
      "method": "WHOLE_BALANCE",
      "min": "500000",
-     "rate": "0.03825",
+     "rate": "0.04625",
      "unit": "DOLLAR"
     },
     {
@@ -1077,7 +1077,7 @@
      "max": null,
      "method": "WHOLE_BALANCE",
      "min": "2500000",
-     "rate": "0.04825",
+     "rate": "0.05625",
      "unit": "DOLLAR"
     }
    ],
@@ -1086,7 +1086,7 @@
    "brand_label": "CommBank",
    "cdr_product_id": "b9e5529bf94f46e5a30b1baea8db0df5",
    "checklist_status": "no_monthly_bonus",
-   "content_hash": "ad82869a1d2a6a6b",
+   "content_hash": "1cfc7ea9e2641eb8",
    "customer_type": "business",
    "effective_from": null,
    "effective_to": null,
