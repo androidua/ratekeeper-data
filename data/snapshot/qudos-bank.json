@@ -504,7 +504,7 @@
    },
    "id": "qudos-bank/e161e7d5-cb52-4481-b4b8-9b31724bfd4c",
    "intro_rates": [],
-   "listed": true,
+   "listed": false,
    "max_age": null,
    "min_age": null,
    "name": "Retirement Savings Account",

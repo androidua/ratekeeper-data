@@ -304,7 +304,7 @@
      "max": null,
      "method": "WHOLE_BALANCE",
      "min": "1",
-     "rate": "0.02",
+     "rate": "0.0375",
      "unit": "DOLLAR"
     }
    ],
@@ -313,7 +313,7 @@
    "brand_label": "GEELONG BANK",
    "cdr_product_id": "S70",
    "checklist_status": "no_monthly_bonus",
-   "content_hash": "5f21c1044f7c7ccc",
+   "content_hash": "d7e97a9c9554fa31",
    "customer_type": "personal",
    "effective_from": null,
    "effective_to": null,
@@ -353,7 +353,7 @@
      "max": null,
      "method": "PER_TIER",
      "min": "1",
-     "rate": "0.047",
+     "rate": "0.0485",
      "unit": "DOLLAR"
     }
    ],
@@ -362,7 +362,7 @@
    "brand_label": "GEELONG BANK",
    "cdr_product_id": "S75",
    "checklist_status": "no_monthly_bonus",
-   "content_hash": "994d0fefc9441158",
+   "content_hash": "195e492b1009398b",
    "customer_type": "personal",
    "effective_from": null,
    "effective_to": null,

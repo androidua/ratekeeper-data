@@ -390,6 +390,12 @@
   "product": ""
  },
  {
+  "brand": "qudos-bank",
+  "code": "KEPT_LAST_GOOD_COPY",
+  "detail": "gone",
+  "product": "Retirement Savings Account"
+ },
+ {
   "brand": "royal-automobile-club-of-queensland-racq",
   "code": "BANK_DID_NOT_ANSWER",
   "detail": "ConnectError after 4 attempts",
@@ -727,8 +733,146 @@
  },
  {
   "brand": "westpac",
-  "code": "BANK_DID_NOT_ANSWER",
-  "detail": "HTTP 422",
-  "product": ""
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Business Cash Reserve Savings"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 10000",
+  "product": "Business Cash Reserve Savings"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 25000",
+  "product": "Business Cash Reserve Savings"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Business Cash Reserve Savings"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 5000",
+  "product": "Business Cash Reserve Savings"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Business Cash Reserve Savings"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 500000",
+  "product": "Business Cash Reserve Savings"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Business Premium Cash Reserve"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 10000",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 100000",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 1000000",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 20000",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 500000",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 5000000",
+  "product": "Cash Investment Account"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 0",
+  "product": "Community Solutions Cash Reserve"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 10000",
+  "product": "Community Solutions Cash Reserve"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 25000",
+  "product": "Community Solutions Cash Reserve"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 250000",
+  "product": "Community Solutions Cash Reserve"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 5000",
+  "product": "Community Solutions Cash Reserve"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 50000",
+  "product": "Community Solutions Cash Reserve"
+ },
+ {
+  "brand": "westpac",
+  "code": "DEPOSIT_CONDITION_IGNORED",
+  "detail": "value 500000",
+  "product": "Community Solutions Cash Reserve"
  }
 ]
