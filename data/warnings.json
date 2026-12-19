@@ -366,6 +366,12 @@
   "product": "Purple Bonus Saver"
  },
  {
+  "brand": "central-west-cul",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 502 after 4 attempts",
+  "product": ""
+ },
+ {
   "brand": "credit-union-sa",
   "code": "NON_STANDARD_CONDITION_TYPE",
   "detail": "ProductRateCondition",
