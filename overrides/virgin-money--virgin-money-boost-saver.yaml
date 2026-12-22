@@ -9,9 +9,10 @@ status: draft
 checked_by: ""
 checked_on: ""
 minutes_taken: ""
-bank_page: "https://virginmoney.com.au/bank-and-save/accounts/boost-saver.html"
+bank_page: "https://www.virginmoney.com.au/bank-and-save/boost-saver"
 checked_against: "3c9f82645b0852d4"
 # Why it needs checking: CONDITIONS_ONLY_IN_TEXT, DEPOSIT_SOURCE_IN_TEXT, DIFFERS_BY_AGE, OPTIONAL_LOCK_FEATURE, OTHER_ACCOUNT_INVOLVED, SEVERAL_BONUSES, WITHDRAWAL_RULE_ONLY_IN_TEXT
+notes: "Drafted from the bank page on 23 December 2026, still to be checked by a person. Meeting the conditions this month earns the bonus next month. The Lock Saver rate is for customers 18 and over who also meet the monthly conditions."
 rate_rule:
   method: add_to_base
   bonuses: [b-2a95e5a9]
@@ -28,7 +29,7 @@ bonuses:
         value: "5"
         label: "Make at least 5 purchases, direct debits or BPAY payments (not needed if you are under 18)"
     deadline: month_end
-    bonus_paid: not_stated
+    bonus_paid: next_month
   # Bonus rate today: 0.50%. The bank's own words:
   #   Additional variable interest rate earned on a Boost Saver where the optional Lock Saver Feature is enabled.
   #   Additional variable interest rate earned on a Boost Saver where the optional Lock Saver Feature is enabled. Provide 32 days' advance notice to unlock your account or withdraw your money.
@@ -39,5 +40,11 @@ bonuses:
       - type: OTHER
         kind: eligibility
         label: "Turn on the optional Lock Saver feature, which needs 32 days' notice to withdraw"
+      - type: OTHER
+        kind: eligibility
+        label: "Be 18 or over"
+      - type: OTHER
+        kind: eligibility
+        label: "Also meet the monthly conditions for the bonus rate"
     deadline: month_end
     bonus_paid: not_stated

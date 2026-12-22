@@ -206,7 +206,7 @@ def write(store: Store, override_folder: Path) -> Path:
             rates = f"{percent(h['base_rate'])} + several"
         time = f"{r['measured']} (timed)" if r["measured"] is not None else str(r["minutes"])
         why = [EXPLAIN.get(f, f) for f in r["raw"]["review_flags"]]
-        if not r["raw"]["listed"]:
+        if not r["now"]["listed"]:
             why.append("closed to new customers")
         status = names[r["group"]]
         if r["now"]["override"]:

@@ -14,7 +14,7 @@ checked_against: "d8606ed8efea211f"
 # Why it needs checking: DEADLINE_IN_TEXT, WITHDRAWAL_RULE_ONLY_IN_TEXT
 # The bank also says, elsewhere in the same record:
 #   To receive bonus interest, make at least one deposit of any amount (excluding interest) on or before the close of business on the last business day of the month, where you make a withdrawal the total deposits exceeds the total withdrawals made during the month.
-notes: "The CDR record describes this rule two ways: deposits higher than withdrawals, and a higher balance on the last business day than on the first. Use whichever the bank page says."
+notes: "Drafted from the bank page on 23 December 2026, still to be checked by a person. The CDR record describes this rule two ways: deposits higher than withdrawals, and a higher balance on the last business day than on the first. The bank page uses the second, so the draft does too."
 bonuses:
   # Bonus rate today: 0.00%, 5.40%. The bank's own words:
   #   Bonus interest will be paid in respect of each day of a month of the year at Your Bonus Interest Rate on that day if the total amount of deposits (excluding interest) exceeds the total amount of withdrawals in that month.
@@ -26,6 +26,6 @@ bonuses:
         label: "Make at least 1 deposit of any amount by the last business day of the month"
       - type: DEPOSIT_BALANCE_INCREASED
         value: "0.01"
-        label: "Have deposits that add up to more than your withdrawals for the month"
+        label: "Have a higher balance at close of business on the last business day of the month than on the first business day, not counting interest"
     deadline: last_business_day
     bonus_paid: not_stated

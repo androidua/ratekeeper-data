@@ -1,0 +1,33 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "teachers-mutual-bank/bf4d1da2-6c0c-11f0-ad11-325096b39f47"
+product_name: "Teachers Mutual Bank MOMENTUM SAVER"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://www.tmbank.com.au/banking/momentum-saver"
+checked_against: "06cf0cf22d7726bf"
+# Why it needs checking: the bank page gives a deposit cut-off time that isn't in the data.
+# The bank also says, elsewhere in the same record:
+#   The Momentum Saver account rewards savers with an ongoing bonus interest rate when you deposit a minimum of $100 and make no withdrawals during the month.
+#   Bonus interest earned for each month you deposit a minimum of $100, make no withdrawals during the month and the account has a credit balance at all times during that month.
+notes: "Drafted from the bank page on 23 December 2026, still to be checked by a person. The deposit cut-off is 5pm Sydney time on the last day of the month. There is no field for a time, so it is in the label."
+bonuses:
+  # Bonus rate today: 5.15%, 5.40%, 5.50%. The bank's own words:
+  #   Bonus interest earned for each month you deposit a miniumum of $100, make no withdrawals during the month and the account has a credit balance at all times during the month.
+  - key: b-90f8c299
+    conditions:
+      - type: MAX_WITHDRAWALS
+        value: "0"
+        label: "Make no withdrawals in the month"
+      - type: MIN_DEPOSIT_AMOUNT
+        value: "100"
+        label: "Deposit at least $100 by 5pm Sydney time on the last day of the month"
+      - type: OTHER
+        label: "Keep the account in credit all month"
+    deadline: month_end
+    bonus_paid: not_stated
