@@ -16,6 +16,21 @@
     "bank_page": { "type": "string" },
     "checked_against": { "type": "string", "description": "Fingerprint of the bank's wording at the time. If the bank changes its wording, the override is marked for a fresh check." },
     "notes": { "type": "string" },
+    "closed_to_new_customers": { "enum": ["true", "false"], "description": "true when the bank page says the account is closed to new customers but the bank's data still lists it." },
+    "intro_rates": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Corrects the length of an introductory offer when the bank's data has it wrong. Never the rate.",
+      "items": {
+        "type": "object",
+        "required": ["key", "duration"],
+        "additionalProperties": false,
+        "properties": {
+          "key": { "type": "string", "pattern": "^b-[0-9a-f]{8}$" },
+          "duration": { "type": "string", "pattern": "^P(\\d+[YMWD])+$" }
+        }
+      }
+    },
     "rate_rule": {
       "type": "object",
       "description": "How to work out the total from the live rates, when base + one bonus isn't right.",

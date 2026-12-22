@@ -9,9 +9,10 @@ status: draft
 checked_by: ""
 checked_on: ""
 minutes_taken: ""
-bank_page: "https://virginmoney.com.au/bank-and-save/accounts/grow-saver"
+bank_page: "https://www.virginmoney.com.au/bank-and-save/grow-saver"
 checked_against: "25c78ed49a7e1b10"
 # Why it needs checking: CONDITIONS_ONLY_IN_TEXT, OPTIONAL_LOCK_FEATURE, SEVERAL_BONUSES
+notes: "Drafted from the bank page on 23 December 2026, still to be checked by a person. UNRESOLVED: the data caps the bonus at $250,000 but the bank page says there is no maximum balance. Confirm with Virgin before signing. This file can't remove a cap that comes from the bank's data."
 rate_rule:
   method: add_to_base
   bonuses: [b-3d8496ca]
@@ -23,10 +24,10 @@ bonuses:
     conditions:
       - type: MIN_DEPOSITS
         value: "1"
-        label: "Make at least 1 deposit into this account in the month"
+        label: "Make at least 1 deposit into this account in the month (not needed if you are under 18)"
       - type: MAX_WITHDRAWALS
         value: "1"
-        label: "Make no more than 1 withdrawal from this account in the month"
+        label: "Make no more than 1 withdrawal from this account in the month (not needed if you are under 18)"
     deadline: month_end
     bonus_paid: not_stated
   # Bonus rate today: 2.20%. The bank's own words:
@@ -39,5 +40,11 @@ bonuses:
       - type: OTHER
         kind: eligibility
         label: "Turn on the optional Lock Saver feature, which needs 32 days' notice to withdraw"
+      - type: OTHER
+        kind: eligibility
+        label: "Be 18 or over"
+      - type: OTHER
+        kind: eligibility
+        label: "Also meet the monthly conditions for the bonus rate"
     deadline: month_end
     bonus_paid: not_stated

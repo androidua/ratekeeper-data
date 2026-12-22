@@ -12,7 +12,7 @@ minutes_taken: ""
 bank_page: "https://www.stgeorge.com.au/personal/bank-accounts/savings-accounts/incentive-saver"
 checked_against: "e9fd1af00c52fa83"
 # Why it needs checking: DEADLINE_IN_TEXT, DIFFERS_BY_AGE
-notes: "Customers under 21 only need to grow the balance by $0.01. BankSA and Bank of Melbourne publish the same terms."
+notes: "Drafted from the bank page on 23 December 2026, still to be checked by a person. Money must be settled by 9:59pm Sydney time on the last business day. There is no field for a time, so it is in the label. Customers under 21 only need to grow the balance by $0.01. BankSA and Bank of Melbourne publish the same terms."
 bonuses:
   # Bonus rate today: 5.64%. The bank's own words:
   #   Add money to your account (interest payments don't count). Grow your balance before the last business day of the month
@@ -20,6 +20,9 @@ bonuses:
   #   To earn Bonus interest rates, grow your account by at least $0.01 a month for customers under 21 and keep your balance above $0.
   - key: b-618f0736
     conditions:
+      - type: MIN_DEPOSITS
+        value: "1"
+        label: "Add money to your account, settled by 9:59pm Sydney time on the last business day of the month (interest doesn't count)"
       - type: DEPOSIT_BALANCE_INCREASED
         value: "50"
         label: "Grow your balance by at least $50, not counting interest (any amount if you are under 21)"

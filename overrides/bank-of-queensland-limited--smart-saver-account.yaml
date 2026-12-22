@@ -9,12 +9,12 @@ status: draft
 checked_by: ""
 checked_on: ""
 minutes_taken: ""
-bank_page: "https://www.boq.com.au/personal/banking/savings-and-term-deposits/smart-saver"
+bank_page: "https://www.boq.com.au/personal/bank-and-save/smart-saver"
 checked_against: "3fc4a61a737fad97"
 # Why it needs checking: DEPOSIT_SOURCE_IN_TEXT, OTHER_ACCOUNT_INVOLVED
 # The bank also says, elsewhere in the same record:
 #   Enjoy bonus interest each month when you meet the criteria. Simply deposit a minimum of $1,000 into your linked Everyday Account from an external bank account (cash and cheques excluded) and make 5 eligible transactions to save faster!
-notes: "Cash and cheques don't count as an external deposit, according to the CDR record."
+notes: "Drafted from the bank page on 23 December 2026, still to be checked by a person. The bonus applies the month after the conditions are met. Cash and cheques don't count as an external deposit, according to the CDR record."
 bonuses:
   # Bonus rate today: 5.80%. The bank's own words:
   #   $1000 deposited per month + 5 eligible transactions
@@ -28,4 +28,4 @@ bonuses:
         value: "5"
         label: "Make at least 5 eligible transactions"
     deadline: month_end
-    bonus_paid: not_stated
+    bonus_paid: next_month

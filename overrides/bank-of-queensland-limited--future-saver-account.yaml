@@ -9,12 +9,12 @@ status: draft
 checked_by: ""
 checked_on: ""
 minutes_taken: ""
-bank_page: "https://www.boq.com.au/personal/banking/savings-and-term-deposits/future-saver"
+bank_page: "https://www.boq.com.au/personal/bank-and-save/future-saver"
 checked_against: "b4f6119f470e9b31"
 # Why it needs checking: DEPOSIT_SOURCE_IN_TEXT, OTHER_ACCOUNT_INVOLVED
 # The bank also says, elsewhere in the same record:
 #   Enjoy bonus interest each month when you meet the criteria. Simply deposit a minimum of $1,000 into your linked Everyday Account from an external bank account (cash and cheques excluded) and make 5 eligible transactions to save faster!
-notes: "Cash and cheques don't count as an external deposit, according to the CDR record."
+notes: "Drafted from the bank page on 23 December 2026, still to be checked by a person. The bonus applies the month after the conditions are met. The conditions are waived for ages 14 to 17. Cash and cheques don't count as an external deposit, according to the CDR record."
 bonuses:
   # Bonus rate today: 3.50%, 6.20%. The bank's own words:
   #   If Bonus Criteria ($1000 deposited per month + 5 eligible transactions) met. Otherwise only base rate (0.05%) will apply.
@@ -22,9 +22,9 @@ bonuses:
     conditions:
       - type: MIN_DEPOSIT_AMOUNT
         value: "1000"
-        label: "Deposit at least $1,000 from an external bank account into your linked Everyday Account"
+        label: "Deposit at least $1,000 from an external bank account into your linked Everyday Account (not needed if you are 14 to 17)"
       - type: MIN_PURCHASES
         value: "5"
-        label: "Make at least 5 eligible transactions"
+        label: "Make at least 5 eligible transactions (not needed if you are 14 to 17)"
     deadline: month_end
-    bonus_paid: not_stated
+    bonus_paid: next_month

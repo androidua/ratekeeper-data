@@ -12,7 +12,7 @@ minutes_taken: ""
 bank_page: "https://www.ubank.com.au/banking/savings-account"
 checked_against: "8ac965643c8f04be"
 # Why it needs checking: CONDITIONS_ONLY_IN_TEXT, NO_BASE_RATE_PUBLISHED, OTHER_ACCOUNT_INVOLVED
-notes: "No base rate in the data. rate_rule assumes the bonus rate is the whole rate. Confirm that the bank page shows the same total, or delete rate_rule."
+notes: "Drafted from the bank page on 23 December 2026, still to be checked by a person. No base rate in the data. The bank page shows the bonus rate as the whole rate, so rate_rule is right."
 rate_rule:
   method: bonus_is_total
   bonuses: [b-0e23e9ba]
@@ -22,6 +22,9 @@ bonuses:
   #   Everyday Bonus Rate
   - key: b-0e23e9ba
     conditions:
+      - type: OTHER
+        kind: eligibility
+        label: "Hold a Ubank Spend account"
       - type: DEPOSIT_BALANCE_INCREASED
         value: "1"
         label: "Grow the total balance of your Save accounts by at least $1, not counting interest"

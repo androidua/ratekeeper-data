@@ -9,11 +9,12 @@ status: draft
 checked_by: ""
 checked_on: ""
 minutes_taken: ""
-bank_page: "https://www.greatsouthernbank.com.au/bank-and-save/savings-accounts/home-saver"
+bank_page: "https://www.greatsouthernbank.com.au/banking/savings-accounts/home-saver"
 checked_against: "bc6d9d3aa6b4f480"
 # Why it needs checking: CONDITIONS_ONLY_IN_TEXT, DEPOSIT_SOURCE_IN_TEXT, OTHER_ACCOUNT_INVOLVED
 # The bank also says, elsewhere in the same record:
 #   Receive bonus interest on balances up to $100,000 when you deposit $2,000 or more each month into your Everyday Edge Account from a non-Great Southern Bank account and make five or more Visa Debit Card purchases.
+notes: "Drafted from the bank page on 23 December 2026, still to be checked by a person. The conditions must be met before the last day of the month. There is no deadline option for that, so it is in the labels and the deadline field stays at month_end."
 bonuses:
   # Bonus rate today: 5.25%. The bank's own words:
   #   Receive bonus interest on balances up to $100,000 when you deposit $2,000 or more each month into your Everyday Edge Account from a non-Great Southern Bank account and make five or more Visa Debit Card purchases.
@@ -21,9 +22,9 @@ bonuses:
     conditions:
       - type: MIN_DEPOSIT_AMOUNT
         value: "2000"
-        label: "Deposit at least $2,000 from a non-Great Southern Bank account into your Everyday Edge Account"
+        label: "Deposit at least $2,000 from a non-Great Southern Bank account into your Everyday Edge Account before the last day of the month"
       - type: MIN_PURCHASES
         value: "5"
-        label: "Make at least 5 Visa Debit Card purchases"
+        label: "Make at least 5 Visa Debit Card purchases before the last day of the month"
     deadline: month_end
     bonus_paid: not_stated

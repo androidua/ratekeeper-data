@@ -9,12 +9,12 @@ status: draft
 checked_by: ""
 checked_on: ""
 minutes_taken: ""
-bank_page: "https://www.bendigobank.com.au/personal/savings-accounts/reward-saver/"
+bank_page: "https://www.bendigobank.com.au/personal/accounts/savings-accounts/reward-saver/"
 checked_against: "ef4ecf5985ef1e33"
 # Why it needs checking: DIFFERS_BY_AGE
 # The bank also says, elsewhere in the same record:
 #   Bonus interest rate available when you grow your balance each month.
-notes: "The bank publishes the bonus twice, for 30 and under and for 31 and over, with the same rate and rule today."
+notes: "Drafted from the bank page on 23 December 2026, still to be checked by a person. The bonus is capped at $100,000 and needs at least 1 deposit a month. The bank publishes the bonus twice, for 30 and under and for 31 and over, with the same rate and rule today."
 bonuses:
   # Bonus rate today: 5.15%. The bank's own words:
   #   For customers 31 years old or older Subject to eligibility criteria being met
@@ -24,8 +24,12 @@ bonuses:
   #   In addition to interest paid by us.
   - key: b-f31e714a
     conditions:
+      - type: MIN_DEPOSITS
+        value: "1"
+        label: "Make at least 1 deposit in the month"
       - type: DEPOSIT_BALANCE_INCREASED
         value: "0.01"
         label: "Have a higher balance at the end of the month, not counting interest"
     deadline: month_end
     bonus_paid: not_stated
+    balance_cap: "100000"

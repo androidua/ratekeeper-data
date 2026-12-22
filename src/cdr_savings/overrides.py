@@ -95,6 +95,18 @@ def apply(product: dict, override: dict | None) -> dict:
             g["balance_caps_in_text"] = [cap]
         g["suggested_conditions"] = []
 
+    intros = {g["key"]: g for g in p["intro_rates"]}
+    for entry in override.get("intro_rates", []):
+        g = intros.get(entry["key"])
+        if g is None:
+            recheck = True
+            continue
+        g["duration"] = entry["duration"]
+        g["flags"] = [f for f in g["flags"] if not f.startswith("INTRO_LENGTH_")]
+    # Some banks keep listing an account in their data after closing it to new customers.
+    if override.get("closed_to_new_customers") == "true":
+        p["listed"] = False
+
     p["headline"] = _headline(p, override)
     p["review_flags"] = unique(f for g in p["bonuses"] + p["intro_rates"] for f in g["flags"])
     p["checklist_status"] = "override_needs_recheck" if recheck else "override"

@@ -9,11 +9,12 @@ status: draft
 checked_by: ""
 checked_on: ""
 minutes_taken: ""
-bank_page: "https://www.mebank.com.au/banking/saveme"
+bank_page: "https://www.mebank.com.au/banking/online-savings-account"
 checked_against: "eb1bbf640b399758"
 # Why it needs checking: OTHER_ACCOUNT_INVOLVED
 # The bank also says, elsewhere in the same record:
 #   Enjoy bonus interest each month when you meet the criteria. Simply make 4 eligible card purchases to save faster!
+notes: "Drafted from the bank page on 23 December 2026, still to be checked by a person. The bonus applies the month after the condition is met."
 bonuses:
   # Bonus rate today: 4.80%. The bank's own words:
   #   4 or more Visa Debit card purchases per month – which must be settled, not pending – using your linked SpendME account.
@@ -24,4 +25,4 @@ bonuses:
         value: "4"
         label: "Make at least 4 settled Visa Debit purchases using your linked SpendME account"
     deadline: month_end
-    bonus_paid: not_stated
+    bonus_paid: next_month

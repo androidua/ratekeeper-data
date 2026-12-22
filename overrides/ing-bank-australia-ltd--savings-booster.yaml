@@ -1,0 +1,30 @@
+# DRAFT. Nothing here is published until status is "checked".
+# 1. Open bank_page and compare every line below with what the bank says.
+# 2. Fix anything wrong. Delete conditions that don't apply.
+# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+
+product_id: "ing-bank-australia-ltd/68a5c23f-36d8-42fe-b55b-a4849b815448"
+product_name: "ING BANK (Australia) Ltd Savings Booster"
+status: draft
+checked_by: ""
+checked_on: ""
+minutes_taken: ""
+bank_page: "https://www.ing.com.au/savings/savings-booster.html"
+checked_against: "1be742238c6f4966"
+# Why it needs checking: INTRO_LENGTH_DISAGREES_WITH_TEXT
+notes: "Drafted from the bank page on 23 December 2026, still to be checked by a person. The welcome rate lasts 4 months from account opening. The bank's structured data says 1 month, but its own wording says 4."
+intro_rates:
+  # The bank's own words: "for a period of 4 months from the date of account opening"
+  - key: b-de3d31d3
+    duration: P4M
+bonuses:
+  # Bonus rate today: 3.15%. The bank's own words:
+  #   Grow your account balance by at least $100 this month (not including any interest earned). Eligibility is assessed at the end of the month.
+  #   Grow your account balance by at least $100 this month (not including any interest earned).
+  - key: b-da15d07c
+    conditions:
+      - type: DEPOSIT_BALANCE_INCREASED
+        value: "100"
+        label: "Grow your balance by at least $100 in the month, not counting interest"
+    deadline: month_end
+    bonus_paid: not_stated

@@ -14,7 +14,8 @@ checked_against: "3b0e445fb239a8c5"
 # Why it needs checking: CONDITIONS_ONLY_IN_TEXT, NO_BASE_RATE_PUBLISHED, OTHER_ACCOUNT_INVOLVED, SEVERAL_BONUSES
 # The bank also says, elsewhere in the same record:
 #   Enjoy bonus interest when you deposit $20 or more in to your Bonus Saver Account and make 5 or more eligible VISA Debit card transactions from your linked account each month. Take your money out as often as you need without losing the bonus interest you've already earned.
-notes: "The bank publishes the same bonus twice: 5.50% and 5.45%. The first looks like the total and the second like the part on top of a 0.05% base. The draft keeps the first. Confirm on the bank page."
+notes: "Drafted from the bank page on 23 December 2026, still to be checked by a person. The bank publishes the same bonus twice: 5.50% and 5.45%. The first is the total and the second is the part on top of a 0.05% base, so the draft keeps the first. The account is no longer offered to new customers, though the bank still lists it in its data."
+closed_to_new_customers: "true"
 rate_rule:
   method: bonus_is_total
   bonuses: [b-f4f178a1]
