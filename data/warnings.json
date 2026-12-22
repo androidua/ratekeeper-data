@@ -1,8 +1,8 @@
 [
  {
-  "brand": "amp-my-amp",
+  "brand": "alex-bank",
   "code": "BANK_DID_NOT_ANSWER",
-  "detail": "HTTP 503 after 4 attempts",
+  "detail": "HTTP 403",
   "product": ""
  },
  {

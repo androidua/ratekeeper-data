@@ -5,7 +5,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -14,7 +14,7 @@
   "detail_versions": [
    "7"
   ],
-  "error": null,
+  "error": "HTTP 403",
   "last_success": "2026-12-22T00:55:31Z",
   "list_version": "5",
   "older_products": {}
@@ -25,7 +25,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -34,8 +34,8 @@
   "detail_versions": [
    "7"
   ],
-  "error": "HTTP 503 after 4 attempts",
-  "last_success": "2026-12-20T21:50:24Z",
+  "error": null,
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -45,7 +45,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -55,7 +55,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -65,7 +65,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -75,7 +75,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -91,7 +91,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -101,7 +101,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -111,7 +111,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -121,7 +121,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -131,7 +131,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -141,7 +141,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -151,7 +151,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -161,7 +161,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -171,7 +171,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -181,7 +181,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -191,7 +191,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -201,7 +201,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -211,7 +211,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -221,7 +221,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -231,7 +231,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -241,7 +241,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -251,7 +251,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -261,7 +261,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -271,7 +271,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -281,7 +281,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -291,7 +291,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -301,7 +301,7 @@
    "6"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "4",
   "older_products": {}
  },
@@ -309,7 +309,7 @@
   "bank_name": "CBA - CommBiz",
   "detail_versions": [],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -319,7 +319,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -339,7 +339,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -347,7 +347,7 @@
   "bank_name": "Coles Credit Cards",
   "detail_versions": [],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -357,7 +357,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -367,7 +367,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -377,7 +377,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -387,7 +387,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -397,7 +397,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -405,7 +405,7 @@
   "bank_name": "DDH Graham",
   "detail_versions": [],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -415,7 +415,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -425,7 +425,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -435,7 +435,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -445,7 +445,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -455,7 +455,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -465,7 +465,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -475,7 +475,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -485,7 +485,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -495,7 +495,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -505,7 +505,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -515,7 +515,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -525,7 +525,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -535,7 +535,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -545,7 +545,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -555,7 +555,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -563,7 +563,7 @@
   "bank_name": "HSBC",
   "detail_versions": [],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -573,7 +573,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -583,7 +583,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -593,7 +593,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -603,7 +603,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -613,7 +613,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -621,7 +621,7 @@
   "bank_name": "Kogan Money Credit Cards",
   "detail_versions": [],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -631,7 +631,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -639,7 +639,7 @@
   "bank_name": "Liberty Financial",
   "detail_versions": [],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -649,7 +649,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -659,7 +659,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -669,7 +669,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -679,7 +679,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -687,7 +687,7 @@
   "bank_name": "MyCard",
   "detail_versions": [],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -697,7 +697,7 @@
    "5"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -707,7 +707,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -717,7 +717,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -727,7 +727,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -737,7 +737,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -753,7 +753,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -763,7 +763,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -773,7 +773,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -783,7 +783,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -793,7 +793,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -803,7 +803,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -811,7 +811,7 @@
   "bank_name": "Qantas Money Credit Cards",
   "detail_versions": [],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -821,7 +821,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -831,7 +831,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {
    "e161e7d5-cb52-4481-b4b8-9b31724bfd4c": "2026-12-17T22:21:39Z"
@@ -843,7 +843,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -853,7 +853,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -863,7 +863,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -873,7 +873,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -889,7 +889,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -899,7 +899,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -909,7 +909,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -919,7 +919,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -929,7 +929,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -939,7 +939,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -949,7 +949,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -959,7 +959,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -969,7 +969,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -979,7 +979,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -995,7 +995,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -1005,7 +1005,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -1015,7 +1015,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -1025,7 +1025,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -1035,7 +1035,7 @@
    "5"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "3",
   "older_products": {}
  },
@@ -1045,7 +1045,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -1055,7 +1055,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -1065,7 +1065,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -1073,7 +1073,7 @@
   "bank_name": "Unloan",
   "detail_versions": [],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -1083,7 +1083,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -1093,7 +1093,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -1103,7 +1103,7 @@
    "7"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "5",
   "older_products": {}
  },
@@ -1113,7 +1113,7 @@
    "4"
   ],
   "error": null,
-  "last_success": "2026-12-22T00:55:31Z",
+  "last_success": "2026-12-22T23:25:21Z",
   "list_version": "3",
   "older_products": {}
  }
