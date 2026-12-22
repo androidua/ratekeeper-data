@@ -13,7 +13,7 @@
    "brand_label": "MoveBank",
    "cdr_product_id": "0b61e81c-a7f6-4845-ae64-f9dd29169030",
    "checklist_status": "no_monthly_bonus",
-   "content_hash": "53752aa18bc96e05",
+   "content_hash": "78be470f21044fd3",
    "customer_type": "personal",
    "effective_from": "2026-07-31T04:00:00Z",
    "effective_to": null,
@@ -36,6 +36,41 @@
      "rate": "0.054"
     },
     {
+     "bank_wording": "Rate for a 11 month term, interest paid at maturity.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0535"
+    },
+    {
+     "bank_wording": "Rate for a 3 month term, interest paid at maturity.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.051"
+    },
+    {
+     "bank_wording": "Rate for a 12 month term, interest paid yearly.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.055"
+    },
+    {
+     "bank_wording": "Rate for a 12 month term, interest paid monthly",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.054"
+    },
+    {
+     "bank_wording": "Rate for a 10 month term, interest paid at maturity.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0555"
+    },
+    {
+     "bank_wording": "Rate for a 8 month term, interest paid at maturity.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.0545"
+    },
+    {
+     "bank_wording": "Rate for a 13 - 24 month term, interest paid monthly.",
+     "cdr_rate_type": "FIXED",
+     "rate": "0.053"
+    },
+    {
      "bank_wording": null,
      "cdr_rate_type": "FIXED",
      "rate": "0.053"
@@ -46,24 +81,9 @@
      "rate": "0.053"
     },
     {
-     "bank_wording": "Rate for a 10 month term, interest paid at maturity.",
-     "cdr_rate_type": "FIXED",
-     "rate": "0.0555"
-    },
-    {
-     "bank_wording": "Rate for a 12 month term, interest paid yearly.",
-     "cdr_rate_type": "FIXED",
-     "rate": "0.055"
-    },
-    {
-     "bank_wording": "Rate for a 11 month term, interest paid at maturity.",
+     "bank_wording": "Rate for a 7 month term, interest paid at maturity.",
      "cdr_rate_type": "FIXED",
      "rate": "0.0535"
-    },
-    {
-     "bank_wording": "Rate for a 12 month term, interest paid monthly",
-     "cdr_rate_type": "FIXED",
-     "rate": "0.054"
     },
     {
      "bank_wording": "Rate for a 13 - 24 month term, interest paid yearly.",
@@ -74,26 +94,6 @@
      "bank_wording": "Rate for a 4 month term, interest paid at maturity.",
      "cdr_rate_type": "FIXED",
      "rate": "0.051"
-    },
-    {
-     "bank_wording": "Rate for a 13 - 24 month term, interest paid monthly.",
-     "cdr_rate_type": "FIXED",
-     "rate": "0.053"
-    },
-    {
-     "bank_wording": "Rate for a 3 month term, interest paid at maturity.",
-     "cdr_rate_type": "FIXED",
-     "rate": "0.051"
-    },
-    {
-     "bank_wording": "Rate for a 7 month term, interest paid at maturity.",
-     "cdr_rate_type": "FIXED",
-     "rate": "0.0535"
-    },
-    {
-     "bank_wording": "Rate for a 8 month term, interest paid at maturity.",
-     "cdr_rate_type": "FIXED",
-     "rate": "0.0545"
     }
    ],
    "review_flags": [

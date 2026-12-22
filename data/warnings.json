@@ -1,5 +1,11 @@
 [
  {
+  "brand": "amp-my-amp",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 503 after 4 attempts",
+  "product": ""
+ },
+ {
   "brand": "aussie-home-loans",
   "code": "BANK_DID_NOT_ANSWER",
   "detail": "HTTP 404",
