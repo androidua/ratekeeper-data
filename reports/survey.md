@@ -165,7 +165,7 @@ Product ID `ing-bank-australia-ltd/b7bb9da4-3913-484c-8d2d-3fc99b9b4a72`, [bank 
 - Grow your balance by at least $100 in the month, not counting interest
 - "Grow your account balance by at least $100 this month (not including any interest earned). Eligibility is assessed at the end of the month."
 
-Product ID `ing-bank-australia-ltd/68a5c23f-36d8-42fe-b55b-a4849b815448`, [bank page](https://www.ing.com.au/savings/savings-booster.html). Override: none.
+Product ID `ing-bank-australia-ltd/68a5c23f-36d8-42fe-b55b-a4849b815448`, [bank page](https://www.ing.com.au/savings/savings-booster.html). Override: `overrides/ing-bank-australia-ltd--savings-booster.yaml`.
 
 ### 11. Bendigo Reward Saver
 
@@ -315,7 +315,7 @@ UniBank, Firefighters Mutual and Health Professionals Bank publish the same term
 - "The Momentum Saver account rewards savers with an ongoing bonus interest rate when you deposit a minimum of $100 and make no withdrawals during the month."
 - "Bonus interest earned for each month you deposit a minimum of $100, make no withdrawals during the month and the account has a credit balance at all times during that month."
 
-Product ID `teachers-mutual-bank/bf4d1da2-6c0c-11f0-ad11-325096b39f47`, [bank page](https://www.tmbank.com.au/banking/momentum-saver). Override: none.
+Product ID `teachers-mutual-bank/bf4d1da2-6c0c-11f0-ad11-325096b39f47`, [bank page](https://www.tmbank.com.au/banking/momentum-saver). Override: `overrides/teachers-mutual-bank--momentum-saver.yaml`.
 
 ### 26. Rabobank PremiumSaver
 
@@ -323,7 +323,7 @@ Product ID `teachers-mutual-bank/bf4d1da2-6c0c-11f0-ad11-325096b39f47`, [bank pa
 - "Balance increased by $200 a month, excluding interest paid"
 - "Bonus Variable Rate"
 
-Product ID `rabobank/f5079e11-c89f-43bf-bd15-91df6602699d`, [bank page](https://www.rabobank.com.au/premiumsaver/). Override: none.
+Product ID `rabobank/f5079e11-c89f-43bf-bd15-91df6602699d`, [bank page](https://www.rabobank.com.au/premiumsaver/). Override: `overrides/rabobank--premiumsaver.yaml`.
 
 ### 27. MyState Bonus Saver
 
