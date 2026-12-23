@@ -9,10 +9,10 @@ status: draft
 checked_by: ""
 checked_on: ""
 minutes_taken: ""
-bank_page: "https://up.com.au/saving"
+bank_page: "https://up.com.au/grow-flow/"
 checked_against: "c3b79082430a5e76"
 # Why it needs checking: DEPOSIT_RULE_ONLY_IN_TEXT, OTHER_ACCOUNT_INVOLVED, RATE_MAY_BE_A_TOTAL, SEVERAL_BONUSES, WITHDRAWAL_RULE_ONLY_IN_TEXT
-notes: "The bank says the total is 5.85%, which is both published bonuses added together. Confirm on the bank page."
+notes: "The bank says the total is 5.85%, which is both published bonuses added together. The bank page agrees: 5.85% on the first $250,000 of combined Saver balances, and 2.00% above that or on a Saver you withdraw from. Claude compared this with the bank page on 24 December 2026. Still needs Dmytro's own timed check."
 rate_rule:
   method: add_to_base
   bonuses: [b-e605b9e4, b-5275b7db]

@@ -15,6 +15,7 @@ checked_against: "f3fbf7b11bbb43b5"
 # The bank also says, elsewhere in the same record:
 #   Want a savings account to deposit and hold or withdraw money for personal use without being penalised? A savings account that earns you additional bonus interest when the monthly bonus interest criteria is met each month.
 #   Earn bonus interest, when you deposit at least $500 into your eligible transaction account from an external source and make 5 eligible Visa Debit card transactions from your linked transaction account each month. For details refer to the website.
+notes: "Cash, cheques, same-day local payments and overseas transfers don't count as the deposit. The accounts must be linked before the purchases are made, and still linked at the end of the month. Claude compared this with the bank page on 24 December 2026. Still needs Dmytro's own timed check."
 bonuses:
   # Bonus rate today: 5.55%. The bank's own words:
   #   Bonus interest is applied on balances upto $100,000. When you deposit at least $500 into your eligible transaction account from an external source and make 5 eligible Visa Debit card transactions from your linked transaction account each month.
@@ -31,7 +32,7 @@ bonuses:
         label: "Deposit at least $500 from an external source into your eligible transaction account"
       - type: MIN_PURCHASES
         value: "5"
-        label: "Make at least 5 eligible Visa Debit card transactions from your linked transaction account"
+        label: "Make at least 5 eligible, settled Visa Debit card transactions from your linked transaction account"
     deadline: month_end
     bonus_paid: not_stated
     balance_cap: "100000"

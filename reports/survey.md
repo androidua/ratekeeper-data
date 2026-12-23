@@ -84,7 +84,7 @@ Order follows APRA household deposits by bank group, not rates. Minutes are esti
 - Make at least 1 deposit in the month
 - "We pay bonus interest on top of the standard variable credit interest rate on credit balances if you: 1) Make at least one deposit each calendar month into your account; and 2) Have a higher account balance at the end of the month compared to the account balance at the start of the month (excluding interest and bank-initiated transactions). One variable bonus interest rate applies to your entire balance. The interest rate depends on how much you have in your account."
 
-Product ID `commbank/72f214498c7f47a98fe59b794e7c01ab`, [bank page](https://www.commbank.com.au/banking/goal-saver.html). Override: none.
+Product ID `commbank/72f214498c7f47a98fe59b794e7c01ab`, [bank page](https://www.commbank.com.au/banking/goal-saver.html). Override: `overrides/commbank--goalsaver.yaml`.
 
 ### 2. Bankwest Hero Saver
 
@@ -199,7 +199,7 @@ Product ID `up/up-saver`, [bank page](https://up.com.au/saving). Override: `over
 - "Bonus Interest - conditions must be met for bonus interest to be paid."
 - "Earn Bonus Interest when you grow your net balance by $200 (excluding interest) and make no more than 1 withdrawal in the calendar month."
 
-Product ID `suncorp-bank/GS`, [bank page](https://www.suncorpbank.com.au/bank-and-save/savings-accounts/growth-saver.html). Override: none.
+Product ID `suncorp-bank/GS`, [bank page](https://www.suncorpbank.com.au/bank-and-save/savings-accounts/growth-saver.html). Override: `overrides/suncorp-bank--growth-saver-account.yaml`.
 
 ### 14. BOQ Smart Saver
 
@@ -291,7 +291,7 @@ Product ID `newcastle-permanent/AC_smartsaver`, [bank page](https://www.newcastl
 - "A savings account which helps you reach your financial goals faster by rewarding you with bonus interest when you deposit at least $100 and make no withdrawals each month."
 - "Make a minimum deposit of $100 to the account and no withdrawals for the month to receive bonus variable rates. If these conditions aren't met, you will only be eligible to receive the base variable interest rate."
 
-Product ID `bank-australia/49f8431a-85a3-4867-845f-dd620d13fd7b`, [bank page](https://www.bankaust.com.au/banking/savings-accounts/bonus-saver/). Override: none.
+Product ID `bank-australia/49f8431a-85a3-4867-845f-dd620d13fd7b`, [bank page](https://www.bankaust.com.au/banking/savings-accounts/bonus-saver/). Override: `overrides/bank-australia--bonus-saver.yaml`.
 
 ### 23. Great Southern Bank Home Saver
 
@@ -349,7 +349,7 @@ Product ID `beyond-bank-australia/32`, [bank page](https://www.beyondbank.com.au
 - "Deposit $300 within the month."
 - "Interest is calculated daily and paid monthly on your balance at a tiered interest rate."
 
-Product ID `judo-bank/63e5a9e5-f73c-434a-9221-f6f1574e4554`, [bank page](https://www.judo.bank/savings-accounts/personal-savings-account). Override: none.
+Product ID `judo-bank/63e5a9e5-f73c-434a-9221-f6f1574e4554`, [bank page](https://www.judo.bank/savings-accounts/personal-savings-account). Override: `overrides/judo-bank--personal-savings-account.yaml`.
 
 ### 30. P&N Bank Savvy Saver
 

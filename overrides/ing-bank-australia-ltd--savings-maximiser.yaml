@@ -12,7 +12,7 @@ minutes_taken: ""
 bank_page: "https://www.ing.com.au/savings/savings-maximiser.html"
 checked_against: "bcaa3ea64cec01cc"
 # Why it needs checking: BALANCE_CAP_ONLY_IN_TEXT, DEPOSIT_SOURCE_IN_TEXT, OTHER_ACCOUNT_INVOLVED, PAID_NEXT_MONTH_IN_TEXT
-notes: "Closed to new customers on 1 December 2026. Confirm the rules still apply to existing customers."
+notes: "Closed to new customers on 1 December 2026. The bank page says existing customers can keep using it as they do today, and still lists these rules. Claude compared this with the bank page on 24 December 2026. Still needs Dmytro's own timed check."
 bonuses:
   # Bonus rate today: 5.99%. The bank's own words:
   #   When the criteria is met in a calendar month, the benefits and additional variable rate will apply in the next calendar month. Available on one account for balances up to $100,000.

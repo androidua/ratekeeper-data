@@ -12,6 +12,7 @@ minutes_taken: ""
 bank_page: "https://www.anz.com.au/plus/accounts/growth-saver/"
 checked_against: "a004825b587bf7bc"
 # Why it needs checking: DEADLINE_IN_TEXT
+notes: "ANZ checks the balance at 11:59pm on the last business day of the month. Claude compared this with the bank page on 24 December 2026. Still needs Dmytro's own timed check."
 bonuses:
   # Bonus rate today: 5.50%. The bank's own words:
   #   Grow your savings by $100 or more (on top of any interest you receive) each month to earn a bonus rate with ANZ Plus Growth Saver.

@@ -14,7 +14,7 @@ checked_against: "e70e8692d33d1799"
 # Why it needs checking: DEADLINE_IN_TEXT, DIFFERS_BY_AGE, FREE_TEXT_CONDITION, GROWTH_RULE_ONLY_IN_TEXT, OTHER_ACCOUNT_INVOLVED, SEVERAL_BONUSES, WITHDRAWAL_RULE_ONLY_IN_TEXT
 # The bank also says, elsewhere in the same record:
 #   Bonus interest - You could boost savings each month you grow your balance.
-notes: "The second bonus (Spend&Save) is an optional extra for ages 18 to 40, so the total uses the main bonus only."
+notes: "The second bonus (Spend&Save) is an optional extra for ages 18 to 40, so the total uses the main bonus only. Westpac's month runs from the end of the last business day to the end of the next one, 11:59pm Sydney time. Claude compared this with the bank page on 24 December 2026. Still needs Dmytro's own timed check."
 rate_rule:
   method: add_to_base
   bonuses: [b-e0a1fe71]
@@ -26,13 +26,14 @@ bonuses:
     conditions:
       - type: MIN_DEPOSITS
         value: "1"
-        label: "Make at least 1 deposit in the month"
+        label: "Make at least 1 deposit, settled by 11:59pm Sydney time on the last business day of the month (interest doesn't count)"
       - type: DEPOSIT_BALANCE_INCREASED
         value: "0.01"
         label: "Have a higher balance on the last business day than on the last business day of the previous month"
       - type: OTHER
         label: "Keep your balance at $0 or above all month"
     deadline: last_business_day
+    deadline_time: "23:59"
     bonus_paid: not_stated
   # Bonus rate today: 0.70%. The bank's own words:
   #   Be aged 18-40 with a Westpac Life and Westpac Choice account in your name (Joint accounts are not eligible and only one Spend&Save offer applies per customer). When you turn 41, you'll still be eligible for the Spend&Save bonus during the month you turn 41 but no longer be eligible for the Spend&Save variable bonus rate in the month following your birthday.If you have multiple Westpac Life accounts, only the earliest opened account is eligible for bonus interest. Make at least 20 eligible purchases with the Debit Mastercard linked to your Westpac Choice account. Purchases must be settled (not pending) by 11:59pm Sydney time on the second last business day within a month. Offer may be varied or withdrawn at any time.
@@ -42,7 +43,7 @@ bonuses:
     conditions:
       - type: MIN_PURCHASES
         value: "20"
-        label: "Make at least 20 eligible purchases with the debit card linked to your Westpac Choice account"
+        label: "Have at least 20 eligible purchases settled, not pending, with the debit card linked to your Westpac Choice account"
       - type: OTHER
         kind: eligibility
         label: "Be aged 18 to 40 and hold a Westpac Choice account in your own name"
