@@ -1,0 +1,32 @@
+# Claude compared this with the bank's page on 24 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
+
+product_id: "suncorp-bank/GS"
+product_name: "Suncorp Bank Growth Saver Account"
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-24"
+check_method: assisted
+minutes_taken: ""
+bank_page: "https://www.suncorpbank.com.au/bank-and-save/savings-accounts/growth-saver.html"
+checked_against: "9aa90d5ebfc1997a"
+# Why it needs checking: nothing flagged
+# The bank also says, elsewhere in the same record:
+#   Earn Bonus Interest when you grow your net balance by $200 (excluding interest) and make no more than 1 withdrawal in the calendar month.
+notes: "The page says to deposit before the last day of the month, but measures the balance at the end of the month, as the CDR record does. The CDR data is already complete, so this file only records that it was checked against the bank page."
+bonuses:
+  # Bonus rate today: 5.50%. The bank's own words:
+  #   Closing balance on the last day of the month (excl. interest) at least $200 greater than the closing balance on the last day of the previous month and no more than 1 withdrawal in the month.
+  #   Bonus Interest - conditions must be met for bonus interest to be paid.
+  #   Minimum balance increase per month of $200
+  #   Maximum of 1 withdrawal per month
+  - key: b-83597508
+    conditions:
+      - type: DEPOSIT_BALANCE_INCREASED
+        value: "200"
+        label: "Grow your balance by at least $200 in the month, not counting interest"
+      - type: MAX_WITHDRAWALS
+        value: "1"
+        label: "Make no more than 1 withdrawal in the month"
+    deadline: month_end
+    bonus_paid: not_stated

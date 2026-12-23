@@ -1,0 +1,26 @@
+# Claude compared this with the bank's page on 24 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
+
+product_id: "judo-bank/63e5a9e5-f73c-434a-9221-f6f1574e4554"
+product_name: "Judo Bank Personal Savings Account"
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-24"
+check_method: assisted
+minutes_taken: ""
+bank_page: "https://www.judo.bank/savings-accounts/personal-savings-account"
+checked_against: "ad4d755042e413e8"
+# Why it needs checking: nothing flagged
+notes: "Withdrawals don't affect the bonus. The CDR data is already complete, so this file only records that it was checked against the bank page."
+bonuses:
+  # Bonus rate today: 0.00%, 5.20%, 5.70%. The bank's own words:
+  #   Deposit $300 within the month.
+  #   Interest is calculated daily and paid monthly on your balance at a tiered interest rate.
+  #   To trigger the bonus rate, simply deposit $300 or more into your savings account each calendar month.
+  - key: b-7875b35d
+    conditions:
+      - type: MIN_DEPOSIT_AMOUNT
+        value: "300"
+        label: "Deposit at least $300 in the month"
+    deadline: month_end
+    bonus_paid: not_stated

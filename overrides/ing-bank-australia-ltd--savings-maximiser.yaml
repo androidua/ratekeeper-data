@@ -1,18 +1,17 @@
-# DRAFT. Nothing here is published until status is "checked".
-# 1. Open bank_page and compare every line below with what the bank says.
-# 2. Fix anything wrong. Delete conditions that don't apply.
-# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+# Claude compared this with the bank's page on 24 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
 
 product_id: "ing-bank-australia-ltd/b7bb9da4-3913-484c-8d2d-3fc99b9b4a72"
 product_name: "ING BANK (Australia) Ltd Savings Maximiser"
-status: draft
-checked_by: ""
-checked_on: ""
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-24"
+check_method: assisted
 minutes_taken: ""
 bank_page: "https://www.ing.com.au/savings/savings-maximiser.html"
 checked_against: "bcaa3ea64cec01cc"
 # Why it needs checking: BALANCE_CAP_ONLY_IN_TEXT, DEPOSIT_SOURCE_IN_TEXT, OTHER_ACCOUNT_INVOLVED, PAID_NEXT_MONTH_IN_TEXT
-notes: "Closed to new customers on 1 December 2026. Confirm the rules still apply to existing customers."
+notes: "Closed to new customers on 1 December 2026. The bank page says existing customers can keep using it as they do today, and still lists these rules."
 bonuses:
   # Bonus rate today: 5.99%. The bank's own words:
   #   When the criteria is met in a calendar month, the benefits and additional variable rate will apply in the next calendar month. Available on one account for balances up to $100,000.

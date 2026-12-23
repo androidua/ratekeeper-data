@@ -1,13 +1,12 @@
-# DRAFT. Nothing here is published until status is "checked".
-# 1. Open bank_page and compare every line below with what the bank says.
-# 2. Fix anything wrong. Delete conditions that don't apply.
-# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+# Claude compared this with the bank's page on 24 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
 
 product_id: "national-australia-bank/2d188a0a-4e27-4c0f-9a6c-2eccdf534f91"
 product_name: "NATIONAL AUSTRALIA BANK NAB Reward Saver"
-status: draft
-checked_by: ""
-checked_on: ""
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-24"
+check_method: assisted
 minutes_taken: ""
 bank_page: "https://www.nab.com.au/personal/accounts/savings-accounts/nab-reward-saver"
 checked_against: "0fa57ae86ff1630c"
@@ -15,7 +14,7 @@ checked_against: "0fa57ae86ff1630c"
 # The bank also says, elsewhere in the same record:
 #   Grow your savings faster with bonus interest for regular deposits and no withdrawals.
 #   Earn the base interest rate even if you withdraw your savings. Earn bonus interest for each month that you make at least one deposit on or before the second last banking day of that month and no withdrawals during that month
-notes: "The CDR record says both \"before\" and \"on or before\" the second last banking day. Confirm which is right."
+notes: "The CDR record says both \"before\" and \"on or before\" the second last banking day. The bank page says \"on or before\" throughout. It names no cut-off time, but says deposits after payment cut-off times may count on the next banking day."
 bonuses:
   # Bonus rate today: 5.49%. The bank's own words:
   #   Earn bonus interest for each month that you make at least one deposit before the second last banking day of that month and no withdrawals during that month

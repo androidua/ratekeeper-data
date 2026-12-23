@@ -1,0 +1,29 @@
+# Claude compared this with the bank's page on 24 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
+
+product_id: "commbank/72f214498c7f47a98fe59b794e7c01ab"
+product_name: "CommBank GoalSaver"
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-24"
+check_method: assisted
+minutes_taken: ""
+bank_page: "https://www.commbank.com.au/banking/goal-saver.html"
+checked_against: "eb822ec83eb9bf07"
+# Why it needs checking: nothing flagged
+notes: "The page has no cut-off time. Bank fees don't count as withdrawals. The CDR data is already complete, so this file only records that it was checked against the bank page."
+bonuses:
+  # Bonus rate today: 5.40%. The bank's own words:
+  #   We pay bonus interest on top of the standard variable credit interest rate on credit balances if you: 1) Make at least one deposit each calendar month into your account; and 2) Have a higher account balance at the end of the month compared to the account balance at the start of the month (excluding interest and bank-initiated transactions). One variable bonus interest rate applies to your entire balance. The interest rate depends on how much you have in your account.
+  #   We pay bonus interest on top of the standard variable credit interest rate on credit balances if you have a higher account balance at the end of the month compared to the account balance at the start of the month (excluding interest and bank-initiated transactions).
+  #   We pay bonus interest on top of the standard variable credit interest rate on credit balances if you make at least one deposit each calendar month into your account.
+  - key: b-e54d7d3a
+    conditions:
+      - type: DEPOSIT_BALANCE_INCREASED
+        value: "0.01"
+        label: "Have a higher balance at the end of the month, not counting interest"
+      - type: MIN_DEPOSITS
+        value: "1"
+        label: "Make at least 1 deposit in the month"
+    deadline: month_end
+    bonus_paid: not_stated

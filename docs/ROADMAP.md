@@ -13,10 +13,14 @@ starts.
 - [x] Override files, drafted for every survey account that needs one
 - [x] Daily job and GitHub Pages
 - [x] Survey of 30 accounts: [reports/survey.md](../reports/survey.md)
-- [ ] A person checks the drafts against bank pages and records the minutes
+- [ ] A person checks the drafts against bank pages and records the minutes. Not done: see the gate decision below
 
 **Data gate:** at least 25 of the top 30 accounts become accurate checklists with under 15 minutes of curation each.
 If it fails: cover fewer banks, or look at a commercial data supplier.
+
+**Decision, 24 December 2026:** Dmytro chose to go ahead without the timed checks. 29 of the 30 accounts are signed off
+against the bank's page, most of them as assisted checks. How long a person takes was never measured, so the gate was
+waived, not passed. Virgin Money Grow Saver waits on the bank to confirm its balance cap.
 
 ## M2: iPhone app core (January 2027)
 
