@@ -10,9 +10,13 @@
     "product_id": { "type": "string", "pattern": "^[a-z0-9-]+/.+$" },
     "product_name": { "type": "string" },
     "status": { "enum": ["draft", "checked"] },
-    "checked_by": { "type": "string", "description": "The person who compared this file with the bank's page." },
+    "checked_by": { "type": "string", "description": "The person who takes responsibility for this file. They compared it with the bank's page, or approved an assisted check." },
     "checked_on": { "type": "string" },
-    "minutes_taken": { "type": "string", "pattern": "^\\d*$" },
+    "check_method": {
+      "enum": ["person", "assisted"],
+      "description": "person (the default): the signer compared the file with the bank's page. assisted: Claude compared it at the signer's request and the signer approved the result."
+    },
+    "minutes_taken": { "type": "string", "pattern": "^\\d*$", "description": "Empty means not timed. Never estimated." },
     "bank_page": { "type": "string" },
     "checked_against": { "type": "string", "description": "Fingerprint of the bank's wording at the time. If the bank changes its wording, the override is marked for a fresh check." },
     "notes": { "type": "string" },
@@ -79,11 +83,10 @@
   },
   "if": { "properties": { "status": { "const": "checked" } } },
   "then": {
-    "required": ["checked_by", "checked_on", "minutes_taken"],
+    "required": ["checked_by", "checked_on"],
     "properties": {
       "checked_by": { "minLength": 2 },
       "checked_on": { "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
-      "minutes_taken": { "minLength": 1 },
       "bank_page": { "pattern": "^https://" }
     }
   }

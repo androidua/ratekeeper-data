@@ -7,7 +7,9 @@ JSON files.
 It holds bank product data only. There is no user data here, and there never will be.
 
 > This data shows information published by banks. It is not financial advice and does not consider your
-> circumstances. Rates can change; confirm with your bank. Not affiliated with or endorsed by any bank. Not every
+> circumstances. Banks set their own rates and rules and can change them at any time, so details may be out of date
+> or wrong. Always confirm with your bank before you act. To the extent the law allows, we accept no responsibility
+> for loss caused by relying on this information. Not affiliated with or endorsed by any bank. Not every
 > bank or product is included.
 
 ## Published files

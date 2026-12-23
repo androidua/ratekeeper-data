@@ -43,11 +43,17 @@ def test_bank_changing_its_wording_asks_for_a_fresh_check():
     assert result["override"]["needs_recheck"]
 
 
-@pytest.mark.parametrize("missing", ["checked_by", "checked_on", "minutes_taken"])
+@pytest.mark.parametrize("missing", ["checked_by", "checked_on"])
 def test_cannot_be_marked_checked_without_a_signature(missing):
     data = checked(nab()) | {missing: ""}
     with pytest.raises(overrides.OverrideError):
         overrides.parse(yaml.safe_dump(data), "unsigned.yaml")
+
+
+def test_a_check_can_be_untimed_or_assisted():
+    data = checked(nab()) | {"minutes_taken": "", "check_method": "assisted"}
+    result = overrides.apply(nab(), overrides.parse(yaml.safe_dump(data), "assisted.yaml"))
+    assert result["checklist_status"] == "override"
 
 
 def test_rates_are_not_allowed_in_overrides():

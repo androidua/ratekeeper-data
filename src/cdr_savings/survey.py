@@ -104,7 +104,17 @@ def write(store: Store, override_folder: Path) -> Path:
     for a in accounts:
         raw = products.get(a["id"])
         if raw is None:
-            rows.append(a | {"group": "missing", "minutes": None, "measured": None, "raw": None, "now": None})
+            rows.append(
+                a
+                | {
+                    "group": "missing",
+                    "minutes": None,
+                    "checked": False,
+                    "measured": None,
+                    "raw": None,
+                    "now": None,
+                }
+            )
             continue
         o = files.get(a["id"])
         checked = bool(o) and o["status"] == "checked"
@@ -125,7 +135,11 @@ def write(store: Store, override_folder: Path) -> Path:
             | {
                 "group": group,
                 "minutes": estimate(raw),
-                "measured": int(o["minutes_taken"]) if checked else None,
+                "checked": checked,
+                # Only a person's own timed check says anything about how long checking takes.
+                "measured": int(o["minutes_taken"])
+                if checked and o.get("minutes_taken") and o.get("check_method", "person") == "person"
+                else None,
                 "file": o["file"] if o else None,
                 "raw": raw,
                 "now": overrides.apply(raw, o),
@@ -159,7 +173,8 @@ def write(store: Store, override_folder: Path) -> Path:
         f"| Not found in the data | **{count['missing']} of {len(rows)}** |",
         f"| Estimated to need under {GATE_MINUTES} minutes each | **{len(quick)} of {len(rows)}** |",
         f"| Estimated total time to check all of them once | **about {round(total / 60, 1)} hours** |",
-        f"| Checked against the bank's page by a person so far | **{len(measured)} of {len(rows)}** |",
+        f"| Signed off against the bank's page so far | **{sum(r['checked'] for r in rows)} of {len(rows)}** |",
+        f"| Of those, checked and timed by a person | **{len(measured)} of {len(rows)}** |",
         "",
         f"**Data gate:** at least {GATE_ACCOUNTS} of the 30 become accurate checklists with under {GATE_MINUTES} "
         "minutes of checking each.",
@@ -252,7 +267,8 @@ def write(store: Store, override_folder: Path) -> Path:
         "that publish the same terms (BankSA and Bank of Melbourne match St.George; UniBank, Firefighters Mutual and "
         "Health Professionals match Teachers Mutual).",
         "- **Minutes** are 3 to open the bank's page and compare, plus 2 for each condition to confirm or write, plus "
-        "1 to 4 for each complication. `minutes_taken` in a checked override replaces the estimate.",
+        "1 to 4 for each complication. `minutes_taken` replaces the estimate when a person did the check. Untimed and assisted checks "
+        "keep the estimate and don't count towards the data gate.",
         "",
     ]
     path = config.ROOT / "reports" / "survey.md"

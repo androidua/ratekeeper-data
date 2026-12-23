@@ -1,18 +1,17 @@
-# DRAFT. Nothing here is published until status is "checked".
-# 1. Open bank_page and compare every line below with what the bank says.
-# 2. Fix anything wrong. Delete conditions that don't apply.
-# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+# Claude compared this with the bank's page on 23 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
 
 product_id: "virgin-money/36906e88-5c03-ee11-8f6e-00224814d330"
 product_name: "Virgin Money Virgin Money Boost Saver"
-status: draft
-checked_by: ""
-checked_on: ""
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-23"
+check_method: assisted
 minutes_taken: ""
 bank_page: "https://www.virginmoney.com.au/bank-and-save/boost-saver"
 checked_against: "3c9f82645b0852d4"
 # Why it needs checking: CONDITIONS_ONLY_IN_TEXT, DEPOSIT_SOURCE_IN_TEXT, DIFFERS_BY_AGE, OPTIONAL_LOCK_FEATURE, OTHER_ACCOUNT_INVOLVED, SEVERAL_BONUSES, WITHDRAWAL_RULE_ONLY_IN_TEXT
-notes: "Drafted from the bank page on 23 December 2026, still to be checked by a person. Meeting the conditions this month earns the bonus next month. The Lock Saver rate is for customers 18 and over who also meet the monthly conditions."
+notes: "Meeting the conditions this month earns the bonus next month. The Lock Saver rate is for customers 18 and over who also meet the monthly conditions."
 rate_rule:
   method: add_to_base
   bonuses: [b-2a95e5a9]
@@ -27,7 +26,7 @@ bonuses:
         label: "Deposit at least $1,000 from an external account into your Go Account (not needed if you are under 18)"
       - type: MIN_PURCHASES
         value: "5"
-        label: "Make at least 5 purchases, direct debits or BPAY payments (not needed if you are under 18)"
+        label: "Make at least 5 settled purchases, direct debits or BPAY payments from your Go Account (not needed if you are under 18)"
     deadline: month_end
     bonus_paid: next_month
   # Bonus rate today: 0.50%. The bank's own words:

@@ -19,12 +19,15 @@ This repo is the data half only. App code will live in a separate private repo f
 5. **One place for names.** App name, display name and bundle ID prefix live only in `config/project.toml`. The name
    will change. Do not create an App Store Connect record yet.
 6. **Official CDR public APIs only.** Never scrape bank websites. A person may read a bank's page to check an
-   override. Code and agents must not.
+   override. Code must not. An agent may read one only when Dmytro asks for that check, in a normal browser, one
+   page at a time. The override is then marked `check_method: assisted` and he approves it before it is signed.
 
 Standard disclaimer (the source of truth is `config/project.toml`):
 
 > {display_name} shows information published by banks. It is not financial advice and does not consider your
-> circumstances. Rates can change; confirm with your bank.
+> circumstances. Banks set their own rates and rules and can change them at any time, so details may be out of
+> date or wrong. Always confirm with your bank before you act. To the extent the law allows, we accept no
+> responsibility for loss caused by relying on this information.
 
 ## Working with Dmytro
 
@@ -67,7 +70,8 @@ CDR Register -> fetch.py -> .cache/raw (not committed)
 - **Fail closed.** If a bank is down, its last good data stays, with its old "as at" time. If over 25% of banks
   fail, or over 10% of products vanish at once, the run stops and nothing is saved or published.
 - **Overrides win, but only when signed.** A file in `overrides/` does nothing until a person sets `status: checked`
-  with their name, the date and the minutes it took. Never fill those in on his behalf. Overrides can't contain
+  with their name and the date. Only sign for Dmytro when he says to, and never estimate `minutes_taken`: leave it
+  empty if he gave no time. Untimed and assisted checks don't count towards the data gate. Overrides can't contain
   rates, because rates change. If the bank's wording changes, the override is marked for a fresh check.
 - **Bump `NORMALISER_VERSION`** in `normalise.py` when its output changes meaning. Otherwise our own code change
   looks like hundreds of banks changing their terms.

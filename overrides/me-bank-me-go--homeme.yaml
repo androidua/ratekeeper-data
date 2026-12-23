@@ -1,20 +1,19 @@
-# DRAFT. Nothing here is published until status is "checked".
-# 1. Open bank_page and compare every line below with what the bank says.
-# 2. Fix anything wrong. Delete conditions that don't apply.
-# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+# Claude compared this with the bank's page on 23 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
 
 product_id: "me-bank-me-go/98f3781e-102c-ee11-9966-002248e1d7d5"
 product_name: "ME Bank - ME Go HomeME"
-status: draft
-checked_by: ""
-checked_on: ""
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-23"
+check_method: assisted
 minutes_taken: ""
 bank_page: "https://www.mebank.com.au/banking/home-deposit-savings-account"
 checked_against: "34cadfb7ad890f0b"
 # Why it needs checking: DEPOSIT_SOURCE_IN_TEXT, OTHER_ACCOUNT_INVOLVED
 # The bank also says, elsewhere in the same record:
 #   Enjoy bonus interest each month when you meet the criteria. Simply deposit a minimum of $2,000 into your linked SpendME Account from an external bank account (cash and cheques excluded).
-notes: "Drafted from the bank page on 23 December 2026, still to be checked by a person. The bonus applies the month after the condition is met. Cash and cheques don't count as an external deposit, according to the CDR record."
+notes: "The bonus applies the month after the condition is met. Cash and cheques don't count as an external deposit, according to the CDR record."
 bonuses:
   # Bonus rate today: 5.80%. The bank's own words:
   #   $2,000 from an external account to your linked SpendME transaction account
