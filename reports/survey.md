@@ -2,7 +2,7 @@
 
 This file is generated. Edit `config/survey_accounts.yaml` or `overrides/`, not this page.
 
-Data as at 2026-12-22 (UTC), from banks' public CDR product APIs. RateKeeper shows information published by banks. It is not financial advice and does not consider your circumstances. Banks set their own rates and rules and can change them at any time, so details may be out of date or wrong. Always confirm with your bank before you act. To the extent the law allows, we accept no responsibility for loss caused by relying on this information.
+Data as at 2026-12-23 (UTC), from banks' public CDR product APIs. RateKeeper shows information published by banks. It is not financial advice and does not consider your circumstances. Banks set their own rates and rules and can change them at any time, so details may be out of date or wrong. Always confirm with your bank before you act. To the extent the law allows, we accept no responsibility for loss caused by relying on this information.
 
 ## Result
 

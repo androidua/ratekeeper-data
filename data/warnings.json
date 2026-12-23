@@ -402,6 +402,12 @@
   "product": ""
  },
  {
+  "brand": "qbank",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 502 after 4 attempts",
+  "product": ""
+ },
+ {
   "brand": "qudos-bank",
   "code": "KEPT_LAST_GOOD_COPY",
   "detail": "gone",
