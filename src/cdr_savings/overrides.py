@@ -150,7 +150,7 @@ def draft(product: dict) -> str:
         '# DRAFT. Nothing here is published until status is "checked".',
         "# 1. Open bank_page and compare every line below with what the bank says.",
         "# 2. Fix anything wrong. Delete conditions that don't apply.",
-        "# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.",
+        "# 3. Fill in checked_by, checked_on and minutes_taken (empty if not timed), then change status to checked.",
         "",
         f"product_id: {quoted(product['id'])}",
         f"product_name: {quoted(product['bank_name'] + ' ' + product['name'])}",
