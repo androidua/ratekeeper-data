@@ -1,18 +1,17 @@
-# DRAFT. Nothing here is published until status is "checked".
-# 1. Open bank_page and compare every line below with what the bank says.
-# 2. Fix anything wrong. Delete conditions that don't apply.
-# 3. Fill in checked_by, checked_on and minutes_taken (empty if not timed), then change status to checked.
+# Claude compared this with the bank's page on 23 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
 
 product_id: "rabobank/7b954ca5-c93d-448f-82a3-d8f1efb5141a"
 product_name: "Rabobank PremiumSaver (Business)"
-status: draft
-checked_by: ""
-checked_on: ""
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-23"
+check_method: assisted
 minutes_taken: ""
 bank_page: "https://www.rabobank.com.au/deposits/business/premiumsaver"
 checked_against: "8973b147266a7620"
 # Why it needs checking: the data names no deadline, so the pipeline assumes month end. The bank page says last business day.
-notes: "Drafted from the bank page on 23 December 2026, still to be approved. The deadline is the last business day, not month end."
+notes: "The deadline is the last business day, not month end."
 bonuses:
   # Bonus rate today: 3.65%, 3.90%, 4.10%. The bank's own words:
   #   Balance increased by $2000 a month, excluding interest paid
