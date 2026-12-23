@@ -23,4 +23,5 @@ bonuses:
         value: "100"
         label: "Grow your savings by at least $100, not counting interest, by the last business day of the month"
     deadline: last_business_day
+    deadline_time: "23:59"
     bonus_paid: not_stated

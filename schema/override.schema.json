@@ -72,7 +72,8 @@
               }
             }
           },
-          "deadline": { "enum": ["month_end", "last_business_day", "second_last_business_day", "third_last_business_day"] },
+          "deadline": { "enum": ["month_end", "second_last_day", "last_business_day", "second_last_business_day", "third_last_business_day"], "description": "The last day that counts. If the bank says before the last day of the month, use second_last_day." },
+          "deadline_time": { "type": "string", "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$", "description": "Cut-off time on the deadline day, 24-hour, Sydney time, such as 17:00. Only if the bank names one. If conditions differ, use the earliest." },
           "bonus_paid": { "enum": ["not_stated", "same_month", "next_month"] },
           "balance_cap": { "type": "string", "pattern": "^\\d+(\\.\\d+)?$" }
         },

@@ -92,6 +92,8 @@ CDR Register -> fetch.py -> .cache/raw (not committed)
   a sentence. `wording.py` looks for rules like that and blocks the checklist.
 - **Month end isn't always the deadline.** NAB Reward Saver uses the second last banking day. Several banks use the
   last business day. `deadline_source: assumed` means the bank named no day.
+- **The day may end early.** `deadline_time` is a cut-off on the deadline day, Sydney time, such as 17:00. Null means
+  we have no checked time, not that midnight is safe. "Before the last day" is `second_last_day`.
 - **The money may go elsewhere.** Purchases, and sometimes the deposit, happen on a linked account (BOQ, ME, ING).
 - **Closed accounts vanish from bank lists** but people still hold them. ING Savings Maximiser closed on 1 December
   2026. `data/known_products.json` remembers every ID so we keep asking. Accounts that closed before our first run

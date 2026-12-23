@@ -14,7 +14,7 @@ checked_against: "06cf0cf22d7726bf"
 # The bank also says, elsewhere in the same record:
 #   The Momentum Saver account rewards savers with an ongoing bonus interest rate when you deposit a minimum of $100 and make no withdrawals during the month.
 #   Bonus interest earned for each month you deposit a minimum of $100, make no withdrawals during the month and the account has a credit balance at all times during that month.
-notes: "The deposit cut-off is 5pm Sydney time on the last day of the month. There is no field for a time, so it is in the label."
+notes: "The deposit cut-off is 5pm Sydney time on the last day of the month."
 bonuses:
   # Bonus rate today: 5.15%, 5.40%, 5.50%. The bank's own words:
   #   Bonus interest earned for each month you deposit a miniumum of $100, make no withdrawals during the month and the account has a credit balance at all times during the month.
@@ -29,4 +29,5 @@ bonuses:
       - type: OTHER
         label: "Keep the account in credit all month"
     deadline: month_end
+    deadline_time: "17:00"
     bonus_paid: not_stated
