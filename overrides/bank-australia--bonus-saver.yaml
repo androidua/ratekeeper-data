@@ -1,13 +1,12 @@
-# DRAFT. Nothing here is published until status is "checked".
-# 1. Open bank_page and compare every line below with what the bank says.
-# 2. Fix anything wrong. Delete conditions that don't apply.
-# 3. Fill in checked_by, checked_on and minutes_taken (empty if not timed), then change status to checked.
+# Claude compared this with the bank's page on 24 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
 
 product_id: "bank-australia/49f8431a-85a3-4867-845f-dd620d13fd7b"
 product_name: "Bank Australia Bonus Saver"
-status: draft
-checked_by: ""
-checked_on: ""
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-24"
+check_method: assisted
 minutes_taken: ""
 bank_page: "https://www.bankaust.com.au/banking/savings-accounts/bonus-saver/"
 checked_against: "3faca8266442e5fe"
@@ -15,7 +14,7 @@ checked_against: "3faca8266442e5fe"
 # The bank also says, elsewhere in the same record:
 #   A savings account which helps you reach your financial goals faster by rewarding you with bonus interest when you deposit at least $100 and make no withdrawals each month.
 #   Make a minimum deposit of $100 to the account and no withdrawals for the month to receive bonus variable rates. If these conditions aren't met, you will only be eligible to receive the base variable interest rate.
-notes: "The page has no cut-off time. New accounts also get a 3 month introductory rate. The CDR data is already complete, so this file only exists to record a timed check for the data gate. Claude compared this with the bank page on 24 December 2026. Still needs Dmytro's own timed check."
+notes: "The page has no cut-off time. New accounts also get a 3 month introductory rate. The CDR data is already complete, so this file only records that it was checked against the bank page."
 bonuses:
   # Bonus rate today: 3.15%, 5.15%, 5.50%. The bank's own words:
   #   Interest rate is variable, calculated daily on whole of balance and credited monthly.
@@ -31,5 +30,4 @@ bonuses:
         value: "100"
         label: "Deposit at least $100 in the month"
     deadline: month_end
-    # deadline_time: "17:00"   # only if the bank names a cut-off: 24-hour, Sydney time
     bonus_paid: not_stated

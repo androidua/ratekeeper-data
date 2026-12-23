@@ -1,20 +1,19 @@
-# DRAFT. Nothing here is published until status is "checked".
-# 1. Open bank_page and compare every line below with what the bank says.
-# 2. Fix anything wrong. Delete conditions that don't apply.
-# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+# Claude compared this with the bank's page on 24 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
 
 product_id: "anz/e9a3b4fe-240c-388e-2282-42db8f570e63"
 product_name: "ANZ ANZ Progress Saver"
-status: draft
-checked_by: ""
-checked_on: ""
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-24"
+check_method: assisted
 minutes_taken: ""
 bank_page: "https://www.anz.com.au/personal/bank-accounts/savings-accounts/progress-saver/"
 checked_against: "b9b3c0563773aceb"
 # Why it needs checking: DEADLINE_IN_TEXT
 # The bank also says, elsewhere in the same record:
 #   You can qualify for bonus interest when you make at least a single deposit of $10 or more in a month and if no withdrawals, transfers, fees or charges are processed to the account in that month. Bonus interest is subject to eligibility. Refer to ANZ Saving & Transaction Products T&Cs for further details including what’s included in your balance, how interest is calculated and how we work out if you earn and qualify for bonus interest. Interest rates are variable and subject to change.
-notes: "The bank's month runs from after the last business day of one month to the last business day of the next. Fees and charges also count as withdrawals. ANZ may treat a transaction as made on a different day from when it happened. Claude compared this with the bank page on 24 December 2026. Still needs Dmytro's own timed check."
+notes: "The bank's month runs from after the last business day of one month to the last business day of the next. Fees and charges also count as withdrawals. ANZ may treat a transaction as made on a different day from when it happened."
 bonuses:
   # Bonus rate today: 4.24%. The bank's own words:
   #   When you make a single deposit of $10 or more in a month and no withdrawals

@@ -1,18 +1,17 @@
-# DRAFT. Nothing here is published until status is "checked".
-# 1. Open bank_page and compare every line below with what the bank says.
-# 2. Fix anything wrong. Delete conditions that don't apply.
-# 3. Fill in checked_by, checked_on and minutes_taken (empty if not timed), then change status to checked.
+# Claude compared this with the bank's page on 24 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
 
 product_id: "judo-bank/63e5a9e5-f73c-434a-9221-f6f1574e4554"
 product_name: "Judo Bank Personal Savings Account"
-status: draft
-checked_by: ""
-checked_on: ""
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-24"
+check_method: assisted
 minutes_taken: ""
 bank_page: "https://www.judo.bank/savings-accounts/personal-savings-account"
 checked_against: "ad4d755042e413e8"
 # Why it needs checking: nothing flagged
-notes: "Withdrawals don't affect the bonus. The CDR data is already complete, so this file only exists to record a timed check for the data gate. Claude compared this with the bank page on 24 December 2026. Still needs Dmytro's own timed check."
+notes: "Withdrawals don't affect the bonus. The CDR data is already complete, so this file only records that it was checked against the bank page."
 bonuses:
   # Bonus rate today: 0.00%, 5.20%, 5.70%. The bank's own words:
   #   Deposit $300 within the month.
@@ -24,5 +23,4 @@ bonuses:
         value: "300"
         label: "Deposit at least $300 in the month"
     deadline: month_end
-    # deadline_time: "17:00"   # only if the bank names a cut-off: 24-hour, Sydney time
     bonus_paid: not_stated

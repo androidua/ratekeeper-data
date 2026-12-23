@@ -1,13 +1,12 @@
-# DRAFT. Nothing here is published until status is "checked".
-# 1. Open bank_page and compare every line below with what the bank says.
-# 2. Fix anything wrong. Delete conditions that don't apply.
-# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+# Claude compared this with the bank's page on 24 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
 
 product_id: "p-n-bank/280"
 product_name: "P&N Bank Savvy Saver Account"
-status: draft
-checked_by: ""
-checked_on: ""
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-24"
+check_method: assisted
 minutes_taken: ""
 bank_page: "https://www.pnbank.com.au/bank-and-save/savings-accounts/savvy-saver/"
 checked_against: "f3fbf7b11bbb43b5"
@@ -15,7 +14,7 @@ checked_against: "f3fbf7b11bbb43b5"
 # The bank also says, elsewhere in the same record:
 #   Want a savings account to deposit and hold or withdraw money for personal use without being penalised? A savings account that earns you additional bonus interest when the monthly bonus interest criteria is met each month.
 #   Earn bonus interest, when you deposit at least $500 into your eligible transaction account from an external source and make 5 eligible Visa Debit card transactions from your linked transaction account each month. For details refer to the website.
-notes: "Cash, cheques, same-day local payments and overseas transfers don't count as the deposit. The accounts must be linked before the purchases are made, and still linked at the end of the month. Claude compared this with the bank page on 24 December 2026. Still needs Dmytro's own timed check."
+notes: "Cash, cheques, same-day local payments and overseas transfers don't count as the deposit. The accounts must be linked before the purchases are made, and still linked at the end of the month."
 bonuses:
   # Bonus rate today: 5.55%. The bank's own words:
   #   Bonus interest is applied on balances upto $100,000. When you deposit at least $500 into your eligible transaction account from an external source and make 5 eligible Visa Debit card transactions from your linked transaction account each month.

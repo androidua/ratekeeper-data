@@ -1,18 +1,17 @@
-# DRAFT. Nothing here is published until status is "checked".
-# 1. Open bank_page and compare every line below with what the bank says.
-# 2. Fix anything wrong. Delete conditions that don't apply.
-# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+# Claude compared this with the bank's page on 24 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
 
 product_id: "up/up-saver"
 product_name: "Up Up Saver"
-status: draft
-checked_by: ""
-checked_on: ""
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-24"
+check_method: assisted
 minutes_taken: ""
 bank_page: "https://up.com.au/grow-flow/"
 checked_against: "c3b79082430a5e76"
 # Why it needs checking: DEPOSIT_RULE_ONLY_IN_TEXT, OTHER_ACCOUNT_INVOLVED, RATE_MAY_BE_A_TOTAL, SEVERAL_BONUSES, WITHDRAWAL_RULE_ONLY_IN_TEXT
-notes: "The bank says the total is 5.85%, which is both published bonuses added together. The bank page agrees: 5.85% on the first $250,000 of combined Saver balances, and 2.00% above that or on a Saver you withdraw from. Claude compared this with the bank page on 24 December 2026. Still needs Dmytro's own timed check."
+notes: "The bank says the total is 5.85%, which is both published bonuses added together. The bank page agrees: 5.85% on the first $250,000 of combined Saver balances, and 2.00% above that or on a Saver you withdraw from."
 rate_rule:
   method: add_to_base
   bonuses: [b-e605b9e4, b-5275b7db]

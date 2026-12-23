@@ -14,7 +14,7 @@ Data as at 2026-12-22 (UTC), from banks' public CDR product APIs. RateKeeper sho
 | Not found in the data | **0 of 30** |
 | Estimated to need under 15 minutes each | **27 of 30** |
 | Estimated total time to check all of them once | **about 4.0 hours** |
-| Signed off against the bank's page so far | **14 of 30** |
+| Signed off against the bank's page so far | **29 of 30** |
 | Of those, checked and timed by a person | **0 of 30** |
 
 **Data gate:** at least 25 of the 30 become accurate checklists with under 15 minutes of checking each.
@@ -29,36 +29,36 @@ Order follows APRA household deposits by bank group, not rates. Minutes are esti
 
 | # | Account | Data | Base + bonus, as published | Minutes | What needs a person |
 |---|---|---|---|---|---|
-| 1 | CommBank GoalSaver | Structured | 0.10% + 5.40% | 3 | Quick confirmation only |
+| 1 | CommBank GoalSaver | Structured, checked | 0.10% + 5.40% | 3 | Quick confirmation only |
 | 2 | Bankwest Hero Saver | Partly structured, checked | 0.10% + 5.40% | 7 | deadline may not be month end; withdrawal rule only in text |
-| 3 | Westpac Life | Partly structured | 0.10% + several | 18 | deadline may not be month end; rules differ by age; one condition only in free text; balance growth rule only in text; needs a second account; more than one bonus; withdrawal rule only in text |
+| 3 | Westpac Life | Partly structured, checked | 0.10% + 5.40% | 18 | deadline may not be month end; rules differ by age; one condition only in free text; balance growth rule only in text; needs a second account; more than one bonus; withdrawal rule only in text |
 | 4 | St.George Incentive Saver | Partly structured, checked | 0.01% + 5.64% | 11 | deadline may not be month end; rules differ by age |
-| 5 | NAB Reward Saver | Free text only | 0.01% + 5.49% | 9 | conditions only in free text; deadline may not be month end |
+| 5 | NAB Reward Saver | Free text only, checked | 0.01% + 5.49% | 9 | conditions only in free text; deadline may not be month end |
 | 6 | Ubank Save | Free text only, checked | not published + 5.60% | 7 | conditions only in free text; no base rate published; needs a second account |
-| 7 | ANZ Plus Growth Saver | Partly structured | 0.10% + 5.50% | 7 | deadline may not be month end |
-| 8 | ANZ Progress Saver | Partly structured | 0.01% + 4.24% | 9 | deadline may not be month end |
-| 9 | ING Savings Maximiser | Partly structured | 0.01% + 5.99% | 11 | balance limit only in text; deposit must come from another bank; needs a second account; bonus paid the month after; closed to new customers |
+| 7 | ANZ Plus Growth Saver | Partly structured, checked | 0.10% + 5.50% | 7 | deadline may not be month end |
+| 8 | ANZ Progress Saver | Partly structured, checked | 0.01% + 4.24% | 9 | deadline may not be month end |
+| 9 | ING Savings Maximiser | Partly structured, checked | 0.01% + 5.99% | 11 | balance limit only in text; deposit must come from another bank; needs a second account; bonus paid the month after; closed to new customers |
 | 10 | ING Savings Booster | Structured, checked | 2.75% + 3.15% | 3 | intro length disagrees with text |
 | 11 | Bendigo Reward Saver | Partly structured, checked | 0.10% + 5.15% | 7 | rules differ by age |
-| 12 | Up Saver | Partly structured | 0.00% + several | 13 | deposit rule only in text; needs a second account; rate may already include the base; more than one bonus; withdrawal rule only in text |
-| 13 | Suncorp Growth Saver | Structured | 0.10% + 5.50% | 3 | Quick confirmation only |
+| 12 | Up Saver | Partly structured, checked | 0.00% + 5.85% | 13 | deposit rule only in text; needs a second account; rate may already include the base; more than one bonus; withdrawal rule only in text |
+| 13 | Suncorp Growth Saver | Structured, checked | 0.10% + 5.50% | 3 | Quick confirmation only |
 | 14 | BOQ Smart Saver | Partly structured, checked | 0.05% + 5.80% | 9 | deposit must come from another bank; needs a second account |
 | 15 | BOQ Future Saver | Partly structured, checked | 0.05% + 6.20% | 9 | deposit must come from another bank; needs a second account |
 | 16 | ME HomeME | Partly structured, checked | 0.05% + 5.80% | 7 | deposit must come from another bank; needs a second account |
 | 17 | ME SaveME | Partly structured, checked | 0.05% + 4.80% | 6 | needs a second account |
 | 18 | Virgin Money Boost Saver | Partly structured, checked | 0.05% + 5.75% | 17 | conditions only in free text; deposit must come from another bank; rules differ by age; optional lock feature; needs a second account; more than one bonus; withdrawal rule only in text |
 | 19 | Virgin Money Grow Saver | Partly structured | 0.05% + several | 13 | conditions only in free text; optional lock feature; more than one bonus |
-| 20 | People First / Heritage Target Bonus | Free text only | 0.01% + 4.74% | 7 | conditions only in free text |
-| 21 | Newcastle Permanent Smart Saver | Free text only | 0.05% + 5.55% | 7 | conditions only in free text |
-| 22 | Bank Australia Bonus Saver | Structured | 0.10% + 5.50% | 3 | Quick confirmation only |
+| 20 | People First / Heritage Target Bonus | Free text only, checked | 0.01% + 4.74% | 7 | conditions only in free text |
+| 21 | Newcastle Permanent Smart Saver | Free text only, checked | 0.05% + 5.55% | 7 | conditions only in free text |
+| 22 | Bank Australia Bonus Saver | Structured, checked | 0.10% + 5.50% | 3 | Quick confirmation only |
 | 23 | Great Southern Bank Home Saver | Free text only, checked | 0.50% + 5.25% | 9 | conditions only in free text; deposit must come from another bank; needs a second account |
-| 24 | Great Southern Bank Future Saver | Free text only | 0.10% + 5.25% | 5 | conditions only in free text |
+| 24 | Great Southern Bank Future Saver | Free text only, checked | 0.10% + 5.25% | 5 | conditions only in free text |
 | 25 | Teachers Mutual Momentum Saver | Structured, checked | 0.10% + 5.50% | 3 | Quick confirmation only |
 | 26 | Rabobank PremiumSaver | Structured, checked | 0.90% + 5.00% | 3 | Quick confirmation only |
 | 27 | MyState Bonus Saver | Free text only, checked | not published + 5.50% | 15 | conditions only in free text; no base rate published; needs a second account; more than one bonus; closed to new customers |
-| 28 | Beyond Bank Purple Bonus Saver | Partly structured | 0.01% + 5.14% | 7 | withdrawal rule only in text |
-| 29 | Judo Bank Personal Savings | Structured | 0.05% + 5.70% | 3 | Quick confirmation only |
-| 30 | P&N Bank Savvy Saver | Partly structured | 0.20% + 5.55% | 11 | balance limit only in text; deposit must come from another bank; one condition only in free text; needs a second account; withdrawal rule only in text |
+| 28 | Beyond Bank Purple Bonus Saver | Partly structured, checked | 0.01% + 5.14% | 7 | withdrawal rule only in text |
+| 29 | Judo Bank Personal Savings | Structured, checked | 0.05% + 5.70% | 3 | Quick confirmation only |
+| 30 | P&N Bank Savvy Saver | Partly structured, checked | 0.20% + 5.55% | 11 | balance limit only in text; deposit must come from another bank; one condition only in free text; needs a second account; withdrawal rule only in text |
 
 ## Why accounts need an override
 

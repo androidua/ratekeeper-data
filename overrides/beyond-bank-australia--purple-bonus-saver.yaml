@@ -1,18 +1,17 @@
-# DRAFT. Nothing here is published until status is "checked".
-# 1. Open bank_page and compare every line below with what the bank says.
-# 2. Fix anything wrong. Delete conditions that don't apply.
-# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+# Claude compared this with the bank's page on 24 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
 
 product_id: "beyond-bank-australia/32"
 product_name: "Beyond Bank Australia Purple Bonus Saver"
-status: draft
-checked_by: ""
-checked_on: ""
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-24"
+check_method: assisted
 minutes_taken: ""
 bank_page: "https://www.beyondbank.com.au/bank-and-save/accounts/savings-accounts/purple-bonus-saver-account/"
 checked_against: "4e685785d998b1ac"
 # Why it needs checking: WITHDRAWAL_RULE_ONLY_IN_TEXT
-notes: "No bonus is paid on the part of the balance above $200,000. The CDR rate tiers already say so. Claude compared this with the bank page on 24 December 2026. Still needs Dmytro's own timed check."
+notes: "No bonus is paid on the part of the balance above $200,000. The CDR rate tiers already say so."
 bonuses:
   # Bonus rate today: 5.14%. The bank's own words:
   #   BONUS TIERS

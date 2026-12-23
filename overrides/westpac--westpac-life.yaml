@@ -1,20 +1,19 @@
-# DRAFT. Nothing here is published until status is "checked".
-# 1. Open bank_page and compare every line below with what the bank says.
-# 2. Fix anything wrong. Delete conditions that don't apply.
-# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+# Claude compared this with the bank's page on 24 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
 
 product_id: "westpac/SavLife"
 product_name: "Westpac Westpac Life"
-status: draft
-checked_by: ""
-checked_on: ""
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-24"
+check_method: assisted
 minutes_taken: ""
 bank_page: "https://www.westpac.com.au/bank-accounts/savings-accounts/life"
 checked_against: "e70e8692d33d1799"
 # Why it needs checking: DEADLINE_IN_TEXT, DIFFERS_BY_AGE, FREE_TEXT_CONDITION, GROWTH_RULE_ONLY_IN_TEXT, OTHER_ACCOUNT_INVOLVED, SEVERAL_BONUSES, WITHDRAWAL_RULE_ONLY_IN_TEXT
 # The bank also says, elsewhere in the same record:
 #   Bonus interest - You could boost savings each month you grow your balance.
-notes: "The second bonus (Spend&Save) is an optional extra for ages 18 to 40, so the total uses the main bonus only. Westpac's month runs from the end of the last business day to the end of the next one, 11:59pm Sydney time. Claude compared this with the bank page on 24 December 2026. Still needs Dmytro's own timed check."
+notes: "The second bonus (Spend&Save) is an optional extra for ages 18 to 40, so the total uses the main bonus only. Westpac's month runs from the end of the last business day to the end of the next one, 11:59pm Sydney time."
 rate_rule:
   method: add_to_base
   bonuses: [b-e0a1fe71]

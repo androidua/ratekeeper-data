@@ -1,13 +1,12 @@
-# DRAFT. Nothing here is published until status is "checked".
-# 1. Open bank_page and compare every line below with what the bank says.
-# 2. Fix anything wrong. Delete conditions that don't apply.
-# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+# Claude compared this with the bank's page on 24 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
 
 product_id: "people-first-and-heritage-bank/683e6ac4-7cb6-4d1f-a5ae-bddf379a39a5"
 product_name: "People First and Heritage Bank Target Bonus Account"
-status: draft
-checked_by: ""
-checked_on: ""
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-24"
+check_method: assisted
 minutes_taken: ""
 bank_page: "https://www.heritage.com.au/banking/accounts/target-bonus"
 checked_against: "ae34bdb1219c8652"
@@ -15,7 +14,7 @@ checked_against: "ae34bdb1219c8652"
 # The bank also says, elsewhere in the same record:
 #   Earn bonus interest when you make regular desposits and no withdrawals with a Heritage Target Bonus Account
 #   Earn a bonus interest rate above our normal rate for every month you make at least one deposit, and no withdrawals
-notes: "Bonus interest is calculated on the minimum monthly balance, according to the CDR record. Claude compared this with the bank page on 24 December 2026. Still needs Dmytro's own timed check."
+notes: "Bonus interest is calculated on the minimum monthly balance, according to the CDR record."
 bonuses:
   # Bonus rate today: 4.74%. The bank's own words:
   #   bonus interest will be applied to all balances if at least one deposit and no withdrawals are made

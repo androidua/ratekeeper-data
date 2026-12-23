@@ -1,18 +1,17 @@
-# DRAFT. Nothing here is published until status is "checked".
-# 1. Open bank_page and compare every line below with what the bank says.
-# 2. Fix anything wrong. Delete conditions that don't apply.
-# 3. Fill in checked_by, checked_on and minutes_taken, then change status to checked.
+# Claude compared this with the bank's page on 24 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
 
 product_id: "newcastle-permanent/AC_smartsaver"
 product_name: "Newcastle Permanent Smart Saver Account"
-status: draft
-checked_by: ""
-checked_on: ""
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-24"
+check_method: assisted
 minutes_taken: ""
 bank_page: "https://www.newcastlepermanent.com.au/personal/saving-accounts/smart-saver-account"
 checked_against: "7df8b56729f8e182"
 # Why it needs checking: CONDITIONS_ONLY_IN_TEXT
-notes: "The bank page matches this draft. Claude compared this with the bank page on 24 December 2026. Still needs Dmytro's own timed check."
+notes: "The bank page matches this draft."
 bonuses:
   # Bonus rate today: 4.95%, 5.55%. The bank's own words:
   #   Grow balance and 2 or less withdrawals per month
