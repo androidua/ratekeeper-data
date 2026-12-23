@@ -1,0 +1,25 @@
+# Claude compared this with the bank's page on 23 December 2026, and Dmytro approved it. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
+
+product_id: "rabobank/aa67b2fa-b8fd-4849-9307-f8de38c8ef1a"
+product_name: "Rabobank PremiumSaver (Trust)"
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-23"
+check_method: assisted
+minutes_taken: ""
+bank_page: "https://www.rabobank.com.au/deposits/trusts/premiumsaver"
+checked_against: "570ff797e87a7edd"
+# Why it needs checking: the data names no deadline, so the pipeline assumes month end. The bank page says last business day.
+notes: "The deadline is the last business day, not month end."
+bonuses:
+  # Bonus rate today: 3.65%, 3.90%, 4.10%. The bank's own words:
+  #   Balance increased by $200 a month, excluding interest paid
+  #   Bonus Variable Rate
+  - key: b-854ac20e
+    conditions:
+      - type: DEPOSIT_BALANCE_INCREASED
+        value: "200"
+        label: "Grow your balance by at least $200 by the last business day of the month, not counting interest"
+    deadline: last_business_day
+    bonus_paid: not_stated
