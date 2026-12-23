@@ -56,6 +56,8 @@ def apply(product: dict, override: dict | None) -> dict:
     """Returns a copy of the product with a checked override applied. Drafts and None change nothing."""
     p = copy.deepcopy(product)
     p["override"] = None
+    for g in p["bonuses"]:
+        g["deadline_time"] = None  # only a checked override can name a cut-off time
     if not override or override["status"] != "checked":
         return p
 
@@ -89,6 +91,7 @@ def apply(product: dict, override: dict | None) -> dict:
         ]
         g["flags"] = []
         g["deadline"] = entry["deadline"]
+        g["deadline_time"] = entry.get("deadline_time")
         g["deadline_source"] = "override"
         g["bonus_paid"] = entry.get("bonus_paid", g["bonus_paid"])
         if cap := entry.get("balance_cap"):
@@ -183,7 +186,11 @@ def draft(product: dict) -> str:
             if c["value"]:
                 lines.append(f"        value: {quoted(c['value'])}")
             lines.append(f"        label: {quoted(label(c['type'], c['value']))}")
-        lines += [f"    deadline: {g['deadline']}", f"    bonus_paid: {g['bonus_paid']}"]
+        lines += [
+            f"    deadline: {g['deadline']}",
+            '    # deadline_time: "17:00"   # only if the bank names a cut-off: 24-hour, Sydney time',
+            f"    bonus_paid: {g['bonus_paid']}",
+        ]
         if g["balance_caps_in_text"]:
             lines.append(f"    balance_cap: {quoted(g['balance_caps_in_text'][0])}")
     return "\n".join(lines) + "\n"

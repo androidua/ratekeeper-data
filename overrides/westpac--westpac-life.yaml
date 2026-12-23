@@ -47,4 +47,5 @@ bonuses:
         kind: eligibility
         label: "Be aged 18 to 40 and hold a Westpac Choice account in your own name"
     deadline: second_last_business_day
+    deadline_time: "23:59"
     bonus_paid: not_stated

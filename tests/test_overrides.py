@@ -104,5 +104,35 @@ def test_account_can_be_marked_closed_once_signed():
     assert not overrides.apply(p, checked(p, **closed))["listed"]
 
 
+def test_cut_off_time_is_published_only_once_signed():
+    p = nab()
+    draft = overrides.parse(overrides.draft(p), "draft")
+    draft["bonuses"][0]["deadline_time"] = "17:00"
+    assert overrides.apply(p, draft)["bonuses"][0]["deadline_time"] is None, "drafts change nothing"
+    data = checked(p, bonuses=draft["bonuses"])
+    result = overrides.apply(p, overrides.parse(yaml.safe_dump(data), "timed.yaml"))
+    assert result["bonuses"][0]["deadline_time"] == "17:00"
+
+
+def test_no_cut_off_time_is_null():
+    assert overrides.apply(nab(), None)["bonuses"][0]["deadline_time"] is None
+    assert overrides.apply(nab(), checked(nab()))["bonuses"][0]["deadline_time"] is None
+
+
+@pytest.mark.parametrize("time", ["5pm", "24:00", "9:59", "17:60", ""])
+def test_cut_off_time_must_be_24_hour(time):
+    data = checked(nab())
+    data["bonuses"][0]["deadline_time"] = time
+    with pytest.raises(overrides.OverrideError):
+        overrides.parse(yaml.safe_dump(data), "time.yaml")
+
+
+def test_deadline_can_be_the_day_before_the_last_day():
+    data = checked(nab())
+    data["bonuses"][0]["deadline"] = "second_last_day"
+    result = overrides.apply(nab(), overrides.parse(yaml.safe_dump(data), "day.yaml"))
+    assert result["bonuses"][0]["deadline"] == "second_last_day"
+
+
 def test_every_override_file_in_the_repo_is_valid():
     overrides.load_all(config.ROOT / "overrides")

@@ -28,4 +28,5 @@ bonuses:
         value: "1"
         label: "Grow the total balance of your Save accounts by at least $1 by 11:30pm Sydney time on the last day of the month, not counting interest"
     deadline: month_end
+    deadline_time: "23:30"
     bonus_paid: not_stated

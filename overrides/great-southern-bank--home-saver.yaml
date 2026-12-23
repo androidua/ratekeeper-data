@@ -13,7 +13,7 @@ checked_against: "bc6d9d3aa6b4f480"
 # Why it needs checking: CONDITIONS_ONLY_IN_TEXT, DEPOSIT_SOURCE_IN_TEXT, OTHER_ACCOUNT_INVOLVED
 # The bank also says, elsewhere in the same record:
 #   Receive bonus interest on balances up to $100,000 when you deposit $2,000 or more each month into your Everyday Edge Account from a non-Great Southern Bank account and make five or more Visa Debit Card purchases.
-notes: "The conditions must be met before the last day of the month. There is no deadline option for that, so it is in the labels and the deadline field stays at month_end."
+notes: "The conditions must be met before the last day of the month, so the last day that counts is the second last day."
 bonuses:
   # Bonus rate today: 5.25%. The bank's own words:
   #   Receive bonus interest on balances up to $100,000 when you deposit $2,000 or more each month into your Everyday Edge Account from a non-Great Southern Bank account and make five or more Visa Debit Card purchases.
@@ -25,5 +25,5 @@ bonuses:
       - type: MIN_PURCHASES
         value: "5"
         label: "Have at least 5 Visa Debit Card purchases processed, not pending, before the last day of the month"
-    deadline: month_end
+    deadline: second_last_day
     bonus_paid: not_stated

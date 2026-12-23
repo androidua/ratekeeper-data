@@ -12,6 +12,7 @@ What was chosen, why, and what was turned down, so settled questions stay settle
 | Cross-check the bank's wording against its structured data | Several banks structure one rule and mention another only in text. A checklist that is nearly right costs someone a month of interest |
 | Only a signed override is published | Drafts are guesses. In testing, automatic guesses misread NAB's marketing line as a rule and picked the wrong deadline for Westpac Life |
 | Assisted checks are allowed, and labelled | From 23 December 2026 Claude may compare a draft with the bank's page when Dmytro asks, and he approves it. The file says `check_method: assisted`, and it doesn't count towards the data gate |
+| Cut-off times are a separate field, `deadline_time` | Some banks stop counting before midnight, such as 5pm. In label text only, a reminder could be late. It comes only from a checked override, in Sydney time, and stays empty when we have no checked time |
 | Overrides can't contain rates | Rates change and override files don't, so a stored rate would go stale without anyone noticing |
 | Withhold a total when the sum is doubtful | Up stacks two bonuses, MyState publishes one twice, and some intro rates are already totals |
 | Choose the 30 survey accounts by household deposits (APRA) | CDR data says nothing about popularity. Size is neutral; choosing by rate would be a ranking |

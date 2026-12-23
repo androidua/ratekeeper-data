@@ -12,7 +12,7 @@
     "region": { "const": "AU" },
     "source": { "const": "au-cdr" },
     "currency": { "const": "AUD" },
-    "deadline_time_zone": { "type": "string", "description": "Month-end deadlines are worked out in this time zone." },
+    "deadline_time_zone": { "type": "string", "description": "Deadline days and cut-off times are in this time zone." },
     "disclaimer": { "type": "string", "description": "Must be shown on every screen that shows a rate." },
     "affiliation": { "type": "string" },
     "products": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/product" } }
@@ -71,10 +71,11 @@
     },
     "bonus": {
       "allOf": [{ "$ref": "#/$defs/rateGroup" }],
-      "required": ["deadline", "deadline_source", "bonus_paid"],
+      "required": ["deadline", "deadline_time", "deadline_source", "bonus_paid"],
       "properties": {
         "kind": { "enum": ["monthly", "other", "unclear"] },
-        "deadline": { "enum": ["month_end", "last_business_day", "second_last_business_day", "third_last_business_day"] },
+        "deadline": { "enum": ["month_end", "second_last_day", "last_business_day", "second_last_business_day", "third_last_business_day"], "description": "The last day that counts. second_last_day: the bank wants it done before the last day of the month." },
+        "deadline_time": { "type": ["string", "null"], "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$", "description": "Cut-off time on the deadline day, 24-hour, in deadline_time_zone. The earliest one if conditions differ. It is for things to do, such as deposits: rules such as no withdrawals still run all month. Null: we have no checked cut-off time, which doesn't prove there isn't one." },
         "deadline_source": { "enum": ["assumed", "bank_wording", "override"], "description": "assumed: the bank named no day, so month end is our assumption. bank_wording: spotted in text, not yet checked by a person." },
         "bonus_paid": { "enum": ["not_stated", "same_month", "next_month"], "description": "next_month: conditions met this month earn the bonus next month." }
       },
