@@ -186,6 +186,12 @@
   "product": "Retirement Access Account"
  },
  {
+  "brand": "bank-of-us",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "ConnectTimeout after 4 attempts",
+  "product": ""
+ },
+ {
   "brand": "banksa",
   "code": "DEPOSIT_CONDITION_IGNORED",
   "detail": "value 0",
@@ -366,10 +372,22 @@
   "product": "Bonus Saver"
  },
  {
+  "brand": "bendigo-bank",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "ConnectTimeout after 4 attempts",
+  "product": ""
+ },
+ {
   "brand": "beyond-bank-australia",
   "code": "NEGLIGIBLE_BONUS_IGNORED",
   "detail": "0.0001",
   "product": "Purple Bonus Saver"
+ },
+ {
+  "brand": "central-murray-bank",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 404",
+  "product": ""
  },
  {
   "brand": "central-west-cul",
@@ -384,6 +402,24 @@
   "product": "55+ Account"
  },
  {
+  "brand": "greater-bank",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "ReadTimeout after 4 attempts",
+  "product": ""
+ },
+ {
+  "brand": "horizon-bank",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 502 after 4 attempts",
+  "product": ""
+ },
+ {
+  "brand": "laboratories-credit-union",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 404",
+  "product": ""
+ },
+ {
   "brand": "mystate-bank",
   "code": "NON_STANDARD_CONDITION_TYPE",
   "detail": "None",
@@ -394,6 +430,12 @@
   "code": "OBJECT_WHERE_LIST_EXPECTED",
   "detail": "tier conditions",
   "product": "Hello Saver account"
+ },
+ {
+  "brand": "newcastle-permanent",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "ConnectTimeout after 4 attempts",
+  "product": ""
  },
  {
   "brand": "orange-credit-union-ltd",
@@ -600,9 +642,21 @@
   "product": "Kids Savings"
  },
  {
+  "brand": "the-mac",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 404",
+  "product": ""
+ },
+ {
   "brand": "thriday",
   "code": "BANK_DID_NOT_ANSWER",
   "detail": "ConnectError after 4 attempts",
+  "product": ""
+ },
+ {
+  "brand": "tmcu",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 404",
   "product": ""
  },
  {
