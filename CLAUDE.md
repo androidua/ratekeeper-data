@@ -92,6 +92,8 @@ CDR Register -> fetch.py -> .cache/raw (not committed)
   a sentence. `wording.py` looks for rules like that and blocks the checklist.
 - **Month end isn't always the deadline.** NAB Reward Saver uses the second last banking day. Several banks use the
   last business day. `deadline_source: assumed` means the bank named no day.
+- **A business day isn't always Monday to Friday.** St.George counts Saturday as a business day, so its last business
+  day can be a Saturday. That is `last_business_day_mon_to_sat`. Check the bank's own definition before signing.
 - **The day may end early.** `deadline_time` is a cut-off on the deadline day, Sydney time, such as 17:00. Null means
   we have no checked time, not that midnight is safe. "Before the last day" is `second_last_day`.
 - **The money may go elsewhere.** Purchases, and sometimes the deposit, happen on a linked account (BOQ, ME, ING).

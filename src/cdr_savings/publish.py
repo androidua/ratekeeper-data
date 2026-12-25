@@ -22,7 +22,7 @@ from . import config, overrides
 from .fetch import utc_now
 from .store import Store
 
-SCHEMA_VERSION = "1.1.0"
+SCHEMA_VERSION = "1.2.0"
 INTERNAL_FIELDS = {"terms_hash"}
 
 
