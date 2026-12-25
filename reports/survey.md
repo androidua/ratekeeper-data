@@ -14,7 +14,7 @@ Data as at 2026-12-24 (UTC), from banks' public CDR product APIs. RateKeeper sho
 | Not found in the data | **0 of 30** |
 | Estimated to need under 15 minutes each | **27 of 30** |
 | Estimated total time to check all of them once | **about 4.0 hours** |
-| Signed off against the bank's page so far | **29 of 30** |
+| Signed off against the bank's page so far | **28 of 30** |
 | Of those, checked and timed by a person | **0 of 30** |
 
 **Data gate:** at least 25 of the 30 become accurate checklists with under 15 minutes of checking each.
@@ -32,7 +32,7 @@ Order follows APRA household deposits by bank group, not rates. Minutes are esti
 | 1 | CommBank GoalSaver | Structured, checked | 0.10% + 5.40% | 3 | Quick confirmation only |
 | 2 | Bankwest Hero Saver | Partly structured, checked | 0.10% + 5.40% | 7 | deadline may not be month end; withdrawal rule only in text |
 | 3 | Westpac Life | Partly structured, checked | 0.10% + 5.40% | 18 | deadline may not be month end; rules differ by age; one condition only in free text; balance growth rule only in text; needs a second account; more than one bonus; withdrawal rule only in text |
-| 4 | St.George Incentive Saver | Partly structured, checked | 0.01% + 5.64% | 11 | deadline may not be month end; rules differ by age |
+| 4 | St.George Incentive Saver | Partly structured | 0.01% + 5.64% | 11 | deadline may not be month end; rules differ by age |
 | 5 | NAB Reward Saver | Free text only, checked | 0.01% + 5.49% | 9 | conditions only in free text; deadline may not be month end |
 | 6 | Ubank Save | Free text only, checked | not published + 5.60% | 7 | conditions only in free text; no base rate published; needs a second account |
 | 7 | ANZ Plus Growth Saver | Partly structured, checked | 0.10% + 5.50% | 7 | deadline may not be month end |
