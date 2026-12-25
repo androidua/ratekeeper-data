@@ -134,5 +134,12 @@ def test_deadline_can_be_the_day_before_the_last_day():
     assert result["bonuses"][0]["deadline"] == "second_last_day"
 
 
+def test_deadline_can_count_saturday_as_a_business_day():
+    data = checked(nab())
+    data["bonuses"][0]["deadline"] = "last_business_day_mon_to_sat"
+    result = overrides.apply(nab(), overrides.parse(yaml.safe_dump(data), "saturday.yaml"))
+    assert result["bonuses"][0]["deadline"] == "last_business_day_mon_to_sat"
+
+
 def test_every_override_file_in_the_repo_is_valid():
     overrides.load_all(config.ROOT / "overrides")
