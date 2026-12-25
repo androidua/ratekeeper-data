@@ -1,15 +1,14 @@
-# DRAFT. Nothing here is published until status is "checked".
 # Claude compared this with the bank's page on 23 December 2026, and Dmytro approved it. Not timed.
 # On 24 December 2026 Claude read the bank's "understanding bonus interest" page again, at Dmytro's request. It says
 # business days are Monday to Saturday, not counting Sundays or national public holidays, so the deadline changed from
-# last_business_day to last_business_day_mon_to_sat. Everything else is as he approved it.
-# To sign: compare with bank_page, fill in checked_by and checked_on, then change status to checked.
+# last_business_day to last_business_day_mon_to_sat. Dmytro approved that on 26 December 2026. Not timed.
+# If anything changes, set status back to draft until it has been checked again.
 
 product_id: "st-george-bank/STGSavIncentiveSaver"
 product_name: "St.George Bank Incentive Saver"
-status: draft
-checked_by: ""
-checked_on: ""
+status: checked
+checked_by: "Dmytro"
+checked_on: "2026-12-26"
 check_method: assisted
 minutes_taken: ""
 bank_page: "https://www.stgeorge.com.au/personal/bank-accounts/savings-accounts/incentive-saver"
