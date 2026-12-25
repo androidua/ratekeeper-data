@@ -946,5 +946,11 @@
   "code": "DEPOSIT_CONDITION_IGNORED",
   "detail": "value 500000",
   "product": "Community Solutions Cash Reserve"
+ },
+ {
+  "brand": "woolworths-team-bank",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 521",
+  "product": ""
  }
 ]
