@@ -722,18 +722,10 @@
     },
     {
      "bank_wording": "Applicable to currency ZAR",
-     "max": "499999.99",
-     "method": "WHOLE_BALANCE",
-     "min": "250000",
-     "rate": "0.01425",
-     "unit": "DOLLAR"
-    },
-    {
-     "bank_wording": "Applicable to currency ZAR",
      "max": "2499999.99",
      "method": "WHOLE_BALANCE",
      "min": "500000",
-     "rate": "0.02425",
+     "rate": "0.00325",
      "unit": "DOLLAR"
     },
     {
@@ -749,7 +741,7 @@
      "max": null,
      "method": "WHOLE_BALANCE",
      "min": "2500000",
-     "rate": "0.03425",
+     "rate": "0.01325",
      "unit": "DOLLAR"
     }
    ],
@@ -758,7 +750,7 @@
    "brand_label": "CommBank",
    "cdr_product_id": "8bba7e425a5a4eeb8ecb7eec4daadf0c",
    "checklist_status": "no_monthly_bonus",
-   "content_hash": "33af5fb1b76ced81",
+   "content_hash": "847cd5fc32e4257c",
    "customer_type": "personal",
    "effective_from": null,
    "effective_to": null,
@@ -1050,18 +1042,10 @@
     },
     {
      "bank_wording": "Applicable to currency ZAR",
-     "max": "499999.99",
-     "method": "WHOLE_BALANCE",
-     "min": "250000",
-     "rate": "0.01425",
-     "unit": "DOLLAR"
-    },
-    {
-     "bank_wording": "Applicable to currency ZAR",
      "max": "2499999.99",
      "method": "WHOLE_BALANCE",
      "min": "500000",
-     "rate": "0.02425",
+     "rate": "0.00325",
      "unit": "DOLLAR"
     },
     {
@@ -1077,7 +1061,7 @@
      "max": null,
      "method": "WHOLE_BALANCE",
      "min": "2500000",
-     "rate": "0.03425",
+     "rate": "0.01325",
      "unit": "DOLLAR"
     }
    ],
@@ -1086,7 +1070,7 @@
    "brand_label": "CommBank",
    "cdr_product_id": "b9e5529bf94f46e5a30b1baea8db0df5",
    "checklist_status": "no_monthly_bonus",
-   "content_hash": "f78181ed513781ff",
+   "content_hash": "ade1dcbcfd7a96fe",
    "customer_type": "business",
    "effective_from": null,
    "effective_to": null,

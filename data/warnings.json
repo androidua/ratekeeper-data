@@ -396,6 +396,18 @@
   "product": ""
  },
  {
+  "brand": "commbank",
+  "code": "RATE_IMPLAUSIBLE_HELD_BACK",
+  "detail": "-0.00675",
+  "product": "Foreign Currency Account (Business)"
+ },
+ {
+  "brand": "commbank",
+  "code": "RATE_IMPLAUSIBLE_HELD_BACK",
+  "detail": "-0.00675",
+  "product": "Foreign Currency Account (Retail)"
+ },
+ {
   "brand": "credit-union-sa",
   "code": "NON_STANDARD_CONDITION_TYPE",
   "detail": "ProductRateCondition",
