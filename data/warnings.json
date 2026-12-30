@@ -12,6 +12,12 @@
   "product": ""
  },
  {
+  "brand": "auswide-bank-ltd",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "ReadError after 4 attempts",
+  "product": ""
+ },
+ {
   "brand": "bank-of-melbourne",
   "code": "DEPOSIT_CONDITION_IGNORED",
   "detail": "value 0",
@@ -384,6 +390,12 @@
   "product": "Purple Bonus Saver"
  },
  {
+  "brand": "cairns-bank",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 502 after 4 attempts",
+  "product": ""
+ },
+ {
   "brand": "central-murray-bank",
   "code": "BANK_DID_NOT_ANSWER",
   "detail": "HTTP 404",
@@ -426,9 +438,21 @@
   "product": ""
  },
  {
+  "brand": "hume-bank",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "ConnectTimeout after 4 attempts",
+  "product": ""
+ },
+ {
   "brand": "laboratories-credit-union",
   "code": "BANK_DID_NOT_ANSWER",
   "detail": "HTTP 404",
+  "product": ""
+ },
+ {
+  "brand": "maitland-mutual-limited",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 503 after 4 attempts",
   "product": ""
  },
  {
@@ -447,6 +471,12 @@
   "brand": "newcastle-permanent",
   "code": "BANK_DID_NOT_ANSWER",
   "detail": "ConnectTimeout after 4 attempts",
+  "product": ""
+ },
+ {
+  "brand": "northern-inland-credit-union-limited",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 502 after 4 attempts",
   "product": ""
  },
  {
@@ -471,6 +501,12 @@
   "brand": "royal-automobile-club-of-queensland-racq",
   "code": "BANK_DID_NOT_ANSWER",
   "detail": "ConnectError after 4 attempts",
+  "product": ""
+ },
+ {
+  "brand": "southern-cross-credit-union",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 502 after 4 attempts",
   "product": ""
  },
  {
@@ -652,6 +688,12 @@
   "code": "AGE_NOT_A_NUMBER",
   "detail": "11-18",
   "product": "Kids Savings"
+ },
+ {
+  "brand": "swsbank",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 530",
+  "product": ""
  },
  {
   "brand": "the-mac",
