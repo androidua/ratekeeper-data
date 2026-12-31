@@ -2,7 +2,7 @@
 
 This file is generated. Edit `config/survey_accounts.yaml` or `overrides/`, not this page.
 
-Data as at 2026-12-30 (UTC), from banks' public CDR product APIs. RateKeeper shows information published by banks. It is not financial advice and does not consider your circumstances. Banks set their own rates and rules and can change them at any time, so details may be out of date or wrong. Always confirm with your bank before you act. To the extent the law allows, we accept no responsibility for loss caused by relying on this information.
+Data as at 2026-12-31 (UTC), from banks' public CDR product APIs. RateKeeper shows information published by banks. It is not financial advice and does not consider your circumstances. Banks set their own rates and rules and can change them at any time, so details may be out of date or wrong. Always confirm with your bank before you act. To the extent the law allows, we accept no responsibility for loss caused by relying on this information.
 
 ## Result
 
@@ -53,7 +53,7 @@ Order follows APRA household deposits by bank group, not rates. Minutes are esti
 | 22 | Bank Australia Bonus Saver | Structured, checked | 0.10% + 5.50% | 3 | Quick confirmation only |
 | 23 | Great Southern Bank Home Saver | Free text only, checked | 0.50% + 5.25% | 9 | conditions only in free text; deposit must come from another bank; needs a second account |
 | 24 | Great Southern Bank Future Saver | Free text only, checked | 0.10% + 5.25% | 5 | conditions only in free text |
-| 25 | Teachers Mutual Momentum Saver | Structured, checked | 0.10% + 5.50% | 3 | Quick confirmation only |
+| 25 | Teachers Mutual Momentum Saver | Structured, checked | 0.10% + 5.65% | 3 | Quick confirmation only |
 | 26 | Rabobank PremiumSaver | Structured, checked | 0.90% + 5.00% | 3 | Quick confirmation only |
 | 27 | MyState Bonus Saver | Free text only, checked | not published + 5.50% | 15 | conditions only in free text; no base rate published; needs a second account; more than one bonus; closed to new customers |
 | 28 | Beyond Bank Purple Bonus Saver | Partly structured, checked | 0.01% + 5.14% | 7 | withdrawal rule only in text |

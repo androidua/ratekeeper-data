@@ -230,21 +230,21 @@
        "max": "250000",
        "method": "PER_TIER",
        "min": "0",
-       "rate": "0.055",
+       "rate": "0.0565",
        "unit": "DOLLAR"
       },
       {
        "max": "500000.01",
        "method": "PER_TIER",
        "min": "250000.01",
-       "rate": "0.054",
+       "rate": "0.0565",
        "unit": "DOLLAR"
       },
       {
        "max": "1000000.01",
        "method": "PER_TIER",
        "min": "500000.02",
-       "rate": "0.054",
+       "rate": "0.0565",
        "unit": "DOLLAR"
       },
       {
@@ -263,14 +263,14 @@
    "brand_label": "Australian Mutual Bank",
    "cdr_product_id": "56cc9200-1e84-11f1-a63e-325096b39f47",
    "checklist_status": "structured",
-   "content_hash": "94e66b366b33b15d",
+   "content_hash": "1f4d59bb8d32b2ef",
    "customer_type": "personal",
    "effective_from": null,
    "effective_to": null,
    "headline": {
     "base_rate": "0.001",
-    "bonus_rate": "0.055",
-    "total_rate": "0.056",
+    "bonus_rate": "0.0565",
+    "total_rate": "0.0575",
     "total_withheld_reason": null
    },
    "id": "australian-mutual-bank-ltd/56cc9200-1e84-11f1-a63e-325096b39f47",
@@ -422,18 +422,18 @@
    "base_rates": [
     {
      "bank_wording": "The product pays members a higher rate of interest on balances up to $50,000.00, with a stepped down rate for balances $50,000.01 and over. Members have funds available at call, with flexibility to access their funds without forfeiting interest within a calendar month.",
-     "max": "50000",
+     "max": "250000",
      "method": "PER_TIER",
      "min": "0",
-     "rate": "0.0575",
+     "rate": "0.058",
      "unit": "DOLLAR"
     },
     {
      "bank_wording": "The product pays members a higher rate of interest on balances up to $50,000.00, with a stepped down rate for balances $50,000.01 and over. Members have funds available at call, with flexibility to access their funds without forfeiting interest within a calendar month.",
      "max": null,
      "method": "PER_TIER",
-     "min": "50000.01",
-     "rate": "0.0475",
+     "min": "250000.01",
+     "rate": "0.048",
      "unit": "DOLLAR"
     }
    ],
@@ -442,12 +442,12 @@
    "brand_label": "Australian Mutual Bank",
    "cdr_product_id": "94ca1fdc-4521-11f1-8d4a-325096b39f47",
    "checklist_status": "no_monthly_bonus",
-   "content_hash": "11b01dd6f5a0eeb4",
+   "content_hash": "11abf7f762069138",
    "customer_type": "personal",
    "effective_from": null,
    "effective_to": null,
    "headline": {
-    "base_rate": "0.0575",
+    "base_rate": "0.058",
     "bonus_rate": null,
     "total_rate": null,
     "total_withheld_reason": "no_monthly_bonus"

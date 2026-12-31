@@ -378,6 +378,12 @@
   "product": "Bonus Saver"
  },
  {
+  "brand": "bankwaw",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 404",
+  "product": ""
+ },
+ {
   "brand": "bendigo-bank",
   "code": "BANK_DID_NOT_ANSWER",
   "detail": "ConnectTimeout after 4 attempts",
@@ -410,13 +416,25 @@
  {
   "brand": "commbank",
   "code": "RATE_IMPLAUSIBLE_HELD_BACK",
-  "detail": "-0.00675",
+  "detail": "-0.00275",
   "product": "Foreign Currency Account (Business)"
  },
  {
   "brand": "commbank",
   "code": "RATE_IMPLAUSIBLE_HELD_BACK",
-  "detail": "-0.00675",
+  "detail": "-0.01275",
+  "product": "Foreign Currency Account (Business)"
+ },
+ {
+  "brand": "commbank",
+  "code": "RATE_IMPLAUSIBLE_HELD_BACK",
+  "detail": "-0.00275",
+  "product": "Foreign Currency Account (Retail)"
+ },
+ {
+  "brand": "commbank",
+  "code": "RATE_IMPLAUSIBLE_HELD_BACK",
+  "detail": "-0.01275",
   "product": "Foreign Currency Account (Retail)"
  },
  {
@@ -435,12 +453,6 @@
   "brand": "horizon-bank",
   "code": "BANK_DID_NOT_ANSWER",
   "detail": "HTTP 502 after 4 attempts",
-  "product": ""
- },
- {
-  "brand": "hume-bank",
-  "code": "BANK_DID_NOT_ANSWER",
-  "detail": "ConnectTimeout after 4 attempts",
   "product": ""
  },
  {
@@ -486,6 +498,12 @@
   "product": ""
  },
  {
+  "brand": "police-credit-union-ltd",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "ReadTimeout after 4 attempts",
+  "product": ""
+ },
+ {
   "brand": "qbank",
   "code": "BANK_DID_NOT_ANSWER",
   "detail": "HTTP 502 after 4 attempts",
@@ -496,6 +514,12 @@
   "code": "KEPT_LAST_GOOD_COPY",
   "detail": "gone",
   "product": "Retirement Savings Account"
+ },
+ {
+  "brand": "regional-australia-bank",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 404",
+  "product": ""
  },
  {
   "brand": "royal-automobile-club-of-queensland-racq",
@@ -856,6 +880,12 @@
   "code": "RATES_PUBLISHED_AS_PERCENTAGES",
   "detail": "2.00",
   "product": "S9 Child account"
+ },
+ {
+  "brand": "unity-bank",
+  "code": "BANK_DID_NOT_ANSWER",
+  "detail": "HTTP 404",
+  "product": ""
  },
  {
   "brand": "westpac",
